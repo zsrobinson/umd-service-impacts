@@ -1,15 +1,15 @@
 {
-  "pageHash": "88781dd7db138c4a",
-  "changedAt": "2026-11-28T06:46:00-05:00",
+  "pageHash": "ca0e25995a6738e9",
+  "changedAt": "2026-11-29T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
-      "title": "Clarise Smith Performing Arts Center",
+      "title": "Clarice Smith Performing Arts Center",
       "area": "Entire Building",
       "start": "12-29-2026 6:00 am",
       "finish": "12-31-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
@@ -54,19 +54,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "atlantic": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Wing 3",
-      "start": "11-30-2026 6:00 am",
-      "finish": "12-08-2026 4:00 pm",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
-      "impactType": "Planned",
-      "contact": "Elber Coreas",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "eppley-recreation-center": {
       "section": "outages",
       "title": "Eppley Recreation Center",
@@ -77,6 +64,19 @@
       "description": "Fire alarm and suppression system inspections are scheduled to occur at Eppley Recreation Center to test the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "atlantic": {
+      "section": "outages",
+      "title": "Atlantic Building",
+      "area": "Wing 3",
+      "start": "11-30-2026 6:00 am",
+      "finish": "12-08-2026 4:00 pm",
+      "repairType": "Heating Outage",
+      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
+      "impactType": "Planned",
+      "contact": "Elber Coreas",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -98,7 +98,7 @@
       "title": "Campus-Wide",
       "area": "Entire Building(s)",
       "start": "11-26-2026 6:00 am",
-      "finish": "",
+      "finish": "11-27-2026 11:15 am",
       "repairType": "Campus Steam Pressure Reduction",
       "description": "Campus utility systems are being affected by PEPCO, which is experiencing storm-related intermittent power blips. Currently, electrical power is available across campus, although steam pressure has been reduced.",
       "impactType": "Unplanned",
@@ -486,6 +486,32 @@
       "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
       "impactType": "Planned",
       "contact": "Chris O'Dea",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "gossett-hall": {
+      "section": "outages",
+      "title": "Gossett Hall",
+      "area": "Entire Building.",
+      "start": "12-01-2026 5:00 am",
+      "finish": "12-01-2026 6:00 am",
+      "repairType": "Electrical & Elevator Outage",
+      "description": "There will be a planned electrical outage at Gossett Hall that will impact normal electrical power to outlets and lighting in the building.",
+      "impactType": "Planned",
+      "contact": "James Andrews",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "regents-drive-parking-garage": {
+      "section": "elevators",
+      "title": "Regents Drive Parking Garage",
+      "area": "Entire Building.",
+      "start": "11-28-2026 12:30 pm",
+      "finish": "",
+      "repairType": "Elevator Outage",
+      "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
+      "impactType": "Unplanned",
+      "contact": "Shane Kogok",
       "phone": "301-405-2222",
       "attachments": []
     }
