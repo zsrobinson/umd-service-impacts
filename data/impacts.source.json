@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-11-29T06:46:00-05:00",
+  "fetchedAt": "2026-11-30T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -389,29 +389,33 @@
     },
     {
       "id": "mckeldin-library",
-      "title": "Elevator car 3 modernization",
+      "title": "South loading dock and service parking closed for crane setup",
       "sourceTitle": "McKeldin Library",
-      "section": "elevators",
+      "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-11-18T06:00:00-05:00",
-      "end": "2027-03-31T16:00:00-04:00",
-      "area": "Elevator Car 3",
-      "repairType": "Elevator modernization",
-      "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
+      "start": "2026-12-03T06:00:00-05:00",
+      "end": "2026-12-03T15:00:00-05:00",
+      "area": "South side loading dock area and service vehicle parking spaces.",
+      "repairType": "Loading Dock Closure, Parking Space Closures",
+      "description": "The loading dock area and the service parking spaces on the south side of McKeldin Library will be closed to accommodate the setup of a crane and delivery related to the elevator modernization project.",
       "contacts": [
         "Chris O'Dea"
       ],
       "phone": "301-405-2222",
-      "attachments": [],
-      "category": "elevator",
-      "services": [
-        "Elevator"
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/McKeldin-Library---Loading-Dock-Closure%2C-Service-Parking-Lot-Closure%2C-December-3-%28Map%29.pdf"
       ],
-      "precision": "building",
+      "category": "parking",
+      "services": [
+        "Loading dock",
+        "Parking"
+      ],
+      "precision": "approximate",
       "places": [
         "building-theodore-r-mckeldin-library"
-      ]
+      ],
+      "locationNote": "Only the south side loading dock and service parking spaces are closed; shown at the building."
     },
     {
       "id": "biology-psychology-2",
@@ -1107,6 +1111,32 @@
       "precision": "building",
       "places": [
         "building-regents-drive-parking-garage"
+      ]
+    },
+    {
+      "id": "mckeldin-library-2",
+      "title": "Elevator car 3 modernization",
+      "sourceTitle": "McKeldin Library",
+      "section": "elevators",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-11-18T06:00:00-05:00",
+      "end": "2027-03-31T16:00:00-04:00",
+      "area": "Elevator Car 3",
+      "repairType": "Elevator modernization",
+      "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
+      "contacts": [
+        "Chris O'Dea"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "elevator",
+      "services": [
+        "Elevator"
+      ],
+      "precision": "building",
+      "places": [
+        "building-theodore-r-mckeldin-library"
       ]
     }
   ]

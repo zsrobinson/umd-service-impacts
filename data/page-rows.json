@@ -1,6 +1,6 @@
 {
-  "pageHash": "ca0e25995a6738e9",
-  "changedAt": "2026-11-29T06:46:00-05:00",
+  "pageHash": "209c300e612305a6",
+  "changedAt": "2026-11-30T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -41,6 +41,21 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "mckeldin-library": {
+      "section": "outages",
+      "title": "McKeldin Library",
+      "area": "South side loading dock area and service vehicle parking spaces.",
+      "start": "12-03-2026 6:00 am",
+      "finish": "12-03-2026 3:00 pm",
+      "repairType": "Loading Dock Closure, Parking Space Closures",
+      "description": "The loading dock area and the service parking spaces on the south side of McKeldin Library will be closed to accommodate the setup of a crane and delivery related to the elevator modernization project.",
+      "impactType": "Planned",
+      "contact": "Chris O'Dea",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/McKeldin-Library---Loading-Dock-Closure%2C-Service-Parking-Lot-Closure%2C-December-3-%28Map%29.pdf"
+      ]
+    },
     "jimenez-hall": {
       "section": "outages",
       "title": "Jimenez Hall",
@@ -51,6 +66,19 @@
       "description": "There will be a planned air conditioning outage of the basement and first-floor classroom areas of Jimenez Hall in preparation for the chiller renewal project in the building.",
       "impactType": "Planned",
       "contact": "James Trythall",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "gossett-hall": {
+      "section": "outages",
+      "title": "Gossett Hall",
+      "area": "Entire Building.",
+      "start": "12-01-2026 5:00 am",
+      "finish": "12-01-2026 6:00 am",
+      "repairType": "Electrical & Elevator Outage",
+      "description": "There will be a planned electrical outage at Gossett Hall that will impact normal electrical power to outlets and lighting in the building.",
+      "impactType": "Planned",
+      "contact": "James Andrews",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -463,6 +491,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
+    "regents-drive-parking-garage": {
+      "section": "elevators",
+      "title": "Regents Drive Parking Garage",
+      "area": "Entire Building.",
+      "start": "11-28-2026 12:30 pm",
+      "finish": "",
+      "repairType": "Elevator Outage",
+      "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
+      "impactType": "Unplanned",
+      "contact": "Shane Kogok",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "hagerstown-hall": {
       "section": "elevators",
       "title": "Hagerstown Hall",
@@ -476,7 +517,7 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "mckeldin-library": {
+    "mckeldin-library-2": {
       "section": "elevators",
       "title": "McKeldin Library",
       "area": "Elevator Car 3",
@@ -486,32 +527,6 @@
       "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
       "impactType": "Planned",
       "contact": "Chris O'Dea",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "gossett-hall": {
-      "section": "outages",
-      "title": "Gossett Hall",
-      "area": "Entire Building.",
-      "start": "12-01-2026 5:00 am",
-      "finish": "12-01-2026 6:00 am",
-      "repairType": "Electrical & Elevator Outage",
-      "description": "There will be a planned electrical outage at Gossett Hall that will impact normal electrical power to outlets and lighting in the building.",
-      "impactType": "Planned",
-      "contact": "James Andrews",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "regents-drive-parking-garage": {
-      "section": "elevators",
-      "title": "Regents Drive Parking Garage",
-      "area": "Entire Building.",
-      "start": "11-28-2026 12:30 pm",
-      "finish": "",
-      "repairType": "Elevator Outage",
-      "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
-      "impactType": "Unplanned",
-      "contact": "Shane Kogok",
       "phone": "301-405-2222",
       "attachments": []
     }
