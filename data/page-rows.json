@@ -1,6 +1,6 @@
 {
-  "pageHash": "209c300e612305a6",
-  "changedAt": "2026-11-30T06:46:00-05:00",
+  "pageHash": "ba4f984ff819818c",
+  "changedAt": "2026-12-01T06:47:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -12,6 +12,19 @@
       "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "c-daniel-mote-jr-engineering-laboratory": {
+      "section": "outages",
+      "title": "C. Daniel Mote Jr., Engineering Laboratory Building",
+      "area": "Rooms 1205, 1126, 1130",
+      "start": "12-08-2026 5:00 am",
+      "finish": "12-08-2026 8:00 am",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in rooms 1205, 1126, and 1130 at the C. Daniel Mote, Jr. Engineering Laboratory Building to install new electrical breakers.",
+      "impactType": "Planned",
+      "contact": "Joe Kselman",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -113,166 +126,13 @@
       "title": "Campus-Wide",
       "area": "Entire Building(s)",
       "start": "11-28-2026 7:00 pm",
-      "finish": "11-29-2026 10:00 am",
-      "repairType": "Steam Outage, Domestic Hot Water Outage, Heating Outage",
-      "description": "There will be a campus-wide steam outage in which domestic hot water temperatures, building heating service, and steam-fired equipment will be unavailable.",
-      "impactType": "Planned",
+      "finish": "",
+      "repairType": "Steam Outage, Steam Pressure Reduction",
+      "description": "A planned campus-wide steam outage is currently impacting domestic hot water temperatures, building heating service, and steam-fired equipment. **Extended until further notice due to issues with steam equipment at the Central Heating Plant.**",
+      "impactType": "Unplanned",
       "contact": "Randolph Bayer",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "campus-wide-2": {
-      "section": "outages",
-      "title": "Campus-Wide",
-      "area": "Entire Building(s)",
-      "start": "11-26-2026 6:00 am",
-      "finish": "11-27-2026 11:15 am",
-      "repairType": "Campus Steam Pressure Reduction",
-      "description": "Campus utility systems are being affected by PEPCO, which is experiencing storm-related intermittent power blips. Currently, electrical power is available across campus, although steam pressure has been reduced.",
-      "impactType": "Unplanned",
-      "contact": "William Olen",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "ellicott-hall-hagerstown-hall-la-plata": {
-      "section": "outages",
-      "title": "Ellicott Hall, Hagerstown Hall, La Plata Hall, Ellicott Area Dining Hall",
-      "area": "Entire Building(s)",
-      "start": "11-25-2026 9:00 am",
-      "finish": "11-25-2026 1:00 pm",
-      "repairType": "Domestic Hot and Cold Water Outage",
-      "description": "There will be a domestic hot and cold water outage that will impact sinks, showers, toilets, and drinking water in all buildings within the Ellicott Community. This outage is to accommodate the replacement of the water main valve at Ellicott Hall.",
-      "impactType": "Planned",
-      "contact": "Sandra Williams",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "h-j-patterson-hall": {
-      "section": "outages",
-      "title": "H.J. Patterson Hall",
-      "area": "Entire Building.",
-      "start": "11-25-2026 7:00 am",
-      "finish": "11-25-2026 10:00 am",
-      "repairType": "Fire Alarm Testing and Inspection Work",
-      "description": "Fire alarm system inspections are scheduled to occur at H.J. Patterson Hall to test the building's fire alarm system.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "atlantic-2": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Data center rooms 0302 and 0312",
-      "start": "11-25-2026 6:00 am",
-      "finish": "11-25-2026 10:00 am",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will only impact emergency power to data center rooms 0302 and 0312 of the Atlantic Building. No other impacts are expected, and no other areas of the building will be impacted.",
-      "impactType": "Planned",
-      "contact": "James Andrews",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "atlantic-institute-physical-science-technology": {
-      "section": "outages",
-      "title": "Atlantic Building, Institute for Physical Science and Technology Building",
-      "area": "Wings 1 and 3 of Atlantic Building.; Entire Building for the Institute for Physical Science and Technology Building",
-      "start": "11-24-2026 5:00 am",
-      "finish": "11-24-2026 6:00 pm",
-      "repairType": "Electrical & Elevator Outage",
-      "description": "A planned electrical outage at the Institute for Physical Science and Technology Building and in Wings 1 and 3 of the Atlantic Building that will impact normal electrical power to outlets and lighting, some ADA entrances, and elevators.",
-      "impactType": "Planned",
-      "contact": "James Andrews",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "ellicott-hall-hagerstown-hall-stadium-drive": {
-      "section": "outages",
-      "title": "Ellicott Hall, Hagerstown Hall, Stadium Drive",
-      "area": "Exterior west of Ellicott Hall, South of Hagerstown Hall along Stadium Drive **See map attached**",
-      "start": "11-23-2026 8:00 am",
-      "finish": "11-27-2026 4:30 pm",
-      "repairType": "Exterior Sidewalk Closure",
-      "description": "There will be a closure of an area of sidewalk located west of Ellicott Hall and south of Hagerstown Hall along Stadium Drive to replace damaged sections of the sidewalk.",
-      "impactType": "Planned",
-      "contact": "Frank Dudley",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Ellicott-Hall.png"
-      ]
-    },
-    "bioscience-research": {
-      "section": "outages",
-      "title": "Bioscience Research Building",
-      "area": "West Side Stairwell **See map attached**",
-      "start": "11-23-2026 7:00 am",
-      "finish": "11-27-2026 5:00 pm",
-      "repairType": "Exterior Door Closure, Concrete Work",
-      "description": "There will be a temporary closure of the west side exterior door leading from lecture hall 1103 at the Bioscience Research Building to perform concrete work for the installation of new drains.",
-      "impactType": "Planned",
-      "contact": "Richard Scott Rupert",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Bioscience-Research-Building---West-Side-Stairwell%2C-Exterior-Door-Closure-and-Concrete-Work%2C-November-23---November-27-%28Map%29.png"
-      ]
-    },
-    "van-munching-hall": {
-      "section": "outages",
-      "title": "Van Munching Hall",
-      "area": "West side of the exterior courtyard **See map attached**",
-      "start": "11-23-2026 7:00 am",
-      "finish": "11-27-2026 5:00 pm",
-      "repairType": "Exterior Sidewalk Closure",
-      "description": "There will be a closure of the sidewalk area on the west side of the Van Munching Hall Courtyard to replace damaged concrete panels on the sidewalk.",
-      "impactType": "Planned",
-      "contact": "Charles Patterson",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Van-Munching-Hall.png"
-      ]
-    },
-    "patuxent": {
-      "section": "outages",
-      "title": "Patuxent Building",
-      "area": "South Side Entrance **See map attached**",
-      "start": "11-23-2026 7:00 am",
-      "finish": "11-27-2026 5:00 pm",
-      "repairType": "Exterior Door Closure, Concrete Work",
-      "description": "There will be a temporary closure of the south side exterior door 0197 at the Patuxent Building to perform the installation of new exterior drains.",
-      "impactType": "Planned",
-      "contact": "Richard Scott Rupert",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Patuxent-Building---South-Entrance%2C-Exterior-Door-Closure-and-Concrete-Work%2C-November-23---November-27-%28Map%29.png"
-      ]
-    },
-    "completed-biology-psychology": {
-      "section": "outages",
-      "title": "**COMPLETED** Biology-Psychology Building",
-      "area": "Biology Side of Building, All Floors",
-      "start": "11-23-2026 6:00 am",
-      "finish": "11-24-2026 11:30 am",
-      "repairType": "Heating Outage",
-      "description": "There will be a planned heating outage that will impact all floors on the biology side of the Biology-Psychology Building to repair a leak in the main heating hot-water pipework that provides heating in this area of the building.",
-      "impactType": "Planned",
-      "contact": "William Schmelyun",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "c-daniel-mote-jr-engineering-laboratory": {
-      "section": "outages",
-      "title": "C. Daniel Mote, Jr. Engineering Laboratory Building",
-      "area": "Exterior north of the building **See map attached**",
-      "start": "11-23-2026 6:00 am",
-      "finish": "12-04-2026 3:00 pm",
-      "repairType": "Entrance Closure, Sidewalk Closure",
-      "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
-      "impactType": "Planned",
-      "contact": "Teon Saunders",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-North-of-C.-Daniel-Mote%2C-Jr.-Engineering-Laboratory-Building%2C-Sidewalk-Closure-and-Entrance-Closure%2C-November-23---November-27-%28Map%29.pdf"
-      ]
     },
     "biology-psychology": {
       "section": "outages",
@@ -284,19 +144,6 @@
       "description": "The demolition work related to renovations will occur in rooms 4213, 4219, 4219C, and 4219D of the Biology-Psychology Building.",
       "impactType": "Planned",
       "contact": "Adesanmi Fajemisin",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "biology-psychology-2": {
-      "section": "outages",
-      "title": "Biology-Psychology Building",
-      "area": "Some office areas on the south side of the building.",
-      "start": "11-13-2026 3:15 pm",
-      "finish": "11-24-2026 11:30 am",
-      "repairType": "Heating Outage",
-      "description": "There is currently a heating outage affecting some office areas on the south side of the Biology-Psychology Building while emergency repairs are made to the heating system that supports this area of the building.",
-      "impactType": "Emergency",
-      "contact": "Michael Dickman",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -318,7 +165,7 @@
       "title": "Washington Quad",
       "area": "Area south of Prince George's Hall and northeast of Baltimore Hall.",
       "start": "10-26-2026 1:00 pm",
-      "finish": "",
+      "finish": "11-30-2026 1:30 pm",
       "repairType": "Excavation Work, Partial Sidewalk Closure",
       "description": "Emergency excavation work to locate an underground heating hot water leak will occur in the Washington Quad south of Prince George's Hall. This will result in a partial sidewalk closure of the area while work occurs.",
       "impactType": "Emergency",
@@ -401,36 +248,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Paint-branch-tree-removals.pdf"
       ]
     },
-    "farm-drive-parking-lot-n4": {
-      "section": "roads",
-      "title": "Farm Drive, Parking Lot N4",
-      "area": "West of Cumberland Hall **See map attached**",
-      "start": "11-23-2026 7:00 am",
-      "finish": "11-27-2026 5:00 pm",
-      "repairType": "Partial Roadway Closure, Partial Parking Lot Closure",
-      "description": "There will be a partial roadway closure of Farm Drive west of Cumberland Hall to repair a section of roadway in that area. The faculty and staff parking in Lot N4 parallel to the work site will be closed to accommodate vehicular traffic.",
-      "impactType": "Planned",
-      "contact": "Charles Patterson",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Farm-Drive.png"
-      ]
-    },
-    "valley-drive": {
-      "section": "roads",
-      "title": "Valley Drive",
-      "area": "North of Chestertown Hall",
-      "start": "11-21-2026 7:00 am",
-      "finish": "11-27-2026 4:00 pm",
-      "repairType": "Partial Roadway Closure, Sidewalk Closure",
-      "description": "Partial roadway closure of the area of Valley Drive north of Chestertown Hall to accommodate a crane and dumpster for roofing repairs. This will result in a sidewalk closure north of the building while crane and roof work is occurring.",
-      "impactType": "Planned",
-      "contact": "Anthony Gourley",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-Chestertown-Hall---Partial-Roadway-Closure-of-Valley-Drive-and-Sidewalk-Closure%2C-November-21---November-27-%28Map%29.pdf"
-      ]
-    },
     "stadium-drive": {
       "section": "roads",
       "title": "Stadium Drive",
@@ -496,7 +313,7 @@
       "title": "Regents Drive Parking Garage",
       "area": "Entire Building.",
       "start": "11-28-2026 12:30 pm",
-      "finish": "",
+      "finish": "11-30-2026 7:45 am",
       "repairType": "Elevator Outage",
       "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
       "impactType": "Unplanned",
@@ -529,6 +346,21 @@
       "contact": "Chris O'Dea",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "c-daniel-mote-jr-engineering-laboratory-2": {
+      "section": "outages",
+      "title": "C. Daniel Mote, Jr. Engineering Laboratory Building",
+      "area": "Exterior north of the building **See map attached**",
+      "start": "11-23-2026 6:00 am",
+      "finish": "12-04-2026 3:00 pm",
+      "repairType": "Entrance Closure, Sidewalk Closure",
+      "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
+      "impactType": "Planned",
+      "contact": "Teon Saunders",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-North-of-C.-Daniel-Mote%2C-Jr.-Engineering-Laboratory-Building%2C-Sidewalk-Closure-and-Entrance-Closure%2C-November-23---November-27-%28Map%29.pdf"
+      ]
     }
   }
 }
