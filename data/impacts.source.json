@@ -768,17 +768,10 @@
       "services": [
         "Power"
       ],
-      "precision": "approximate",
+      "precision": "building",
       "places": [
-        {
-          "label": "DTP/SCUB 4 Building (location not given)",
-          "point": [
-            -76.9426,
-            38.9861
-          ]
-        }
-      ],
-      "locationNote": "The notice doesn't say where the DTP/SCUB 4 Building is and it isn't in the map data, so it is pinned at the centre of campus."
+        "building-satellite-central-utilities-building-scub-4"
+      ]
     },
     {
       "id": "atlantic-2",
