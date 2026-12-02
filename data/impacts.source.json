@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-01T06:47:00-05:00",
+  "fetchedAt": "2026-12-02T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -325,36 +325,6 @@
       ]
     },
     {
-      "id": "washington-quad",
-      "title": "Partial sidewalk closure for emergency excavation",
-      "sourceTitle": "Washington Quad",
-      "section": "outages",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-10-26T13:00:00-04:00",
-      "end": "2026-11-30T13:30:00-05:00",
-      "area": "Area south of Prince George's Hall and northeast of Baltimore Hall.",
-      "repairType": "Excavation Work, Partial Sidewalk Closure",
-      "description": "Emergency excavation work to locate an underground heating hot water leak will occur in the Washington Quad south of Prince George's Hall. This will result in a partial sidewalk closure of the area while work occurs.",
-      "contacts": [
-        "Horacio Torres"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Urgent-Outage-Notification---Washington-Quad---South-of-Prince-George%27s-Hall%2C-Emergency-Excavation-Work-%28Map%29.png"
-      ],
-      "category": "sidewalk",
-      "services": [
-        "Sidewalk"
-      ],
-      "precision": "approximate",
-      "places": [
-        "building-prince-georges-hall",
-        "building-baltimore-hall"
-      ],
-      "locationNote": "The dig is in the Washington Quad south of Prince George's Hall and northeast of Baltimore Hall; shown at those two buildings."
-    },
-    {
       "id": "animal-sciences-agricultural-engineering",
       "title": "Heating outage in Wing 1 perimeter offices",
       "sourceTitle": "Animal Sciences / Agricultural Engineering Building",
@@ -445,22 +415,22 @@
     },
     {
       "id": "atlantic",
-      "title": "Heating outage in Wing 3 for pipework repairs",
+      "title": "Steam and heating outage in Wing 2",
       "sourceTitle": "Atlantic Building",
       "section": "outages",
-      "notice": "planned",
+      "notice": "emergency",
       "resolved": false,
-      "start": "2026-11-30T06:00:00-05:00",
-      "end": "2026-12-08T16:00:00-05:00",
-      "area": "Wing 3",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
+      "start": "2026-12-02T06:00:00-05:00",
+      "end": "2026-12-02T13:00:00-05:00",
+      "area": "Wing 2",
+      "repairType": "Steam Outage, Heating Outage",
+      "description": "There will be a planned urgent steam outage in Wing 2 of the Atlantic Building that will impact heating in this area of the building to repair steam leaks on essential building equipment.",
       "contacts": [
-        "Elber Coreas"
+        "Alonzo Banks"
       ],
       "phone": "301-405-2222",
       "attachments": [],
-      "category": "hvac",
+      "category": "steam",
       "services": [
         "Heating"
       ],
@@ -660,33 +630,6 @@
       ]
     },
     {
-      "id": "eppley-recreation-center",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Eppley Recreation Center",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-11-30T06:00:00-05:00",
-      "end": "2026-11-30T15:00:00-05:00",
-      "area": "Entire Building.",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at Eppley Recreation Center to test the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-eppley-recreation-center"
-      ]
-    },
-    {
       "id": "gossett-hall",
       "title": "Electrical outage affecting power and elevators",
       "sourceTitle": "Gossett Hall",
@@ -713,32 +656,6 @@
         "building-gossett-football-team-house"
       ],
       "locationNote": "The notice says Gossett Hall; the map data only has the Gossett Football Team House, so it is shown there."
-    },
-    {
-      "id": "regents-drive-parking-garage",
-      "title": "Elevator car 2 out of service",
-      "sourceTitle": "Regents Drive Parking Garage",
-      "section": "elevators",
-      "notice": "unplanned",
-      "resolved": false,
-      "start": "2026-11-28T12:30:00-05:00",
-      "end": "2026-11-30T07:45:00-05:00",
-      "area": "Entire Building.",
-      "repairType": "Elevator Outage",
-      "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
-      "contacts": [
-        "Shane Kogok"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "elevator",
-      "services": [
-        "Elevator"
-      ],
-      "precision": "building",
-      "places": [
-        "building-regents-drive-parking-garage"
-      ]
     },
     {
       "id": "mckeldin-library-2",
@@ -774,7 +691,7 @@
       "notice": "planned",
       "resolved": false,
       "start": "2026-11-23T06:00:00-05:00",
-      "end": "2026-12-04T15:00:00-05:00",
+      "end": "2026-12-01T09:00:00-05:00",
       "area": "Exterior north of the building",
       "repairType": "Entrance Closure, Sidewalk Closure",
       "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
@@ -795,6 +712,99 @@
         "building-engineering-laboratory-building"
       ],
       "locationNote": "Only the area north of the building is closed; shown at the building."
+    },
+    {
+      "id": "avrum-gudelsky-veterinary-center",
+      "title": "Lab compressed air and vacuum outage",
+      "sourceTitle": "Avrum Gudelsky Veterinary Center",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-07T06:00:00-05:00",
+      "end": "2026-12-07T12:00:00-05:00",
+      "area": "Entire Building.",
+      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
+      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
+      "contacts": [
+        "Cornell Jones"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "other",
+      "services": [
+        "Lab compressed air",
+        "Lab vacuum"
+      ],
+      "precision": "approximate",
+      "places": [
+        {
+          "label": "Avrum Gudelsky Veterinary Center (location not given)",
+          "point": [
+            -76.9426,
+            38.9861
+          ]
+        }
+      ],
+      "locationNote": "The notice doesn't say where the Avrum Gudelsky Veterinary Center is and it isn't in the map data, so it is pinned at the centre of campus."
+    },
+    {
+      "id": "dtp-scub-4",
+      "title": "Electrical outage in the office areas",
+      "sourceTitle": "DTP/SCUB 4 Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-03T06:30:00-05:00",
+      "end": "2026-12-03T07:30:00-05:00",
+      "area": "Office Area of the Building",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in the office areas of the DTP/SCUB 4 Building. **Buildings supported by DTP/SCUB 4 will NOT be impacted**",
+      "contacts": [
+        "Chris O'Dea"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "electrical",
+      "services": [
+        "Power"
+      ],
+      "precision": "approximate",
+      "places": [
+        {
+          "label": "DTP/SCUB 4 Building (location not given)",
+          "point": [
+            -76.9426,
+            38.9861
+          ]
+        }
+      ],
+      "locationNote": "The notice doesn't say where the DTP/SCUB 4 Building is and it isn't in the map data, so it is pinned at the centre of campus."
+    },
+    {
+      "id": "atlantic-2",
+      "title": "Heating outage in Wing 3 for pipework repairs",
+      "sourceTitle": "Atlantic Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-11-30T06:00:00-05:00",
+      "end": "2026-12-08T16:00:00-05:00",
+      "area": "Wing 3",
+      "repairType": "Heating Outage",
+      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
+      "contacts": [
+        "Elber Coreas"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "hvac",
+      "services": [
+        "Heating"
+      ],
+      "precision": "building",
+      "places": [
+        "building-atlantic"
+      ]
     }
   ]
 }

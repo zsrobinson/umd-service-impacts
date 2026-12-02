@@ -1,6 +1,6 @@
 {
-  "pageHash": "ba4f984ff819818c",
-  "changedAt": "2026-12-01T06:47:00-05:00",
+  "pageHash": "b05f9bc4e9ed259c",
+  "changedAt": "2026-12-02T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -69,6 +69,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/McKeldin-Library---Loading-Dock-Closure%2C-Service-Parking-Lot-Closure%2C-December-3-%28Map%29.pdf"
       ]
     },
+    "atlantic": {
+      "section": "outages",
+      "title": "Atlantic Building",
+      "area": "Wing 2",
+      "start": "12-02-2026 6:00 am",
+      "finish": "12-02-2026 1:00 pm",
+      "repairType": "Steam Outage, Heating Outage",
+      "description": "There will be a planned urgent steam outage in Wing 2 of the Atlantic Building that will impact heating in this area of the building to repair steam leaks on essential building equipment.",
+      "impactType": "Emergency",
+      "contact": "Alonzo Banks",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "jimenez-hall": {
       "section": "outages",
       "title": "Jimenez Hall",
@@ -95,32 +108,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "eppley-recreation-center": {
-      "section": "outages",
-      "title": "Eppley Recreation Center",
-      "area": "Entire Building.",
-      "start": "11-30-2026 6:00 am",
-      "finish": "11-30-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at Eppley Recreation Center to test the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "atlantic": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Wing 3",
-      "start": "11-30-2026 6:00 am",
-      "finish": "12-08-2026 4:00 pm",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
-      "impactType": "Planned",
-      "contact": "Elber Coreas",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "campus-wide": {
       "section": "outages",
       "title": "Campus-Wide",
@@ -133,6 +120,21 @@
       "contact": "Randolph Bayer",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "c-daniel-mote-jr-engineering-laboratory-2": {
+      "section": "outages",
+      "title": "C. Daniel Mote, Jr. Engineering Laboratory Building",
+      "area": "Exterior north of the building **See map attached**",
+      "start": "11-23-2026 6:00 am",
+      "finish": "12-01-2026 9:00 am",
+      "repairType": "Entrance Closure, Sidewalk Closure",
+      "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
+      "impactType": "Planned",
+      "contact": "Teon Saunders",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-North-of-C.-Daniel-Mote%2C-Jr.-Engineering-Laboratory-Building%2C-Sidewalk-Closure-and-Entrance-Closure%2C-November-23---November-27-%28Map%29.pdf"
+      ]
     },
     "biology-psychology": {
       "section": "outages",
@@ -159,21 +161,6 @@
       "contact": "Charles Ivey",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "washington-quad": {
-      "section": "outages",
-      "title": "Washington Quad",
-      "area": "Area south of Prince George's Hall and northeast of Baltimore Hall.",
-      "start": "10-26-2026 1:00 pm",
-      "finish": "11-30-2026 1:30 pm",
-      "repairType": "Excavation Work, Partial Sidewalk Closure",
-      "description": "Emergency excavation work to locate an underground heating hot water leak will occur in the Washington Quad south of Prince George's Hall. This will result in a partial sidewalk closure of the area while work occurs.",
-      "impactType": "Emergency",
-      "contact": "Horacio Torres",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Urgent-Outage-Notification---Washington-Quad---South-of-Prince-George%27s-Hall%2C-Emergency-Excavation-Work-%28Map%29.png"
-      ]
     },
     "northgate-pedestrian-bridge": {
       "section": "outages",
@@ -308,19 +295,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
-    "regents-drive-parking-garage": {
-      "section": "elevators",
-      "title": "Regents Drive Parking Garage",
-      "area": "Entire Building.",
-      "start": "11-28-2026 12:30 pm",
-      "finish": "11-30-2026 7:45 am",
-      "repairType": "Elevator Outage",
-      "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
-      "impactType": "Unplanned",
-      "contact": "Shane Kogok",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "hagerstown-hall": {
       "section": "elevators",
       "title": "Hagerstown Hall",
@@ -347,20 +321,44 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "c-daniel-mote-jr-engineering-laboratory-2": {
+    "avrum-gudelsky-veterinary-center": {
       "section": "outages",
-      "title": "C. Daniel Mote, Jr. Engineering Laboratory Building",
-      "area": "Exterior north of the building **See map attached**",
-      "start": "11-23-2026 6:00 am",
-      "finish": "12-04-2026 3:00 pm",
-      "repairType": "Entrance Closure, Sidewalk Closure",
-      "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
+      "title": "Avrum Gudelsky Veterinary Center",
+      "area": "Entire Building.",
+      "start": "12-07-2026 6:00 am",
+      "finish": "12-07-2026 12:00 pm",
+      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
+      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
       "impactType": "Planned",
-      "contact": "Teon Saunders",
+      "contact": "Cornell Jones",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-North-of-C.-Daniel-Mote%2C-Jr.-Engineering-Laboratory-Building%2C-Sidewalk-Closure-and-Entrance-Closure%2C-November-23---November-27-%28Map%29.pdf"
-      ]
+      "attachments": []
+    },
+    "dtp-scub-4": {
+      "section": "outages",
+      "title": "DTP/SCUB 4 Building",
+      "area": "Office Area of the Building",
+      "start": "12-03-2026 6:30 am",
+      "finish": "12-03-2026 7:30 am",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in the office areas of the DTP/SCUB 4 Building. **Buildings supported by DTP/SCUB 4 will NOT be impacted**",
+      "impactType": "Planned",
+      "contact": "Chris O'Dea",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "atlantic-2": {
+      "section": "outages",
+      "title": "Atlantic Building",
+      "area": "Wing 3",
+      "start": "11-30-2026 6:00 am",
+      "finish": "12-08-2026 4:00 pm",
+      "repairType": "Heating Outage",
+      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
+      "impactType": "Planned",
+      "contact": "Elber Coreas",
+      "phone": "301-405-2222",
+      "attachments": []
     }
   }
 }
