@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-02T06:46:00-05:00",
+  "fetchedAt": "2026-12-03T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -34,6 +34,33 @@
     },
     {
       "id": "manufacturing-m1101-ac",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Manufacturing Building",
+      "section": "outages",
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "notice": "planned",
+      "start": "2026-12-11T06:00:00-05:00",
+      "end": "2026-12-11T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "precision": "building",
+      "places": [
+        "building-manufacturing-building"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "resolved": false
+    },
+    {
+      "id": "manufacturing-north-hvac",
       "title": "Air conditioning outage in M1101 (Cube Farm)",
       "sourceTitle": "Manufacturing Building",
       "section": "outages",
@@ -50,36 +77,7 @@
       "contacts": [
         "Charles Ivey"
       ],
-      "precision": "building",
-      "places": [
-        "building-manufacturing-building"
-      ],
-      "phone": "301-405-2222",
       "attachments": [],
-      "resolved": false
-    },
-    {
-      "id": "manufacturing-north-hvac",
-      "title": "HVAC outage on the north side of the first floor",
-      "sourceTitle": "Manufacturing Building",
-      "section": "outages",
-      "category": "hvac",
-      "services": [
-        "Air conditioning",
-        "Cooling"
-      ],
-      "notice": "unplanned",
-      "start": "2026-06-25T11:50:00-04:00",
-      "end": null,
-      "area": "North side, first floor of the building",
-      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
-      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
-      "contacts": [
-        "Charles Ivey"
-      ],
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
-      ],
       "precision": "building",
       "places": [
         "building-manufacturing-building"
@@ -468,36 +466,6 @@
       "locationNote": "Affects the whole campus; shown at the energy plant."
     },
     {
-      "id": "paint-branch-drive",
-      "title": "Southbound lane and sidewalk closed for tree removal",
-      "sourceTitle": "Paint Branch Drive",
-      "section": "roads",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-01T07:30:00-05:00",
-      "end": "2026-12-01T12:00:00-05:00",
-      "area": "Southbound lane, east of Kim Engineering Building",
-      "repairType": "Lane Closure and Sidewalk Closure",
-      "description": "There will be a sidewalk closure and lane closure along the southbound lane on Paint Branch Drive located east of the Kim Engineering Building to remove two dying trees.",
-      "contacts": [
-        "Richard Jones"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Paint-branch-tree-removals.pdf"
-      ],
-      "category": "road",
-      "services": [
-        "Road",
-        "Sidewalk"
-      ],
-      "precision": "approximate",
-      "places": [
-        "road-paint-branch-drive"
-      ],
-      "locationNote": "Only the southbound lane and sidewalk east of the Kim Engineering Building are closed; the whole road is shown."
-    },
-    {
       "id": "jimenez-hall",
       "title": "Air conditioning outage in basement and first-floor classrooms",
       "sourceTitle": "Jimenez Hall",
@@ -630,34 +598,6 @@
       ]
     },
     {
-      "id": "gossett-hall",
-      "title": "Electrical outage affecting power and elevators",
-      "sourceTitle": "Gossett Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-01T05:00:00-05:00",
-      "end": "2026-12-01T06:00:00-05:00",
-      "area": "Entire Building.",
-      "repairType": "Electrical & Elevator Outage",
-      "description": "There will be a planned electrical outage at Gossett Hall that will impact normal electrical power to outlets and lighting in the building.",
-      "contacts": [
-        "James Andrews"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "electrical",
-      "services": [
-        "Power",
-        "Elevator"
-      ],
-      "precision": "approximate",
-      "places": [
-        "building-gossett-football-team-house"
-      ],
-      "locationNote": "The notice says Gossett Hall; the map data only has the Gossett Football Team House, so it is shown there."
-    },
-    {
       "id": "mckeldin-library-2",
       "title": "Elevator car 3 modernization",
       "sourceTitle": "McKeldin Library",
@@ -682,36 +622,6 @@
       "places": [
         "building-theodore-r-mckeldin-library"
       ]
-    },
-    {
-      "id": "c-daniel-mote-jr-engineering-laboratory-2",
-      "title": "North entrance and sidewalk closed for bike rack installation",
-      "sourceTitle": "C. Daniel Mote, Jr. Engineering Laboratory Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-11-23T06:00:00-05:00",
-      "end": "2026-12-01T09:00:00-05:00",
-      "area": "Exterior north of the building",
-      "repairType": "Entrance Closure, Sidewalk Closure",
-      "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
-      "contacts": [
-        "Teon Saunders"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-North-of-C.-Daniel-Mote%2C-Jr.-Engineering-Laboratory-Building%2C-Sidewalk-Closure-and-Entrance-Closure%2C-November-23---November-27-%28Map%29.pdf"
-      ],
-      "category": "sidewalk",
-      "services": [
-        "Entrance",
-        "Sidewalk"
-      ],
-      "precision": "approximate",
-      "places": [
-        "building-engineering-laboratory-building"
-      ],
-      "locationNote": "Only the area north of the building is closed; shown at the building."
     },
     {
       "id": "avrum-gudelsky-veterinary-center",
@@ -797,6 +707,143 @@
       "precision": "building",
       "places": [
         "building-atlantic"
+      ]
+    },
+    {
+      "id": "chincoteague-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Chincoteague Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-10T06:00:00-05:00",
+      "end": "2026-12-10T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-chincoteague-hall"
+      ]
+    },
+    {
+      "id": "preinkert-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Preinkert Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-09T06:00:00-05:00",
+      "end": "2026-12-09T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-preinkert-field-house"
+      ],
+      "locationNote": "Shown at Preinkert Field House, the closest match in the map data for Preinkert Hall."
+    },
+    {
+      "id": "parren-j-mitchell-art-sociology",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Parren J. Mitchell Art-Sociology Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-07T06:00:00-05:00",
+      "end": "2026-12-08T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm System and Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-parren-mitchell-art-sociology-building"
+      ]
+    },
+    {
+      "id": "william-e-kirwan-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "William E. Kirwan Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-03T06:00:00-05:00",
+      "end": "2026-12-03T07:30:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at William E. Kirwan Hall to test the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-william-e-kirwan-hall"
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "title": "HVAC outage on the north side of the first floor",
+      "sourceTitle": "Manufacturing Building",
+      "section": "outages",
+      "notice": "unplanned",
+      "resolved": false,
+      "start": "2026-06-25T11:50:00-04:00",
+      "end": null,
+      "area": "North side, first floor of the building",
+      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
+      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
+      "contacts": [
+        "Charles Ivey"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ],
+      "category": "hvac",
+      "services": [
+        "Air conditioning"
+      ],
+      "precision": "building",
+      "places": [
+        "building-manufacturing-building"
       ]
     }
   ]

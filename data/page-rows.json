@@ -1,6 +1,6 @@
 {
-  "pageHash": "b05f9bc4e9ed259c",
-  "changedAt": "2026-12-02T06:46:00-05:00",
+  "pageHash": "fcb8897ca847ce10",
+  "changedAt": "2026-12-03T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -10,6 +10,19 @@
       "finish": "12-31-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "manufacturing-m1101-ac": {
+      "section": "outages",
+      "title": "Manufacturing Building",
+      "area": "Entire Building",
+      "start": "12-11-2026 6:00 am",
+      "finish": "12-11-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
@@ -25,6 +38,19 @@
       "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in rooms 1205, 1126, and 1130 at the C. Daniel Mote, Jr. Engineering Laboratory Building to install new electrical breakers.",
       "impactType": "Planned",
       "contact": "Joe Kselman",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "avrum-gudelsky-veterinary-center": {
+      "section": "outages",
+      "title": "Avrum Gudelsky Veterinary Center",
+      "area": "Entire Building.",
+      "start": "12-07-2026 6:00 am",
+      "finish": "12-07-2026 12:00 pm",
+      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
+      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
+      "impactType": "Planned",
+      "contact": "Cornell Jones",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -51,6 +77,19 @@
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "dtp-scub-4": {
+      "section": "outages",
+      "title": "DTP/SCUB 4 Building",
+      "area": "Office Area of the Building",
+      "start": "12-03-2026 6:30 am",
+      "finish": "12-03-2026 7:30 am",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in the office areas of the DTP/SCUB 4 Building. **Buildings supported by DTP/SCUB 4 will NOT be impacted**",
+      "impactType": "Planned",
+      "contact": "Chris O'Dea",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -95,16 +134,16 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "gossett-hall": {
+    "atlantic-2": {
       "section": "outages",
-      "title": "Gossett Hall",
-      "area": "Entire Building.",
-      "start": "12-01-2026 5:00 am",
-      "finish": "12-01-2026 6:00 am",
-      "repairType": "Electrical & Elevator Outage",
-      "description": "There will be a planned electrical outage at Gossett Hall that will impact normal electrical power to outlets and lighting in the building.",
+      "title": "Atlantic Building",
+      "area": "Wing 3",
+      "start": "11-30-2026 6:00 am",
+      "finish": "12-08-2026 4:00 pm",
+      "repairType": "Heating Outage",
+      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
       "impactType": "Planned",
-      "contact": "James Andrews",
+      "contact": "Elber Coreas",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -120,21 +159,6 @@
       "contact": "Randolph Bayer",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "c-daniel-mote-jr-engineering-laboratory-2": {
-      "section": "outages",
-      "title": "C. Daniel Mote, Jr. Engineering Laboratory Building",
-      "area": "Exterior north of the building **See map attached**",
-      "start": "11-23-2026 6:00 am",
-      "finish": "12-01-2026 9:00 am",
-      "repairType": "Entrance Closure, Sidewalk Closure",
-      "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
-      "impactType": "Planned",
-      "contact": "Teon Saunders",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-North-of-C.-Daniel-Mote%2C-Jr.-Engineering-Laboratory-Building%2C-Sidewalk-Closure-and-Entrance-Closure%2C-November-23---November-27-%28Map%29.pdf"
-      ]
     },
     "biology-psychology": {
       "section": "outages",
@@ -192,7 +216,7 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/2026.9.18---P%26C-to-CRC---Laydown-Space-Wind-Tunnel.pdf"
       ]
     },
-    "manufacturing-m1101-ac": {
+    "manufacturing-north-hvac": {
       "section": "outages",
       "title": "Manufacturing Building",
       "area": "M1101 (Cube Farm)",
@@ -205,35 +229,31 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "manufacturing-north-hvac": {
-      "section": "outages",
-      "title": "Manufacturing Building",
-      "area": "North side, first floor of the building **See map attached**",
-      "start": "06-25-2026 11:50 am",
+    "hagerstown-hall": {
+      "section": "elevators",
+      "title": "Hagerstown Hall",
+      "area": "Elevator Car 2",
+      "start": "11-23-2026 4:00 am",
       "finish": "",
-      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
-      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
-      "impactType": "Unplanned",
-      "contact": "Charles Ivey",
+      "repairType": "Elevator Outage",
+      "description": "There is currently an elevator outage impacting elevator car 2 at Hagerstown Hall until further repairs can be made by Facilities Management responders.",
+      "impactType": "Emergency",
+      "contact": "Shane Kogok",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
-      ]
+      "attachments": []
     },
-    "paint-branch-drive": {
-      "section": "roads",
-      "title": "Paint Branch Drive",
-      "area": "Southbound lane, east of Kim Engineering Building **See map attached for location**",
-      "start": "12-01-2026 7:30 am",
-      "finish": "12-01-2026 12:00 pm",
-      "repairType": "Lane Closure and Sidewalk Closure",
-      "description": "There will be a sidewalk closure and lane closure along the southbound lane on Paint Branch Drive located east of the Kim Engineering Building to remove two dying trees.",
+    "mckeldin-library-2": {
+      "section": "elevators",
+      "title": "McKeldin Library",
+      "area": "Elevator Car 3",
+      "start": "11-18-2026 6:00 am",
+      "finish": "03-31-2027 4:00 pm",
+      "repairType": "Elevator modernization",
+      "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
       "impactType": "Planned",
-      "contact": "Richard Jones",
+      "contact": "Chris O'Dea",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Paint-branch-tree-removals.pdf"
-      ]
+      "attachments": []
     },
     "stadium-drive": {
       "section": "roads",
@@ -295,70 +315,72 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
-    "hagerstown-hall": {
-      "section": "elevators",
-      "title": "Hagerstown Hall",
-      "area": "Elevator Car 2",
-      "start": "11-23-2026 4:00 am",
-      "finish": "",
-      "repairType": "Elevator Outage",
-      "description": "There is currently an elevator outage impacting elevator car 2 at Hagerstown Hall until further repairs can be made by Facilities Management responders.",
-      "impactType": "Emergency",
-      "contact": "Shane Kogok",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "mckeldin-library-2": {
-      "section": "elevators",
-      "title": "McKeldin Library",
-      "area": "Elevator Car 3",
-      "start": "11-18-2026 6:00 am",
-      "finish": "03-31-2027 4:00 pm",
-      "repairType": "Elevator modernization",
-      "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
-      "impactType": "Planned",
-      "contact": "Chris O'Dea",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "avrum-gudelsky-veterinary-center": {
+    "chincoteague-hall": {
       "section": "outages",
-      "title": "Avrum Gudelsky Veterinary Center",
-      "area": "Entire Building.",
+      "title": "Chincoteague Hall",
+      "area": "Entire Building",
+      "start": "12-10-2026 6:00 am",
+      "finish": "12-10-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "preinkert-hall": {
+      "section": "outages",
+      "title": "Preinkert Hall",
+      "area": "Entire Building",
+      "start": "12-09-2026 6:00 am",
+      "finish": "12-09-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "parren-j-mitchell-art-sociology": {
+      "section": "outages",
+      "title": "Parren J. Mitchell Art-Sociology Building",
+      "area": "Entire Building",
       "start": "12-07-2026 6:00 am",
-      "finish": "12-07-2026 12:00 pm",
-      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
-      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
+      "finish": "12-08-2026 3:00 pm",
+      "repairType": "Fire Alarm System and Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
-      "contact": "Cornell Jones",
+      "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "dtp-scub-4": {
+    "william-e-kirwan-hall": {
       "section": "outages",
-      "title": "DTP/SCUB 4 Building",
-      "area": "Office Area of the Building",
-      "start": "12-03-2026 6:30 am",
+      "title": "William E. Kirwan Hall",
+      "area": "Entire Building",
+      "start": "12-03-2026 6:00 am",
       "finish": "12-03-2026 7:30 am",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in the office areas of the DTP/SCUB 4 Building. **Buildings supported by DTP/SCUB 4 will NOT be impacted**",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at William E. Kirwan Hall to test the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
-      "contact": "Chris O'Dea",
+      "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "atlantic-2": {
+    "manufacturing": {
       "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Wing 3",
-      "start": "11-30-2026 6:00 am",
-      "finish": "12-08-2026 4:00 pm",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
-      "impactType": "Planned",
-      "contact": "Elber Coreas",
+      "title": "Manufacturing Building",
+      "area": "North side, first floor of the building **See map attached**",
+      "start": "06-25-2026 11:50 am",
+      "finish": "",
+      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
+      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
+      "impactType": "Unplanned",
+      "contact": "Charles Ivey",
       "phone": "301-405-2222",
-      "attachments": []
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ]
     }
   }
 }
