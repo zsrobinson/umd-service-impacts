@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-03T06:46:00-05:00",
+  "fetchedAt": "2026-12-04T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -413,22 +413,22 @@
     },
     {
       "id": "atlantic",
-      "title": "Steam and heating outage in Wing 2",
+      "title": "Heating outage in Wing 3 for pipework repairs",
       "sourceTitle": "Atlantic Building",
       "section": "outages",
-      "notice": "emergency",
+      "notice": "planned",
       "resolved": false,
-      "start": "2026-12-02T06:00:00-05:00",
-      "end": "2026-12-02T13:00:00-05:00",
-      "area": "Wing 2",
-      "repairType": "Steam Outage, Heating Outage",
-      "description": "There will be a planned urgent steam outage in Wing 2 of the Atlantic Building that will impact heating in this area of the building to repair steam leaks on essential building equipment.",
+      "start": "2026-11-30T06:00:00-05:00",
+      "end": "2026-12-08T16:00:00-05:00",
+      "area": "Wing 3",
+      "repairType": "Heating Outage",
+      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
       "contacts": [
-        "Alonzo Banks"
+        "Elber Coreas"
       ],
       "phone": "301-405-2222",
       "attachments": [],
-      "category": "steam",
+      "category": "hvac",
       "services": [
         "Heating"
       ],
@@ -444,13 +444,13 @@
       "section": "outages",
       "notice": "unplanned",
       "resolved": false,
-      "start": "2026-11-28T19:00:00-05:00",
+      "start": "2026-11-29T12:00:00-05:00",
       "end": null,
       "area": "Entire Building(s)",
-      "repairType": "Steam Outage, Steam Pressure Reduction",
-      "description": "A planned campus-wide steam outage is currently impacting domestic hot water temperatures, building heating service, and steam-fired equipment. **Extended until further notice due to issues with steam equipment at the Central Heating Plant.**",
+      "repairType": "Campus Steam Pressure Reduction",
+      "description": "The campus is currently experiencing reduced steam pressure due to ongoing major repairs at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
       "contacts": [
-        "Randolph Bayer"
+        "Aynsley Toews"
       ],
       "phone": "301-405-2222",
       "attachments": [],
@@ -684,32 +684,6 @@
       ]
     },
     {
-      "id": "atlantic-2",
-      "title": "Heating outage in Wing 3 for pipework repairs",
-      "sourceTitle": "Atlantic Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-11-30T06:00:00-05:00",
-      "end": "2026-12-08T16:00:00-05:00",
-      "area": "Wing 3",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
-      "contacts": [
-        "Elber Coreas"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Heating"
-      ],
-      "precision": "building",
-      "places": [
-        "building-atlantic"
-      ]
-    },
-    {
       "id": "chincoteague-hall",
       "title": "Fire alarm and sprinkler testing",
       "sourceTitle": "Chincoteague Hall",
@@ -844,6 +818,60 @@
       "precision": "building",
       "places": [
         "building-manufacturing-building"
+      ]
+    },
+    {
+      "id": "turner-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Turner Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-15T06:00:00-05:00",
+      "end": "2026-12-15T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-turner-hall-visitor-center"
+      ]
+    },
+    {
+      "id": "ritchie-coliseum",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Ritchie Coliseum",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-14T06:00:00-05:00",
+      "end": "2026-12-14T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-ritchie-coliseum"
       ]
     }
   ]

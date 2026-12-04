@@ -1,6 +1,6 @@
 {
-  "pageHash": "fcb8897ca847ce10",
-  "changedAt": "2026-12-03T06:46:00-05:00",
+  "pageHash": "1cd0178d84fb7749",
+  "changedAt": "2026-12-04T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -28,6 +28,32 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "chincoteague-hall": {
+      "section": "outages",
+      "title": "Chincoteague Hall",
+      "area": "Entire Building",
+      "start": "12-10-2026 6:00 am",
+      "finish": "12-10-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "preinkert-hall": {
+      "section": "outages",
+      "title": "Preinkert Hall",
+      "area": "Entire Building",
+      "start": "12-09-2026 6:00 am",
+      "finish": "12-09-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "c-daniel-mote-jr-engineering-laboratory": {
       "section": "outages",
       "title": "C. Daniel Mote Jr., Engineering Laboratory Building",
@@ -38,6 +64,19 @@
       "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in rooms 1205, 1126, and 1130 at the C. Daniel Mote, Jr. Engineering Laboratory Building to install new electrical breakers.",
       "impactType": "Planned",
       "contact": "Joe Kselman",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "parren-j-mitchell-art-sociology": {
+      "section": "outages",
+      "title": "Parren J. Mitchell Art-Sociology Building",
+      "area": "Entire Building",
+      "start": "12-07-2026 6:00 am",
+      "finish": "12-08-2026 3:00 pm",
+      "repairType": "Fire Alarm System and Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -93,6 +132,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "william-e-kirwan-hall": {
+      "section": "outages",
+      "title": "William E. Kirwan Hall",
+      "area": "Entire Building",
+      "start": "12-03-2026 6:00 am",
+      "finish": "12-03-2026 7:30 am",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at William E. Kirwan Hall to test the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "mckeldin-library": {
       "section": "outages",
       "title": "McKeldin Library",
@@ -108,19 +160,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/McKeldin-Library---Loading-Dock-Closure%2C-Service-Parking-Lot-Closure%2C-December-3-%28Map%29.pdf"
       ]
     },
-    "atlantic": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Wing 2",
-      "start": "12-02-2026 6:00 am",
-      "finish": "12-02-2026 1:00 pm",
-      "repairType": "Steam Outage, Heating Outage",
-      "description": "There will be a planned urgent steam outage in Wing 2 of the Atlantic Building that will impact heating in this area of the building to repair steam leaks on essential building equipment.",
-      "impactType": "Emergency",
-      "contact": "Alonzo Banks",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "jimenez-hall": {
       "section": "outages",
       "title": "Jimenez Hall",
@@ -134,7 +173,7 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "atlantic-2": {
+    "atlantic": {
       "section": "outages",
       "title": "Atlantic Building",
       "area": "Wing 3",
@@ -151,12 +190,12 @@
       "section": "outages",
       "title": "Campus-Wide",
       "area": "Entire Building(s)",
-      "start": "11-28-2026 7:00 pm",
+      "start": "11-29-2026 12:00 pm",
       "finish": "",
-      "repairType": "Steam Outage, Steam Pressure Reduction",
-      "description": "A planned campus-wide steam outage is currently impacting domestic hot water temperatures, building heating service, and steam-fired equipment. **Extended until further notice due to issues with steam equipment at the Central Heating Plant.**",
+      "repairType": "Campus Steam Pressure Reduction",
+      "description": "The campus is currently experiencing reduced steam pressure due to ongoing major repairs at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
       "impactType": "Unplanned",
-      "contact": "Randolph Bayer",
+      "contact": "Aynsley Toews",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -228,6 +267,21 @@
       "contact": "Charles Ivey",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "manufacturing": {
+      "section": "outages",
+      "title": "Manufacturing Building",
+      "area": "North side, first floor of the building **See map attached**",
+      "start": "06-25-2026 11:50 am",
+      "finish": "",
+      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
+      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
+      "impactType": "Unplanned",
+      "contact": "Charles Ivey",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ]
     },
     "hagerstown-hall": {
       "section": "elevators",
@@ -315,12 +369,12 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
-    "chincoteague-hall": {
+    "turner-hall": {
       "section": "outages",
-      "title": "Chincoteague Hall",
+      "title": "Turner Hall",
       "area": "Entire Building",
-      "start": "12-10-2026 6:00 am",
-      "finish": "12-10-2026 3:00 pm",
+      "start": "12-15-2026 6:00 am",
+      "finish": "12-15-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
@@ -328,59 +382,18 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "preinkert-hall": {
+    "ritchie-coliseum": {
       "section": "outages",
-      "title": "Preinkert Hall",
+      "title": "Ritchie Coliseum",
       "area": "Entire Building",
-      "start": "12-09-2026 6:00 am",
-      "finish": "12-09-2026 3:00 pm",
+      "start": "12-14-2026 6:00 am",
+      "finish": "12-14-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "parren-j-mitchell-art-sociology": {
-      "section": "outages",
-      "title": "Parren J. Mitchell Art-Sociology Building",
-      "area": "Entire Building",
-      "start": "12-07-2026 6:00 am",
-      "finish": "12-08-2026 3:00 pm",
-      "repairType": "Fire Alarm System and Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "william-e-kirwan-hall": {
-      "section": "outages",
-      "title": "William E. Kirwan Hall",
-      "area": "Entire Building",
-      "start": "12-03-2026 6:00 am",
-      "finish": "12-03-2026 7:30 am",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at William E. Kirwan Hall to test the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "manufacturing": {
-      "section": "outages",
-      "title": "Manufacturing Building",
-      "area": "North side, first floor of the building **See map attached**",
-      "start": "06-25-2026 11:50 am",
-      "finish": "",
-      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
-      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
-      "impactType": "Unplanned",
-      "contact": "Charles Ivey",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
-      ]
     }
   }
 }
