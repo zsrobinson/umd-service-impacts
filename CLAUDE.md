@@ -15,7 +15,8 @@ is the daily update procedure. This file holds the conventions and the traps.
 - **Site changes**: everything under `src/`. Work on a branch and open a PR; `npm run build` must
   pass (it compiles the data, typechecks and bundles). Only `main` deploys: Cloudflare Workers
   Builds runs `npm run build` and `npx wrangler deploy` on every push to it. Never run
-  `wrangler deploy` yourself; `npx wrangler deploy --dry-run` checks `wrangler.jsonc`.
+  `wrangler deploy` yourself; `npx wrangler deploy --dry-run` checks `wrangler.jsonc`. The old
+  Vercel project now only redirects to the new address (`vercel.json`).
 
 ## Rules
 
