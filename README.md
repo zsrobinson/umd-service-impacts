@@ -30,6 +30,12 @@ reference/places.json ──────────────────▶�
 - **The site** (`src/`): Vite, React, Tailwind and shadcn/ui, with MapLibre GL and CARTO's free
   basemaps. Status ("In effect", "Upcoming", "Ended") is computed in the browser from the dates, so
   the map stays right between updates. Each notice has a link (`/#<id>`).
+- **`site.config.ts`**: the site's URL, name, title and description. `SITE_URL` is the only thing
+  to change when the site moves to its own domain.
+- **`scripts/vite-plugin-seo.ts`**: fills index.html's head tags (canonical, Open Graph, JSON-LD)
+  from `site.config.ts`, and at build time prerenders the current and upcoming notices into
+  `<div id="root">` (for search engines and readers without JavaScript; React replaces it on mount)
+  and writes `robots.txt` and `sitemap.xml` into `dist/`.
 
 ## Commands
 
