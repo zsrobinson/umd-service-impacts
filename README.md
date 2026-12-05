@@ -70,7 +70,7 @@ then `npx wrangler deploy` on every push to `main`, which publishes <https://ter
 Other branches don't deploy, so check them with `npm run build` and `npx vite preview`.
 `public/_headers` makes browsers revalidate `/data/*` on every visit and cache the hashed assets
 for a year. Don't run `wrangler deploy` by hand; `npx wrangler deploy --dry-run` checks the
-config. (`vercel.json` is left over from the old host.)
+config. The old Vercel project now only redirects every path to the new address (`vercel.json`).
 
 ## License and data
 
