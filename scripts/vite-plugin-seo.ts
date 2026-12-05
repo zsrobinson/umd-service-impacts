@@ -166,12 +166,12 @@ function prerender(d: ImpactFile, now: number) {
 <div class="pre-side">
 <header class="pre-head">
 <h1><span class="pre-mark" aria-hidden="true">${MARK}</span>${esc(SITE_NAME)}</h1>
-<p>Outages and closures on the College Park campus · Checked ${time(d.checkedAt, checkedText)}</p>
+<p>Unofficial · Outages and closures at UMD College Park · Checked ${time(d.checkedAt, checkedText)}</p>
 </header>
 <p class="pre-intro">An unofficial list of the service outages, road closures and elevator work on the University of Maryland, College Park campus that are in effect or coming up, as posted on <a href="${source}">Facilities Management's service impacts page</a> at the last check. Times are Eastern.</p>
 ${section("pre-now", "In effect", active, COLORS.active, true, "No service impacts are in effect right now.")}
 ${section("pre-upcoming", "Upcoming", upcoming, COLORS.upcoming, false, "Nothing scheduled yet.")}
-<footer class="pre-foot">Unofficial; not affiliated with the University of Maryland. Parsed daily from <a href="${source}">Facilities Management's notices</a>; locations are best-effort.</footer>
+<footer class="pre-foot">${esc(SITE_NAME)} is unofficial and not affiliated with the University of Maryland. Parsed daily from <a href="${source}">Facilities Management's notices</a>; locations are best-effort.</footer>
 </div>
 <div class="pre-map"><noscript><p>The interactive map needs JavaScript. The notices are listed on the left.</p></noscript></div>
 </div>`

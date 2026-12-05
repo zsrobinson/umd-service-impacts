@@ -1,0 +1,15 @@
+// Cloudflare Workers deploy: static assets only, no Worker script. Workers Builds runs
+// `npm run build` then `npx wrangler deploy` on every push to main. Cache headers: public/_headers.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "terpoutages",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "terpoutages.zsrobinson.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./dist"
+  }
+}
