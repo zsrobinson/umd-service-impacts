@@ -16,6 +16,8 @@ import { CATEGORIES, STATUS, compareImpacts, formatDateTime, statusOf } from "@/
 import { cn } from "@/lib/utils"
 import type { Category, ImpactData, ImpactFile } from "@/types"
 
+import { SITE_NAME } from "../site.config.ts"
+
 type View = "now" | "upcoming" | "all"
 // The check runs daily; after a day and a half without one, something is broken.
 const STALE_AFTER = 36 * 36e5
@@ -200,10 +202,10 @@ export default function App() {
           <span className="flex size-6 items-center justify-center rounded-md bg-foreground text-background">
             <TriangleAlert className="size-3.5" />
           </span>
-          UMD Service Impacts
+          {SITE_NAME}
         </h1>
         <p className="mt-1 text-xs text-muted-foreground">
-          Outages and closures on the College Park campus
+          Unofficial · Outages and closures at UMD College Park
           {data && (
             <>
               {" · "}
@@ -230,7 +232,7 @@ export default function App() {
 
   const footer = (
     <footer className="border-t px-4 py-2.5 text-[11px] leading-relaxed text-muted-foreground">
-      Unofficial. Parsed daily from{" "}
+      {SITE_NAME} is unofficial and not affiliated with the University of Maryland. Parsed daily from{" "}
       <a href={data?.source} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-foreground">
         Facilities Management's notices
       </a>

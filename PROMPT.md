@@ -1,7 +1,8 @@
 # Daily update
 
 Run `node scripts/daily.mjs` (no `npm install` needed) and act on its exit code. Read nothing else
-first.
+first. The script's push to `main` is the deploy: Cloudflare Workers Builds rebuilds
+<https://terpoutages.zsrobinson.com> from it. Never deploy by hand.
 
 - **0**: done. Either the page is unchanged (the script recorded the check and pushed it), or the
   script already applied the changes, committed and pushed. Reply with its last line and stop.

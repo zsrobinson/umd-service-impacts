@@ -1,7 +1,10 @@
-# UMD Service Impacts
+# Terp Outages
+
+<https://terpoutages.zsrobinson.com>
 
 A map of the outages, road closures and elevator work that University of Maryland Facilities
-Management posts at <https://facilities.umd.edu/info-resources/service-impacts>. Unofficial.
+Management posts at <https://facilities.umd.edu/info-resources/service-impacts>. Unofficial and not affiliated with
+the university.
 
 The page isn't machine-readable, so an LLM reads it once a day and writes structured data
 (`data/impacts.source.json`); the site itself never changes. Instructions for that daily run are in
@@ -31,7 +34,7 @@ reference/places.json ──────────────────▶�
   basemaps. Status ("In effect", "Upcoming", "Ended") is computed in the browser from the dates, so
   the map stays right between updates. Each notice has a link (`/#<id>`).
 - **`site.config.ts`**: the site's URL, name, title and description. `SITE_URL` is the only thing
-  to change when the site moves to its own domain.
+  to change if the site moves to another domain.
 - **`scripts/vite-plugin-seo.ts`**: fills index.html's head tags (canonical, Open Graph, JSON-LD)
   from `site.config.ts`, and at build time prerenders the current and upcoming notices into
   `<div id="root">` (for search engines and readers without JavaScript; React replaces it on mount)
@@ -62,9 +65,12 @@ repository in Claude Code and type `/update`.
 
 ## Deploying
 
-Vercel, from this repository: every push to `main` deploys <https://umd-service-impacts.vercel.app>,
-and every other branch gets a preview. `vercel.json` makes browsers revalidate `/data/*` on every
-visit and cache the hashed assets for a year.
+Cloudflare Workers, static assets only (`wrangler.jsonc`). Workers Builds runs `npm run build`
+then `npx wrangler deploy` on every push to `main`, which publishes <https://terpoutages.zsrobinson.com>.
+Other branches don't deploy, so check them with `npm run build` and `npx vite preview`.
+`public/_headers` makes browsers revalidate `/data/*` on every visit and cache the hashed assets
+for a year. Don't run `wrangler deploy` by hand; `npx wrangler deploy --dry-run` checks the
+config. (`vercel.json` is left over from the old host.)
 
 ## License and data
 
