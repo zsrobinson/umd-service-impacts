@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-04T06:46:00-05:00",
+  "fetchedAt": "2026-12-06T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -357,33 +357,29 @@
     },
     {
       "id": "mckeldin-library",
-      "title": "South loading dock and service parking closed for crane setup",
+      "title": "Elevator car 3 modernization",
       "sourceTitle": "McKeldin Library",
-      "section": "outages",
+      "section": "elevators",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-03T06:00:00-05:00",
-      "end": "2026-12-03T15:00:00-05:00",
-      "area": "South side loading dock area and service vehicle parking spaces.",
-      "repairType": "Loading Dock Closure, Parking Space Closures",
-      "description": "The loading dock area and the service parking spaces on the south side of McKeldin Library will be closed to accommodate the setup of a crane and delivery related to the elevator modernization project.",
+      "start": "2026-11-18T06:00:00-05:00",
+      "end": "2027-03-31T16:00:00-04:00",
+      "area": "Elevator Car 3",
+      "repairType": "Elevator modernization",
+      "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
       "contacts": [
         "Chris O'Dea"
       ],
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/McKeldin-Library---Loading-Dock-Closure%2C-Service-Parking-Lot-Closure%2C-December-3-%28Map%29.pdf"
-      ],
-      "category": "parking",
+      "attachments": [],
+      "category": "elevator",
       "services": [
-        "Loading dock",
-        "Parking"
+        "Elevator"
       ],
-      "precision": "approximate",
+      "precision": "building",
       "places": [
         "building-theodore-r-mckeldin-library"
-      ],
-      "locationNote": "Only the south side loading dock and service parking spaces are closed; shown at the building."
+      ]
     },
     {
       "id": "c-daniel-mote-jr-engineering-laboratory",
@@ -598,32 +594,6 @@
       ]
     },
     {
-      "id": "mckeldin-library-2",
-      "title": "Elevator car 3 modernization",
-      "sourceTitle": "McKeldin Library",
-      "section": "elevators",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-11-18T06:00:00-05:00",
-      "end": "2027-03-31T16:00:00-04:00",
-      "area": "Elevator Car 3",
-      "repairType": "Elevator modernization",
-      "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
-      "contacts": [
-        "Chris O'Dea"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "elevator",
-      "services": [
-        "Elevator"
-      ],
-      "precision": "building",
-      "places": [
-        "building-theodore-r-mckeldin-library"
-      ]
-    },
-    {
       "id": "avrum-gudelsky-veterinary-center",
       "title": "Lab compressed air and vacuum outage",
       "sourceTitle": "Avrum Gudelsky Veterinary Center",
@@ -656,32 +626,6 @@
         }
       ],
       "locationNote": "The notice doesn't say where the Avrum Gudelsky Veterinary Center is and it isn't in the map data, so it is pinned at the centre of campus."
-    },
-    {
-      "id": "dtp-scub-4",
-      "title": "Electrical outage in the office areas",
-      "sourceTitle": "DTP/SCUB 4 Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-03T06:30:00-05:00",
-      "end": "2026-12-03T07:30:00-05:00",
-      "area": "Office Area of the Building",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in the office areas of the DTP/SCUB 4 Building. **Buildings supported by DTP/SCUB 4 will NOT be impacted**",
-      "contacts": [
-        "Chris O'Dea"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "electrical",
-      "services": [
-        "Power"
-      ],
-      "precision": "building",
-      "places": [
-        "building-satellite-central-utilities-building-scub-4"
-      ]
     },
     {
       "id": "chincoteague-hall",
@@ -766,33 +710,6 @@
       ]
     },
     {
-      "id": "william-e-kirwan-hall",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "William E. Kirwan Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-03T06:00:00-05:00",
-      "end": "2026-12-03T07:30:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at William E. Kirwan Hall to test the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-william-e-kirwan-hall"
-      ]
-    },
-    {
       "id": "manufacturing",
       "title": "HVAC outage on the north side of the first floor",
       "sourceTitle": "Manufacturing Building",
@@ -873,6 +790,147 @@
       "places": [
         "building-ritchie-coliseum"
       ]
+    },
+    {
+      "id": "jull-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Jull Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-18T06:00:00-05:00",
+      "end": "2026-12-18T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-jull-hall"
+      ]
+    },
+    {
+      "id": "wye-oak",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Wye Oak Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-17T06:00:00-05:00",
+      "end": "2026-12-17T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-wye-oak-building"
+      ]
+    },
+    {
+      "id": "riggs-alumni-center",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Riggs Alumni Center",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-16T06:00:00-05:00",
+      "end": "2026-12-16T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-samuel-riggs-iv-alumni-center"
+      ]
+    },
+    {
+      "id": "martin-hall",
+      "title": "Hot and cold water outage to repair a leak",
+      "sourceTitle": "Martin Hall",
+      "section": "outages",
+      "notice": "unplanned",
+      "resolved": false,
+      "start": "2026-12-04T14:30:00-05:00",
+      "end": "2026-12-04T16:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Domestic Cold and Hot Water Outage",
+      "description": "To repair leak in domestic water line",
+      "contacts": [
+        "Daniel Narh"
+      ],
+      "phone": "+1 301 405 1108",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Martin-Hall-Water-Outage.pdf"
+      ],
+      "category": "water",
+      "services": [
+        "Hot water",
+        "Cold water"
+      ],
+      "precision": "building",
+      "places": [
+        "building-glenn-l-martin-hall"
+      ]
+    },
+    {
+      "id": "terrapin-trail-garage-pedestrian-bridge-closure",
+      "title": "Pedestrian bridge to Lot SS1 closed for repairs",
+      "sourceTitle": "Terrapin Trail Garage Pedestrian Bridge Closure",
+      "section": "roads",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-22T06:00:00-05:00",
+      "end": "2027-01-22T18:00:00-05:00",
+      "area": "Pedestrian Bridge over Campus Creek between Terrapin Trail Garage and Parking Lot SS1",
+      "repairType": "Parking lot and pedestrian bridge closure",
+      "description": "To make structural repairs to pedestrian bridge",
+      "contacts": [
+        "Raquel Gayle"
+      ],
+      "phone": "+1 301 405 1843",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/TT-Pedestrian-Bridge-Closure-MAP-Dec-22---Jan-22.pdf"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Pedestrian bridge",
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "parking-lot-ss1",
+        "road-terrapin-trail"
+      ],
+      "locationNote": "The bridge crosses Campus Creek between the Terrapin Trail Garage and Lot SS1; shown at the lot and road."
     }
   ]
 }
