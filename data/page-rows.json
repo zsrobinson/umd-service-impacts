@@ -1,6 +1,6 @@
 {
-  "pageHash": "7dd6fe2c5e77dc58",
-  "changedAt": "2026-12-06T06:46:00-05:00",
+  "pageHash": "dbb27858348ce266",
+  "changedAt": "2026-12-08T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -10,6 +10,45 @@
       "finish": "12-31-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "jull-hall": {
+      "section": "outages",
+      "title": "Jull Hall",
+      "area": "Entire Building",
+      "start": "12-18-2026 6:00 am",
+      "finish": "12-18-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "wye-oak": {
+      "section": "outages",
+      "title": "Wye Oak Building",
+      "area": "Entire Building",
+      "start": "12-17-2026 6:00 am",
+      "finish": "12-17-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "riggs-alumni-center": {
+      "section": "outages",
+      "title": "Riggs Alumni Center",
+      "area": "Entire Building",
+      "start": "12-16-2026 6:00 am",
+      "finish": "12-16-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
@@ -98,7 +137,7 @@
       "title": "Parren J. Mitchell Art-Sociology Building",
       "area": "Entire Building",
       "start": "12-07-2026 6:00 am",
-      "finish": "12-08-2026 3:00 pm",
+      "finish": "12-07-2026 3:00 pm",
       "repairType": "Fire Alarm System and Suppression Testing and Inspection",
       "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
@@ -116,32 +155,6 @@
       "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
       "impactType": "Planned",
       "contact": "Cornell Jones",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "brendan-iribe-center": {
-      "section": "outages",
-      "title": "Brendan Iribe Center",
-      "area": "Entire Building.",
-      "start": "12-05-2026 6:00 am",
-      "finish": "12-05-2026 6:00 pm",
-      "repairType": "Air Conditioning Outage, Elevated Chilled Water Temperatures",
-      "description": "There will be an air conditioning outage at the Brendan Iribe Center due to electrical work/activities related to the Stanley R. Zupnik Hall project. Brendan Iribe Center cooling towers are located on the roof of Stanley R. Zupnik Hall.",
-      "impactType": "Planned",
-      "contact": "Teon Saunders",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "shoemaker": {
-      "section": "outages",
-      "title": "Shoemaker Building",
-      "area": "Entire Building",
-      "start": "12-04-2026 6:00 am",
-      "finish": "12-04-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -176,24 +189,11 @@
       "title": "Campus-Wide",
       "area": "Entire Building(s)",
       "start": "11-29-2026 12:00 pm",
-      "finish": "",
+      "finish": "12-07-2026 12:00 pm",
       "repairType": "Campus Steam Pressure Reduction",
       "description": "The campus is currently experiencing reduced steam pressure due to ongoing major repairs at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
       "impactType": "Unplanned",
       "contact": "Aynsley Toews",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "biology-psychology": {
-      "section": "outages",
-      "title": "Biology-Psychology Building",
-      "area": "Rooms 4213, 4219, 4219C, and 4219D.",
-      "start": "11-20-2026 6:00 am",
-      "finish": "12-04-2026 5:00 pm",
-      "repairType": "Renovation Work",
-      "description": "The demolition work related to renovations will occur in rooms 4213, 4219, 4219C, and 4219D of the Biology-Psychology Building.",
-      "impactType": "Planned",
-      "contact": "Adesanmi Fajemisin",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -266,6 +266,21 @@
       "phone": "301-405-2222",
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ]
+    },
+    "terrapin-trail-garage-pedestrian-bridge-closure": {
+      "section": "roads",
+      "title": "Terrapin Trail Garage Pedestrian Bridge Closure",
+      "area": "Pedestrian Bridge over Campus Creek between Terrapin Trail Garage and Parking Lot SS1",
+      "start": "12-22-2026 6:00 am",
+      "finish": "01-22-2027 6:00 pm",
+      "repairType": "Parking lot and pedestrian bridge closure",
+      "description": "To make structural repairs to pedestrian bridge",
+      "impactType": "Planned",
+      "contact": "Raquel Gayle",
+      "phone": "+1 301 405 1843",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/TT-Pedestrian-Bridge-Closure-MAP-Dec-22---Jan-22.pdf"
       ]
     },
     "stadium-drive": {
@@ -354,74 +369,44 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "jull-hall": {
+    "chemical-nuclear-engineering": {
       "section": "outages",
-      "title": "Jull Hall",
+      "title": "Chemical and Nuclear Engineering Building",
       "area": "Entire Building",
-      "start": "12-18-2026 6:00 am",
-      "finish": "12-18-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "start": "12-12-2026 7:00 am",
+      "finish": "12-12-2026 4:00 pm",
+      "repairType": "Domestic Hot and Cold Water Outage",
+      "description": "There will be a planned domestic hot and cold water outage that will impact sinks, drinking water, toilets, and showers at the Chemical and Nuclear Engineering Building to allow for repairs to a leaking water main to the building.",
       "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "wye-oak": {
-      "section": "outages",
-      "title": "Wye Oak Building",
-      "area": "Entire Building",
-      "start": "12-17-2026 6:00 am",
-      "finish": "12-17-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "riggs-alumni-center": {
-      "section": "outages",
-      "title": "Riggs Alumni Center",
-      "area": "Entire Building",
-      "start": "12-16-2026 6:00 am",
-      "finish": "12-16-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "martin-hall": {
-      "section": "outages",
-      "title": "Martin Hall",
-      "area": "Entire Building",
-      "start": "12-04-2026 2:30 pm",
-      "finish": "12-04-2026 4:00 pm",
-      "repairType": "Domestic Cold and Hot Water Outage",
-      "description": "To repair leak in domestic water line",
-      "impactType": "Unplanned",
       "contact": "Daniel Narh",
-      "phone": "+1 301 405 1108",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Martin-Hall-Water-Outage.pdf"
-      ]
+      "phone": "301-405-2222",
+      "attachments": []
     },
-    "terrapin-trail-garage-pedestrian-bridge-closure": {
-      "section": "roads",
-      "title": "Terrapin Trail Garage Pedestrian Bridge Closure",
-      "area": "Pedestrian Bridge over Campus Creek between Terrapin Trail Garage and Parking Lot SS1",
-      "start": "12-22-2026 6:00 am",
-      "finish": "01-22-2027 6:00 pm",
-      "repairType": "Parking lot and pedestrian bridge closure",
-      "description": "To make structural repairs to pedestrian bridge",
+    "energy-research-facility": {
+      "section": "outages",
+      "title": "Energy Research Facility",
+      "area": "Entire Building",
+      "start": "12-08-2026 6:00 am",
+      "finish": "12-08-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Energy Research Facility to test the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
-      "contact": "Raquel Gayle",
-      "phone": "+1 301 405 1843",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/TT-Pedestrian-Bridge-Closure-MAP-Dec-22---Jan-22.pdf"
-      ]
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "v-williams-computer-science-instructional-center": {
+      "section": "outages",
+      "title": "A.V. Williams Building, Computer Science Instructional Center",
+      "area": "Entire Building(s)",
+      "start": "12-07-2026 11:30 am",
+      "finish": "",
+      "repairType": "Heating Outage",
+      "description": "There is currently an emergency heating outage impacting the A.V. Williams Building and the Computer Science Instructional Center for urgent repairs to leaking HVAC heating pipework in the building.",
+      "impactType": "Planned",
+      "contact": "Charles Ivey",
+      "phone": "301-405-2222",
+      "attachments": []
     }
   }
 }
