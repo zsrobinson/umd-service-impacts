@@ -1,6 +1,6 @@
 {
-  "pageHash": "dbb27858348ce266",
-  "changedAt": "2026-12-08T06:46:00-05:00",
+  "pageHash": "185ecde9711877e3",
+  "changedAt": "2026-12-09T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -80,6 +80,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "chemical-nuclear-engineering": {
+      "section": "outages",
+      "title": "Chemical and Nuclear Engineering Building",
+      "area": "Entire Building",
+      "start": "12-12-2026 7:00 am",
+      "finish": "12-12-2026 4:00 pm",
+      "repairType": "Domestic Hot and Cold Water Outage",
+      "description": "There will be a planned domestic hot and cold water outage that will impact sinks, drinking water, toilets, and showers at the Chemical and Nuclear Engineering Building to allow for repairs to a leaking water main to the building.",
+      "impactType": "Planned",
+      "contact": "Daniel Narh",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "manufacturing-m1101-ac": {
       "section": "outages",
       "title": "Manufacturing Building",
@@ -119,6 +132,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "energy-research-facility": {
+      "section": "outages",
+      "title": "Energy Research Facility",
+      "area": "Entire Building",
+      "start": "12-08-2026 6:00 am",
+      "finish": "12-08-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Energy Research Facility to test the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "c-daniel-mote-jr-engineering-laboratory": {
       "section": "outages",
       "title": "C. Daniel Mote Jr., Engineering Laboratory Building",
@@ -132,29 +158,16 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "parren-j-mitchell-art-sociology": {
+    "v-williams-computer-science-instructional-center": {
       "section": "outages",
-      "title": "Parren J. Mitchell Art-Sociology Building",
-      "area": "Entire Building",
-      "start": "12-07-2026 6:00 am",
-      "finish": "12-07-2026 3:00 pm",
-      "repairType": "Fire Alarm System and Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
+      "title": "A.V. Williams Building, Computer Science Instructional Center",
+      "area": "Entire Building(s)",
+      "start": "12-07-2026 11:30 am",
+      "finish": "12-08-2026 10:30 am",
+      "repairType": "Heating Outage",
+      "description": "There is currently an emergency heating outage impacting the A.V. Williams Building and the Computer Science Instructional Center for urgent repairs to leaking HVAC heating pipework in the building.",
       "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "avrum-gudelsky-veterinary-center": {
-      "section": "outages",
-      "title": "Avrum Gudelsky Veterinary Center",
-      "area": "Entire Building.",
-      "start": "12-07-2026 6:00 am",
-      "finish": "12-07-2026 12:00 pm",
-      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
-      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
-      "impactType": "Planned",
-      "contact": "Cornell Jones",
+      "contact": "Charles Ivey",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -184,23 +197,10 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "campus-wide": {
-      "section": "outages",
-      "title": "Campus-Wide",
-      "area": "Entire Building(s)",
-      "start": "11-29-2026 12:00 pm",
-      "finish": "12-07-2026 12:00 pm",
-      "repairType": "Campus Steam Pressure Reduction",
-      "description": "The campus is currently experiencing reduced steam pressure due to ongoing major repairs at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
-      "impactType": "Unplanned",
-      "contact": "Aynsley Toews",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "animal-sciences-agricultural-engineering": {
       "section": "outages",
       "title": "Animal Sciences / Agricultural Engineering Building",
-      "area": "Wing 1 - Perimeter Office Areas, All Floors.",
+      "area": "Wing 1 - Perimeter Office Areas, All Floors **As of 12/8/26: Fourth Floor is Only Impacted**",
       "start": "10-28-2026 10:00 am",
       "finish": "",
       "repairType": "Heating Outage",
@@ -369,42 +369,85 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "chemical-nuclear-engineering": {
+    "ellicott-area-dining-hall": {
       "section": "outages",
-      "title": "Chemical and Nuclear Engineering Building",
+      "title": "Ellicott Area Dining Hall",
       "area": "Entire Building",
-      "start": "12-12-2026 7:00 am",
-      "finish": "12-12-2026 4:00 pm",
-      "repairType": "Domestic Hot and Cold Water Outage",
-      "description": "There will be a planned domestic hot and cold water outage that will impact sinks, drinking water, toilets, and showers at the Chemical and Nuclear Engineering Building to allow for repairs to a leaking water main to the building.",
-      "impactType": "Planned",
-      "contact": "Daniel Narh",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "energy-research-facility": {
-      "section": "outages",
-      "title": "Energy Research Facility",
-      "area": "Entire Building",
-      "start": "12-08-2026 6:00 am",
-      "finish": "12-08-2026 3:00 pm",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Energy Research Facility to test the building's fire alarm, sprinkler, and suppression systems.",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "v-williams-computer-science-instructional-center": {
+    "south-campus-dining-hall": {
       "section": "outages",
-      "title": "A.V. Williams Building, Computer Science Instructional Center",
-      "area": "Entire Building(s)",
-      "start": "12-07-2026 11:30 am",
-      "finish": "",
-      "repairType": "Heating Outage",
-      "description": "There is currently an emergency heating outage impacting the A.V. Williams Building and the Computer Science Instructional Center for urgent repairs to leaking HVAC heating pipework in the building.",
+      "title": "South Campus Dining Hall",
+      "area": "Entire Building",
+      "start": "12-22-2026 6:00 am",
+      "finish": "12-22-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
-      "contact": "Charles Ivey",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "yahentamitsi-dining-hall": {
+      "section": "outages",
+      "title": "Yahentamitsi Dining Hall",
+      "area": "Entire Building",
+      "start": "12-21-2026 6:00 am",
+      "finish": "12-21-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "dtp-scub-2": {
+      "section": "outages",
+      "title": "DTP/SCUB 2",
+      "area": "Exterior sidewalk north of the building along Parking Lot A",
+      "start": "12-11-2026 7:00 am",
+      "finish": "01-15-2027 5:30 pm",
+      "repairType": "Sidewalk Railing Repairs",
+      "description": "A sidewalk railing will be repaired along the north side of the DTP/SCUB 2 building near Parking Lot A, which is not expected to impact sidewalk accessibility to pedestrians.",
+      "impactType": "Planned",
+      "contact": "Frank Dudley",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
+      ]
+    },
+    "cole-student-activities": {
+      "section": "outages",
+      "title": "Cole Student Activities Building",
+      "area": "North of Jones Hill House along Fieldhouse Drive",
+      "start": "12-09-2026 7:00 am",
+      "finish": "12-10-2026 4:00 pm",
+      "repairType": "Exterior Sidewalk Closure",
+      "description": "There will be a sidewalk closure north of Jones Hill House along Fieldhouse Drive to accommodate equipment needed for a press conference inside the building.",
+      "impactType": "Planned",
+      "contact": "Allie Hanlon",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-Jones-Hill-House-along-Fieldhouse-Drive%2C-Sidewalk-Closure%2C-December-9---December-10-%28Map%29.png"
+      ]
+    },
+    "edward-st-john-learning-teaching-center": {
+      "section": "elevators",
+      "title": "Edward St. John Learning & Teaching Center",
+      "area": "Elevator Car 4",
+      "start": "12-08-2026 6:40 pm",
+      "finish": "",
+      "repairType": "Elevator Outage",
+      "description": "Emergency repairs",
+      "impactType": "Emergency",
+      "contact": "Leroy Houston",
       "phone": "301-405-2222",
       "attachments": []
     }

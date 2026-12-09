@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-08T06:46:00-05:00",
+  "fetchedAt": "2026-12-09T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -305,7 +305,7 @@
       "resolved": false,
       "start": "2026-10-28T10:00:00-04:00",
       "end": null,
-      "area": "Wing 1 - Perimeter Office Areas, All Floors.",
+      "area": "Wing 1 - Perimeter Office Areas, All Floors",
       "repairType": "Heating Outage",
       "description": "HVAC heating outage is impacting the outside perimeter office areas on all floors of Wing 1 at the Animal Sciences / Agricultural Engineering Building due to emergency repairs needed on HVAC-related pipework.",
       "contacts": [
@@ -408,34 +408,6 @@
       ]
     },
     {
-      "id": "campus-wide",
-      "title": "Campus-wide steam outage",
-      "sourceTitle": "Campus-Wide",
-      "section": "outages",
-      "notice": "unplanned",
-      "resolved": false,
-      "start": "2026-11-29T12:00:00-05:00",
-      "end": "2026-12-07T12:00:00-05:00",
-      "area": "Entire Building(s)",
-      "repairType": "Campus Steam Pressure Reduction",
-      "description": "The campus is currently experiencing reduced steam pressure due to ongoing major repairs at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
-      "contacts": [
-        "Aynsley Toews"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "steam",
-      "services": [
-        "Heating",
-        "Hot water"
-      ],
-      "precision": "campus-wide",
-      "places": [
-        "building-umcp-chp-plant"
-      ],
-      "locationNote": "Affects the whole campus; shown at the energy plant."
-    },
-    {
       "id": "jimenez-hall",
       "title": "Air conditioning outage in basement and first-floor classrooms",
       "sourceTitle": "Jimenez Hall",
@@ -515,40 +487,6 @@
       ]
     },
     {
-      "id": "avrum-gudelsky-veterinary-center",
-      "title": "Lab compressed air and vacuum outage",
-      "sourceTitle": "Avrum Gudelsky Veterinary Center",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-07T06:00:00-05:00",
-      "end": "2026-12-07T12:00:00-05:00",
-      "area": "Entire Building.",
-      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
-      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
-      "contacts": [
-        "Cornell Jones"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "other",
-      "services": [
-        "Lab compressed air",
-        "Lab vacuum"
-      ],
-      "precision": "approximate",
-      "places": [
-        {
-          "label": "Avrum Gudelsky Veterinary Center (location not given)",
-          "point": [
-            -76.9426,
-            38.9861
-          ]
-        }
-      ],
-      "locationNote": "The notice doesn't say where the Avrum Gudelsky Veterinary Center is and it isn't in the map data, so it is pinned at the centre of campus."
-    },
-    {
       "id": "chincoteague-hall",
       "title": "Fire alarm and sprinkler testing",
       "sourceTitle": "Chincoteague Hall",
@@ -602,33 +540,6 @@
         "building-preinkert-field-house"
       ],
       "locationNote": "Shown at Preinkert Field House, the closest match in the map data for Preinkert Hall."
-    },
-    {
-      "id": "parren-j-mitchell-art-sociology",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Parren J. Mitchell Art-Sociology Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-07T06:00:00-05:00",
-      "end": "2026-12-07T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm System and Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Parren J. Mitchell Art-Sociology Building to test the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-parren-mitchell-art-sociology-building"
-      ]
     },
     {
       "id": "manufacturing",
@@ -886,7 +797,7 @@
       "notice": "planned",
       "resolved": false,
       "start": "2026-12-07T11:30:00-05:00",
-      "end": null,
+      "end": "2026-12-08T10:30:00-05:00",
       "area": "Entire Building(s)",
       "repairType": "Heating Outage",
       "description": "There is currently an emergency heating outage impacting the A.V. Williams Building and the Computer Science Instructional Center for urgent repairs to leaking HVAC heating pipework in the building.",
@@ -903,6 +814,174 @@
       "places": [
         "building-computer-science-instructional-center",
         "building-a-v-williams-building"
+      ]
+    },
+    {
+      "id": "ellicott-area-dining-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Ellicott Area Dining Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-23T06:00:00-05:00",
+      "end": "2026-12-23T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-ellicott-hall"
+      ],
+      "locationNote": "The Ellicott Area Dining Hall is not in the map data; shown at Ellicott Hall."
+    },
+    {
+      "id": "south-campus-dining-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "South Campus Dining Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-22T06:00:00-05:00",
+      "end": "2026-12-22T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-south-campus-dining-hall"
+      ]
+    },
+    {
+      "id": "yahentamitsi-dining-hall",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "Yahentamitsi Dining Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-21T06:00:00-05:00",
+      "end": "2026-12-21T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-yahentamitsi-dining-hall"
+      ]
+    },
+    {
+      "id": "dtp-scub-2",
+      "title": "Sidewalk railing repair north of SCUB 2",
+      "sourceTitle": "DTP/SCUB 2",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-11T07:00:00-05:00",
+      "end": "2027-01-15T17:30:00-05:00",
+      "area": "Exterior sidewalk north of the building along Parking Lot A",
+      "repairType": "Sidewalk Railing Repairs",
+      "description": "A sidewalk railing will be repaired along the north side of the DTP/SCUB 2 building near Parking Lot A, which is not expected to impact sidewalk accessibility to pedestrians.",
+      "contacts": [
+        "Frank Dudley"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-satellite-central-utilities-building-scub-2",
+        "parking-lot-a"
+      ],
+      "locationNote": "The work is on the sidewalk north of the building along Lot A; shown at both."
+    },
+    {
+      "id": "cole-student-activities",
+      "title": "Sidewalk closed along Fieldhouse Drive for press conference equipment",
+      "sourceTitle": "Cole Student Activities Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-09T07:00:00-05:00",
+      "end": "2026-12-10T16:00:00-05:00",
+      "area": "North of Jones Hill House along Fieldhouse Drive",
+      "repairType": "Exterior Sidewalk Closure",
+      "description": "There will be a sidewalk closure north of Jones Hill House along Fieldhouse Drive to accommodate equipment needed for a press conference inside the building.",
+      "contacts": [
+        "Allie Hanlon"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-Jones-Hill-House-along-Fieldhouse-Drive%2C-Sidewalk-Closure%2C-December-9---December-10-%28Map%29.png"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-jones-hill-house",
+        "road-fieldhouse-drive"
+      ],
+      "locationNote": "Only the sidewalk north of Jones Hill House along Fieldhouse Drive is closed."
+    },
+    {
+      "id": "edward-st-john-learning-teaching-center",
+      "title": "Elevator car 4 out of service",
+      "sourceTitle": "Edward St. John Learning & Teaching Center",
+      "section": "elevators",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-08T18:40:00-05:00",
+      "end": null,
+      "area": "Elevator Car 4",
+      "repairType": "Elevator Outage",
+      "description": "Emergency repairs",
+      "contacts": [
+        "Leroy Houston"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "elevator",
+      "services": [
+        "Elevator"
+      ],
+      "precision": "building",
+      "places": [
+        "building-edward-st-john-learning-and-teaching-center"
       ]
     }
   ]
