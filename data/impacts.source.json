@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-09T06:46:00-05:00",
+  "fetchedAt": "2026-12-10T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -356,58 +356,6 @@
       ]
     },
     {
-      "id": "c-daniel-mote-jr-engineering-laboratory",
-      "title": "Electrical outage in rooms 1205, 1126 and 1130",
-      "sourceTitle": "C. Daniel Mote Jr., Engineering Laboratory Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-08T05:00:00-05:00",
-      "end": "2026-12-08T08:00:00-05:00",
-      "area": "Rooms 1205, 1126, 1130",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in rooms 1205, 1126, and 1130 at the C. Daniel Mote, Jr. Engineering Laboratory Building to install new electrical breakers.",
-      "contacts": [
-        "Joe Kselman"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "electrical",
-      "services": [
-        "Power"
-      ],
-      "precision": "building",
-      "places": [
-        "building-engineering-laboratory-building"
-      ]
-    },
-    {
-      "id": "atlantic",
-      "title": "Heating outage in Wing 3 for pipework repairs",
-      "sourceTitle": "Atlantic Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-11-30T06:00:00-05:00",
-      "end": "2026-12-08T16:00:00-05:00",
-      "area": "Wing 3",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
-      "contacts": [
-        "Elber Coreas"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Heating"
-      ],
-      "precision": "building",
-      "places": [
-        "building-atlantic"
-      ]
-    },
-    {
       "id": "jimenez-hall",
       "title": "Air conditioning outage in basement and first-floor classrooms",
       "sourceTitle": "Jimenez Hall",
@@ -515,8 +463,8 @@
     },
     {
       "id": "preinkert-hall",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Preinkert Hall",
+      "title": "Canceled: fire alarm and sprinkler testing",
+      "sourceTitle": "**CANCELED** Preinkert Hall",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
@@ -524,7 +472,7 @@
       "end": "2026-12-09T15:00:00-05:00",
       "area": "Entire Building",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "description": "**CANCELED** To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "contacts": [
         "Clarence Brown"
       ],
@@ -546,7 +494,7 @@
       "title": "HVAC outage on the north side of the first floor",
       "sourceTitle": "Manufacturing Building",
       "section": "outages",
-      "notice": "unplanned",
+      "notice": "emergency",
       "resolved": false,
       "start": "2026-06-25T11:50:00-04:00",
       "end": null,
@@ -763,60 +711,6 @@
       ]
     },
     {
-      "id": "energy-research-facility",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Energy Research Facility",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-08T06:00:00-05:00",
-      "end": "2026-12-08T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Energy Research Facility to test the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-energy-research-facility"
-      ]
-    },
-    {
-      "id": "v-williams-computer-science-instructional-center",
-      "title": "Emergency heating outage for pipework repairs",
-      "sourceTitle": "A.V. Williams Building, Computer Science Instructional Center",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-07T11:30:00-05:00",
-      "end": "2026-12-08T10:30:00-05:00",
-      "area": "Entire Building(s)",
-      "repairType": "Heating Outage",
-      "description": "There is currently an emergency heating outage impacting the A.V. Williams Building and the Computer Science Instructional Center for urgent repairs to leaking HVAC heating pipework in the building.",
-      "contacts": [
-        "Charles Ivey"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Heating"
-      ],
-      "precision": "building",
-      "places": [
-        "building-computer-science-instructional-center",
-        "building-a-v-williams-building"
-      ]
-    },
-    {
       "id": "ellicott-area-dining-hall",
       "title": "Fire alarm and sprinkler testing",
       "sourceTitle": "Ellicott Area Dining Hall",
@@ -966,7 +860,7 @@
       "notice": "emergency",
       "resolved": false,
       "start": "2026-12-08T18:40:00-05:00",
-      "end": null,
+      "end": "2026-12-09T08:45:00-05:00",
       "area": "Elevator Car 4",
       "repairType": "Elevator Outage",
       "description": "Emergency repairs",
@@ -982,6 +876,92 @@
       "precision": "building",
       "places": [
         "building-edward-st-john-learning-and-teaching-center"
+      ]
+    },
+    {
+      "id": "avrum-gudelsky-veterinary-center",
+      "title": "Lab compressed air and vacuum outage",
+      "sourceTitle": "Avrum Gudelsky Veterinary Center",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-11T06:00:00-05:00",
+      "end": "2026-12-11T12:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
+      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
+      "contacts": [
+        "Cornell Jones"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "other",
+      "services": [
+        "Lab compressed air",
+        "Lab vacuum"
+      ],
+      "precision": "approximate",
+      "places": [
+        {
+          "label": "Avrum Gudelsky Veterinary Center (location not given)",
+          "point": [
+            -76.9426,
+            38.9861
+          ]
+        }
+      ],
+      "locationNote": "The notice doesn't say where the Avrum Gudelsky Veterinary Center is and it isn't in the map data, so it is pinned at the centre of campus."
+    },
+    {
+      "id": "john-s-toll-physics",
+      "title": "Pipe insulation repair in lab 0207 (lab stays open)",
+      "sourceTitle": "John S. Toll Physics Building",
+      "section": "outages",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-09T09:45:00-05:00",
+      "end": null,
+      "area": "Lab Room 0207",
+      "repairType": "Insulation Repair Work",
+      "description": "There is currently emergency repair work occurring on pipework insulation in Lab Room 0207 at the John Toll Physics Building. The lab will remain open while work is occurring.",
+      "contacts": [
+        "Anthony Hartley"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "other",
+      "services": [
+        "Lab access"
+      ],
+      "precision": "building",
+      "places": [
+        "building-john-s-toll-physics"
+      ]
+    },
+    {
+      "id": "john-s-toll-physics-2",
+      "title": "Restroom 1215 closed for steam leak insulation repair",
+      "sourceTitle": "John S. Toll Physics Building",
+      "section": "outages",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-09T09:45:00-05:00",
+      "end": null,
+      "area": "Men's Restroom 1215",
+      "repairType": "Interior Building Closure, Insulation Repair Work",
+      "description": "Men's restroom 1215 at the John Toll Physics Building is currently closed due to emergency repair work needed on pipework insulation due to a steam leak that has occurred.",
+      "contacts": [
+        "Anthony Hartley"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "steam",
+      "services": [
+        "Restroom"
+      ],
+      "precision": "building",
+      "places": [
+        "building-john-s-toll-physics"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "pageHash": "185ecde9711877e3",
-  "changedAt": "2026-12-09T06:46:00-05:00",
+  "pageHash": "108c186144766d3e",
+  "changedAt": "2026-12-10T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -10,6 +10,45 @@
       "finish": "12-31-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "ellicott-area-dining-hall": {
+      "section": "outages",
+      "title": "Ellicott Area Dining Hall",
+      "area": "Entire Building",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "south-campus-dining-hall": {
+      "section": "outages",
+      "title": "South Campus Dining Hall",
+      "area": "Entire Building",
+      "start": "12-22-2026 6:00 am",
+      "finish": "12-22-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "yahentamitsi-dining-hall": {
+      "section": "outages",
+      "title": "Yahentamitsi Dining Hall",
+      "area": "Entire Building",
+      "start": "12-21-2026 6:00 am",
+      "finish": "12-21-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
@@ -93,6 +132,21 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "dtp-scub-2": {
+      "section": "outages",
+      "title": "DTP/SCUB 2",
+      "area": "Exterior sidewalk north of the building along Parking Lot A",
+      "start": "12-11-2026 7:00 am",
+      "finish": "01-15-2027 5:30 pm",
+      "repairType": "Sidewalk Railing Repairs",
+      "description": "A sidewalk railing will be repaired along the north side of the DTP/SCUB 2 building near Parking Lot A, which is not expected to impact sidewalk accessibility to pedestrians.",
+      "impactType": "Planned",
+      "contact": "Frank Dudley",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
+      ]
+    },
     "manufacturing-m1101-ac": {
       "section": "outages",
       "title": "Manufacturing Building",
@@ -119,55 +173,31 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "cole-student-activities": {
+      "section": "outages",
+      "title": "Cole Student Activities Building",
+      "area": "North of Jones Hill House along Fieldhouse Drive",
+      "start": "12-09-2026 7:00 am",
+      "finish": "12-10-2026 4:00 pm",
+      "repairType": "Exterior Sidewalk Closure",
+      "description": "There will be a sidewalk closure north of Jones Hill House along Fieldhouse Drive to accommodate equipment needed for a press conference inside the building.",
+      "impactType": "Planned",
+      "contact": "Allie Hanlon",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-Jones-Hill-House-along-Fieldhouse-Drive%2C-Sidewalk-Closure%2C-December-9---December-10-%28Map%29.png"
+      ]
+    },
     "preinkert-hall": {
       "section": "outages",
-      "title": "Preinkert Hall",
+      "title": "**CANCELED** Preinkert Hall",
       "area": "Entire Building",
       "start": "12-09-2026 6:00 am",
       "finish": "12-09-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "description": "**CANCELED** To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "energy-research-facility": {
-      "section": "outages",
-      "title": "Energy Research Facility",
-      "area": "Entire Building",
-      "start": "12-08-2026 6:00 am",
-      "finish": "12-08-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "Fire alarm and suppression system inspections are scheduled to occur at the Energy Research Facility to test the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "c-daniel-mote-jr-engineering-laboratory": {
-      "section": "outages",
-      "title": "C. Daniel Mote Jr., Engineering Laboratory Building",
-      "area": "Rooms 1205, 1126, 1130",
-      "start": "12-08-2026 5:00 am",
-      "finish": "12-08-2026 8:00 am",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will impact normal electrical power to outlets and lighting in rooms 1205, 1126, and 1130 at the C. Daniel Mote, Jr. Engineering Laboratory Building to install new electrical breakers.",
-      "impactType": "Planned",
-      "contact": "Joe Kselman",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "v-williams-computer-science-instructional-center": {
-      "section": "outages",
-      "title": "A.V. Williams Building, Computer Science Instructional Center",
-      "area": "Entire Building(s)",
-      "start": "12-07-2026 11:30 am",
-      "finish": "12-08-2026 10:30 am",
-      "repairType": "Heating Outage",
-      "description": "There is currently an emergency heating outage impacting the A.V. Williams Building and the Computer Science Instructional Center for urgent repairs to leaking HVAC heating pipework in the building.",
-      "impactType": "Planned",
-      "contact": "Charles Ivey",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -181,19 +211,6 @@
       "description": "There will be a planned air conditioning outage of the basement and first-floor classroom areas of Jimenez Hall in preparation for the chiller renewal project in the building.",
       "impactType": "Planned",
       "contact": "James Trythall",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "atlantic": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Wing 3",
-      "start": "11-30-2026 6:00 am",
-      "finish": "12-08-2026 4:00 pm",
-      "repairType": "Heating Outage",
-      "description": "A planned heating outage will occur in Wing 3 of the Atlantic Building to repair HVAC pipework that supports the fan coil units in this wing.",
-      "impactType": "Planned",
-      "contact": "Elber Coreas",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -261,7 +278,7 @@
       "finish": "",
       "repairType": "HVAC Systems Outage, Air Conditioning Outage",
       "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
-      "impactType": "Unplanned",
+      "impactType": "Emergency",
       "contact": "Charles Ivey",
       "phone": "301-405-2222",
       "attachments": [
@@ -343,6 +360,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
+    "edward-st-john-learning-teaching-center": {
+      "section": "elevators",
+      "title": "Edward St. John Learning & Teaching Center",
+      "area": "Elevator Car 4",
+      "start": "12-08-2026 6:40 pm",
+      "finish": "12-09-2026 8:45 am",
+      "repairType": "Elevator Outage",
+      "description": "Emergency repairs",
+      "impactType": "Emergency",
+      "contact": "Leroy Houston",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "hagerstown-hall": {
       "section": "elevators",
       "title": "Hagerstown Hall",
@@ -369,85 +399,42 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "ellicott-area-dining-hall": {
+    "avrum-gudelsky-veterinary-center": {
       "section": "outages",
-      "title": "Ellicott Area Dining Hall",
+      "title": "Avrum Gudelsky Veterinary Center",
       "area": "Entire Building",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "start": "12-11-2026 6:00 am",
+      "finish": "12-11-2026 12:00 pm",
+      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
+      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
       "impactType": "Planned",
-      "contact": "Clarence Brown",
+      "contact": "Cornell Jones",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "south-campus-dining-hall": {
+    "john-s-toll-physics": {
       "section": "outages",
-      "title": "South Campus Dining Hall",
-      "area": "Entire Building",
-      "start": "12-22-2026 6:00 am",
-      "finish": "12-22-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "yahentamitsi-dining-hall": {
-      "section": "outages",
-      "title": "Yahentamitsi Dining Hall",
-      "area": "Entire Building",
-      "start": "12-21-2026 6:00 am",
-      "finish": "12-21-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "dtp-scub-2": {
-      "section": "outages",
-      "title": "DTP/SCUB 2",
-      "area": "Exterior sidewalk north of the building along Parking Lot A",
-      "start": "12-11-2026 7:00 am",
-      "finish": "01-15-2027 5:30 pm",
-      "repairType": "Sidewalk Railing Repairs",
-      "description": "A sidewalk railing will be repaired along the north side of the DTP/SCUB 2 building near Parking Lot A, which is not expected to impact sidewalk accessibility to pedestrians.",
-      "impactType": "Planned",
-      "contact": "Frank Dudley",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
-      ]
-    },
-    "cole-student-activities": {
-      "section": "outages",
-      "title": "Cole Student Activities Building",
-      "area": "North of Jones Hill House along Fieldhouse Drive",
-      "start": "12-09-2026 7:00 am",
-      "finish": "12-10-2026 4:00 pm",
-      "repairType": "Exterior Sidewalk Closure",
-      "description": "There will be a sidewalk closure north of Jones Hill House along Fieldhouse Drive to accommodate equipment needed for a press conference inside the building.",
-      "impactType": "Planned",
-      "contact": "Allie Hanlon",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-Jones-Hill-House-along-Fieldhouse-Drive%2C-Sidewalk-Closure%2C-December-9---December-10-%28Map%29.png"
-      ]
-    },
-    "edward-st-john-learning-teaching-center": {
-      "section": "elevators",
-      "title": "Edward St. John Learning & Teaching Center",
-      "area": "Elevator Car 4",
-      "start": "12-08-2026 6:40 pm",
+      "title": "John S. Toll Physics Building",
+      "area": "Lab Room 0207",
+      "start": "12-09-2026 9:45 am",
       "finish": "",
-      "repairType": "Elevator Outage",
-      "description": "Emergency repairs",
+      "repairType": "Insulation Repair Work",
+      "description": "There is currently emergency repair work occurring on pipework insulation in Lab Room 0207 at the John Toll Physics Building. The lab will remain open while work is occurring.",
       "impactType": "Emergency",
-      "contact": "Leroy Houston",
+      "contact": "Anthony Hartley",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "john-s-toll-physics-2": {
+      "section": "outages",
+      "title": "John S. Toll Physics Building",
+      "area": "Men's Restroom 1215",
+      "start": "12-09-2026 9:45 am",
+      "finish": "",
+      "repairType": "Interior Building Closure, Insulation Repair Work",
+      "description": "Men's restroom 1215 at the John Toll Physics Building is currently closed due to emergency repair work needed on pipework insulation due to a steam leak that has occurred.",
+      "impactType": "Emergency",
+      "contact": "Anthony Hartley",
       "phone": "301-405-2222",
       "attachments": []
     }
