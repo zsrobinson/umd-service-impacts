@@ -1,6 +1,6 @@
 {
-  "pageHash": "86b81475a9147375",
-  "changedAt": "2026-12-11T06:46:00-05:00",
+  "pageHash": "91d5c612e7808e8a",
+  "changedAt": "2026-12-12T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -38,6 +38,19 @@
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "atlantic": {
+      "section": "outages",
+      "title": "Atlantic Building",
+      "area": "Data Center Room 0312",
+      "start": "12-22-2026 5:00 am",
+      "finish": "12-22-2026 1:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage that will cause the emergency power to be unavailable in the 0312 data center of the Atlantic Building.",
+      "impactType": "Planned",
+      "contact": "James Andrews",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -106,6 +119,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "institute-physical-science-technology-lab-rooms": {
+      "section": "outages",
+      "title": "Institute for Physical Science and Technology Building - Lab Rooms, Heating Outage",
+      "area": "Lab room areas",
+      "start": "12-14-2026 6:00 am",
+      "finish": "12-14-2026 2:30 pm",
+      "repairType": "Heating Outage",
+      "description": "To repair HVAC equipment.",
+      "impactType": "Planned",
+      "contact": "Alonzo Banks",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "ritchie-coliseum": {
       "section": "outages",
       "title": "Ritchie Coliseum",
@@ -132,6 +158,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "chemistry": {
+      "section": "outages",
+      "title": "Chemistry Building",
+      "area": "Wing 3",
+      "start": "12-12-2026 6:00 am",
+      "finish": "12-12-2026 6:00 pm",
+      "repairType": "HVAC Heating Outage",
+      "description": "to accommodate repairs to leaking HVAC heating pipes.",
+      "impactType": "Planned",
+      "contact": "Luke Pearson",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "dtp-scub-2": {
       "section": "outages",
       "title": "DTP/SCUB 2",
@@ -147,19 +186,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
       ]
     },
-    "avrum-gudelsky-veterinary-center": {
-      "section": "outages",
-      "title": "Avrum Gudelsky Veterinary Center",
-      "area": "Entire Building",
-      "start": "12-11-2026 6:00 am",
-      "finish": "12-11-2026 12:00 pm",
-      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
-      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
-      "impactType": "Planned",
-      "contact": "Cornell Jones",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "manufacturing-m1101-ac": {
       "section": "outages",
       "title": "Manufacturing Building",
@@ -173,33 +199,33 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "chincoteague-hall": {
+    "avrum-gudelsky-veterinary-center": {
       "section": "outages",
-      "title": "Chincoteague Hall",
+      "title": "Avrum Gudelsky Veterinary Center",
       "area": "Entire Building",
-      "start": "12-10-2026 6:00 am",
-      "finish": "12-10-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "start": "12-11-2026 6:00 am",
+      "finish": "12-11-2026 12:00 pm",
+      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
+      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
       "impactType": "Planned",
-      "contact": "Clarence Brown",
+      "contact": "Cornell Jones",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "john-s-toll-physics-wings-1": {
+      "section": "outages",
+      "title": "John S. Toll Physics Building Wings 1 and 2",
+      "area": "Wings 1 and 2",
+      "start": "12-11-2026 6:00 am",
+      "finish": "12-11-2026 2:30 pm",
+      "repairType": "HVAC Steam Outage, HVAC Heating Hot Water Outage",
+      "description": "to repair a steam leak in lab 0207 and men's bathroom 1215. (1222)",
+      "impactType": "Planned",
+      "contact": "Alonzo Banks",
       "phone": "301-405-2222",
       "attachments": []
     },
     "john-s-toll-physics": {
-      "section": "outages",
-      "title": "John S. Toll Physics Building",
-      "area": "Men's Restroom 1215",
-      "start": "12-09-2026 9:45 am",
-      "finish": "",
-      "repairType": "Interior Building Closure, Insulation Repair Work",
-      "description": "Men's restroom 1215 at the John Toll Physics Building is currently closed due to emergency repair work needed on pipework insulation due to a steam leak that has occurred.",
-      "impactType": "Emergency",
-      "contact": "Anthony Hartley",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "john-s-toll-physics-2": {
       "section": "outages",
       "title": "John S. Toll Physics Building",
       "area": "Lab Room 0207",
@@ -212,20 +238,18 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "cole-student-activities": {
+    "john-s-toll-physics-2": {
       "section": "outages",
-      "title": "Cole Student Activities Building",
-      "area": "North of Jones Hill House along Fieldhouse Drive",
-      "start": "12-09-2026 7:00 am",
-      "finish": "12-10-2026 4:00 pm",
-      "repairType": "Exterior Sidewalk Closure",
-      "description": "There will be a sidewalk closure north of Jones Hill House along Fieldhouse Drive to accommodate equipment needed for a press conference inside the building.",
-      "impactType": "Planned",
-      "contact": "Allie Hanlon",
+      "title": "John S. Toll Physics Building",
+      "area": "Men's Restroom 1215",
+      "start": "12-09-2026 9:45 am",
+      "finish": "",
+      "repairType": "Interior Building Closure, Insulation Repair Work",
+      "description": "Men's restroom 1215 at the John Toll Physics Building is currently closed due to emergency repair work needed on pipework insulation due to a steam leak that has occurred.",
+      "impactType": "Emergency",
+      "contact": "Anthony Hartley",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-Jones-Hill-House-along-Fieldhouse-Drive%2C-Sidewalk-Closure%2C-December-9---December-10-%28Map%29.png"
-      ]
+      "attachments": []
     },
     "jimenez-hall": {
       "section": "outages",
@@ -409,58 +433,6 @@
       "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
       "impactType": "Planned",
       "contact": "Chris O'Dea",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "atlantic": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Data Center Room 0312",
-      "start": "12-22-2026 5:00 am",
-      "finish": "12-22-2026 1:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will cause the emergency power to be unavailable in the 0312 data center of the Atlantic Building.",
-      "impactType": "Planned",
-      "contact": "James Andrews",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "institute-physical-science-technology-lab-rooms": {
-      "section": "outages",
-      "title": "Institute for Physical Science and Technology Building - Lab Rooms, Heating Outage",
-      "area": "Lab room areas",
-      "start": "12-14-2026 6:00 am",
-      "finish": "12-14-2026 2:30 pm",
-      "repairType": "Heating Outage",
-      "description": "To repair HVAC equipment.",
-      "impactType": "Planned",
-      "contact": "Alonzo Banks",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "chemistry": {
-      "section": "outages",
-      "title": "Chemistry Building",
-      "area": "Wing 3",
-      "start": "12-12-2026 6:00 am",
-      "finish": "12-12-2026 6:00 pm",
-      "repairType": "HVAC Heating Outage",
-      "description": "to accommodate repairs to leaking HVAC heating pipes.",
-      "impactType": "Planned",
-      "contact": "Luke Pearson",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "john-s-toll-physics-wings-1": {
-      "section": "outages",
-      "title": "John S. Toll Physics Building Wings 1 and 2",
-      "area": "Wings 1 and 2",
-      "start": "12-11-2026 6:00 am",
-      "finish": "12-11-2026 2:30 pm",
-      "repairType": "HVAC Steam Outage, HVAC Heating Hot Water Outage",
-      "description": "to repair a steam leak in lab 0207 and men's bathroom 1215. (1222)",
-      "impactType": "Planned",
-      "contact": "Alonzo Banks",
       "phone": "301-405-2222",
       "attachments": []
     }
