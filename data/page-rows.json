@@ -1,6 +1,6 @@
 {
-  "pageHash": "91d5c612e7808e8a",
-  "changedAt": "2026-12-12T06:46:00-05:00",
+  "pageHash": "f5b64695db2669d8",
+  "changedAt": "2026-12-13T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -145,19 +145,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "chemical-nuclear-engineering": {
-      "section": "outages",
-      "title": "Chemical and Nuclear Engineering Building",
-      "area": "Entire Building",
-      "start": "12-12-2026 7:00 am",
-      "finish": "12-12-2026 4:00 pm",
-      "repairType": "Domestic Hot and Cold Water Outage",
-      "description": "There will be a planned domestic hot and cold water outage that will impact sinks, drinking water, toilets, and showers at the Chemical and Nuclear Engineering Building to allow for repairs to a leaking water main to the building.",
-      "impactType": "Planned",
-      "contact": "Daniel Narh",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "chemistry": {
       "section": "outages",
       "title": "Chemistry Building",
@@ -186,19 +173,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
       ]
     },
-    "manufacturing-m1101-ac": {
-      "section": "outages",
-      "title": "Manufacturing Building",
-      "area": "Entire Building",
-      "start": "12-11-2026 6:00 am",
-      "finish": "12-11-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "avrum-gudelsky-veterinary-center": {
       "section": "outages",
       "title": "Avrum Gudelsky Veterinary Center",
@@ -209,6 +183,19 @@
       "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
       "impactType": "Planned",
       "contact": "Cornell Jones",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "manufacturing-m1101-ac": {
+      "section": "outages",
+      "title": "Manufacturing Building",
+      "area": "Entire Building",
+      "start": "12-11-2026 6:00 am",
+      "finish": "12-11-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
