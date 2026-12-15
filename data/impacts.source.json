@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-13T06:46:00-05:00",
+  "fetchedAt": "2026-12-15T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -34,33 +34,6 @@
     },
     {
       "id": "manufacturing-m1101-ac",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Manufacturing Building",
-      "section": "outages",
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "notice": "planned",
-      "start": "2026-12-11T06:00:00-05:00",
-      "end": "2026-12-11T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "precision": "building",
-      "places": [
-        "building-manufacturing-building"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "resolved": false
-    },
-    {
-      "id": "manufacturing-north-hvac",
       "title": "Air conditioning outage in M1101 (Cube Farm)",
       "sourceTitle": "Manufacturing Building",
       "section": "outages",
@@ -77,7 +50,35 @@
       "contacts": [
         "Charles Ivey"
       ],
+      "precision": "building",
+      "places": [
+        "building-manufacturing-building"
+      ],
+      "phone": "301-405-2222",
       "attachments": [],
+      "resolved": false
+    },
+    {
+      "id": "manufacturing-north-hvac",
+      "title": "Air conditioning outage, north side of first floor",
+      "sourceTitle": "Manufacturing Building",
+      "section": "outages",
+      "category": "hvac",
+      "services": [
+        "Air conditioning"
+      ],
+      "notice": "emergency",
+      "start": "2026-06-25T11:50:00-04:00",
+      "end": null,
+      "area": "North side, first floor of the building",
+      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
+      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
+      "contacts": [
+        "Charles Ivey"
+      ],
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ],
       "precision": "building",
       "places": [
         "building-manufacturing-building"
@@ -356,32 +357,6 @@
       ]
     },
     {
-      "id": "jimenez-hall",
-      "title": "Air conditioning outage in basement and first-floor classrooms",
-      "sourceTitle": "Jimenez Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-01T06:00:00-05:00",
-      "end": "2026-12-11T15:00:00-05:00",
-      "area": "Basement and First Floor Classroom Areas.",
-      "repairType": "Air Conditioning Outage",
-      "description": "There will be a planned air conditioning outage of the basement and first-floor classroom areas of Jimenez Hall in preparation for the chiller renewal project in the building.",
-      "contacts": [
-        "James Trythall"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Air conditioning"
-      ],
-      "precision": "building",
-      "places": [
-        "building-jimenez-hall"
-      ]
-    },
-    {
       "id": "hagerstown-hall",
       "title": "Elevator car 2 out of service",
       "sourceTitle": "Hagerstown Hall",
@@ -432,34 +407,6 @@
       "precision": "building",
       "places": [
         "building-clarice-smith-performing-arts-center"
-      ]
-    },
-    {
-      "id": "manufacturing",
-      "title": "HVAC outage on the north side of the first floor",
-      "sourceTitle": "Manufacturing Building",
-      "section": "outages",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-06-25T11:50:00-04:00",
-      "end": null,
-      "area": "North side, first floor of the building",
-      "repairType": "HVAC Systems Outage, Air Conditioning Outage",
-      "description": "An urgent HVAC systems outage that is impacting HVAC equipment responsible for HVAC air conditioning and cooling for the north side of the first floor at the Manufacturing Building.",
-      "contacts": [
-        "Charles Ivey"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
-      ],
-      "category": "hvac",
-      "services": [
-        "Air conditioning"
-      ],
-      "precision": "building",
-      "places": [
-        "building-manufacturing-building"
       ]
     },
     {
@@ -635,8 +582,8 @@
       "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-23T06:00:00-05:00",
-      "end": "2026-12-23T15:00:00-05:00",
+      "start": "2026-12-21T06:00:00-05:00",
+      "end": "2026-12-21T15:00:00-05:00",
       "area": "Entire Building",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
@@ -690,8 +637,8 @@
       "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-21T06:00:00-05:00",
-      "end": "2026-12-21T15:00:00-05:00",
+      "start": "2026-12-23T06:00:00-05:00",
+      "end": "2026-12-23T15:00:00-05:00",
       "area": "Entire Building",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
@@ -739,40 +686,6 @@
         "parking-lot-a"
       ],
       "locationNote": "The work is on the sidewalk north of the building along Lot A; shown at both."
-    },
-    {
-      "id": "avrum-gudelsky-veterinary-center",
-      "title": "Lab compressed air and vacuum outage",
-      "sourceTitle": "Avrum Gudelsky Veterinary Center",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-11T06:00:00-05:00",
-      "end": "2026-12-11T12:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
-      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
-      "contacts": [
-        "Cornell Jones"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "other",
-      "services": [
-        "Lab compressed air",
-        "Lab vacuum"
-      ],
-      "precision": "approximate",
-      "places": [
-        {
-          "label": "Avrum Gudelsky Veterinary Center (location not given)",
-          "point": [
-            -76.9426,
-            38.9861
-          ]
-        }
-      ],
-      "locationNote": "The notice doesn't say where the Avrum Gudelsky Veterinary Center is and it isn't in the map data, so it is pinned at the centre of campus."
     },
     {
       "id": "john-s-toll-physics",
@@ -879,19 +792,19 @@
       ]
     },
     {
-      "id": "chemistry",
-      "title": "Heating outage in Wing 3 for pipe repairs",
-      "sourceTitle": "Chemistry Building",
+      "id": "tawes-hall-knight-hall",
+      "title": "Planned heating outage",
+      "sourceTitle": "Tawes Hall, Knight Hall",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-12T06:00:00-05:00",
-      "end": "2026-12-12T18:00:00-05:00",
-      "area": "Wing 3",
-      "repairType": "HVAC Heating Outage",
-      "description": "to accommodate repairs to leaking HVAC heating pipes.",
+      "start": "2026-12-22T08:00:00-05:00",
+      "end": "2026-12-22T12:00:00-05:00",
+      "area": "Entire Building(s)",
+      "repairType": "Heating Outage",
+      "description": "There will be a planned heating outage that will impact Tawes Hall and Knight Hall to repair and replace HVAC components on equipment that supports heating in both of these buildings.",
       "contacts": [
-        "Luke Pearson"
+        "Horacio Torres"
       ],
       "phone": "301-405-2222",
       "attachments": [],
@@ -901,34 +814,72 @@
       ],
       "precision": "building",
       "places": [
-        "building-chemistry-building"
+        "building-tawes-fine-arts-building",
+        "building-knight-hall"
       ]
     },
     {
-      "id": "john-s-toll-physics-wings-1",
-      "title": "Steam and heating hot water outage in Wings 1 and 2",
-      "sourceTitle": "John S. Toll Physics Building Wings 1 and 2",
+      "id": "cecil-hall",
+      "title": "Sidewalk closure for leak excavation at northwest corner",
+      "sourceTitle": "Cecil Hall",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-11T06:00:00-05:00",
-      "end": "2026-12-11T14:30:00-05:00",
-      "area": "Wings 1 and 2",
-      "repairType": "HVAC Steam Outage, HVAC Heating Hot Water Outage",
-      "description": "to repair a steam leak in lab 0207 and men's bathroom 1215. (1222)",
+      "start": "2026-12-21T09:00:00-05:00",
+      "end": "2026-12-31T17:00:00-05:00",
+      "area": "Exterior Northwest Corner of the Building",
+      "repairType": "Excavation Work",
+      "description": "There will be planned excavation work that will result in a sidewalk closure of the area near the exterior northwest corner of Cecil Hall to locate and repair an underground leak occurring in this area.",
       "contacts": [
-        "Alonzo Banks"
+        "Horacio Torres"
       ],
       "phone": "301-405-2222",
-      "attachments": [],
-      "category": "steam",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Cecil-Hall-Excavation-Work-Site%2C-Sidewalk-Closure-%28Map%29.png"
+      ],
+      "category": "sidewalk",
       "services": [
-        "Heating"
+        "Sidewalk"
       ],
       "precision": "building",
       "places": [
-        "building-john-s-toll-physics"
+        "building-cecil-hall"
       ]
+    },
+    {
+      "id": "leonardtown-248-leonardtown-249",
+      "title": "Excavation to repair leak and sinkhole",
+      "sourceTitle": "Leonardtown Building 248, Leonardtown Building 249",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-21T08:00:00-05:00",
+      "end": "2026-12-31T17:00:00-05:00",
+      "area": "Exterior between Leonardtown Buildings 248 and 249",
+      "repairType": "Excavation Work",
+      "description": "Excavation work will occur in the landscape area between Leonardtown Buildings 248 and 249 to expose and repair an underground leak that has caused a sinkhole to develop in this area.",
+      "contacts": [
+        "Horacio Torres"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
+      ],
+      "category": "construction",
+      "services": [
+        "Landscape area"
+      ],
+      "precision": "approximate",
+      "places": [
+        {
+          "label": "Between Leonardtown Buildings 248 and 249",
+          "point": [
+            -76.93335,
+            38.98381
+          ]
+        }
+      ],
+      "locationNote": "Placed midway between Leonardtown Buildings 248 and 249; the page gives no exact spot."
     }
   ]
 }

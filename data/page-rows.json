@@ -1,6 +1,6 @@
 {
-  "pageHash": "f5b64695db2669d8",
-  "changedAt": "2026-12-13T06:46:00-05:00",
+  "pageHash": "beda5d29504ea870",
+  "changedAt": "2026-12-15T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -15,9 +15,9 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "ellicott-area-dining-hall": {
+    "yahentamitsi-dining-hall": {
       "section": "outages",
-      "title": "Ellicott Area Dining Hall",
+      "title": "Yahentamitsi Dining Hall",
       "area": "Entire Building",
       "start": "12-23-2026 6:00 am",
       "finish": "12-23-2026 3:00 pm",
@@ -54,9 +54,9 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "yahentamitsi-dining-hall": {
+    "ellicott-area-dining-hall": {
       "section": "outages",
-      "title": "Yahentamitsi Dining Hall",
+      "title": "Ellicott Area Dining Hall",
       "area": "Entire Building",
       "start": "12-21-2026 6:00 am",
       "finish": "12-21-2026 3:00 pm",
@@ -145,19 +145,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "chemistry": {
-      "section": "outages",
-      "title": "Chemistry Building",
-      "area": "Wing 3",
-      "start": "12-12-2026 6:00 am",
-      "finish": "12-12-2026 6:00 pm",
-      "repairType": "HVAC Heating Outage",
-      "description": "to accommodate repairs to leaking HVAC heating pipes.",
-      "impactType": "Planned",
-      "contact": "Luke Pearson",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "dtp-scub-2": {
       "section": "outages",
       "title": "DTP/SCUB 2",
@@ -172,45 +159,6 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/North-of-DTP-SCUB-2-along-Parking-Lot-A%2C-Sidewalk-Railing-Repair-Work-and-Sidewalk-Closure%2C-December-11%2C-2026---January-15%2C-2027-%28Map%29.png"
       ]
-    },
-    "avrum-gudelsky-veterinary-center": {
-      "section": "outages",
-      "title": "Avrum Gudelsky Veterinary Center",
-      "area": "Entire Building",
-      "start": "12-11-2026 6:00 am",
-      "finish": "12-11-2026 12:00 pm",
-      "repairType": "Lab Compressed Air Outage, Lab Vacuum System Outage",
-      "description": "There will be a planned lab compressed air and lab vacuum system outage at Avrum Gudelsky Veterinary Center. This outage is necessary to install connections to the existing compressed air and vacuum lines in the building related to an ongoing project.",
-      "impactType": "Planned",
-      "contact": "Cornell Jones",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "manufacturing-m1101-ac": {
-      "section": "outages",
-      "title": "Manufacturing Building",
-      "area": "Entire Building",
-      "start": "12-11-2026 6:00 am",
-      "finish": "12-11-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "john-s-toll-physics-wings-1": {
-      "section": "outages",
-      "title": "John S. Toll Physics Building Wings 1 and 2",
-      "area": "Wings 1 and 2",
-      "start": "12-11-2026 6:00 am",
-      "finish": "12-11-2026 2:30 pm",
-      "repairType": "HVAC Steam Outage, HVAC Heating Hot Water Outage",
-      "description": "to repair a steam leak in lab 0207 and men's bathroom 1215. (1222)",
-      "impactType": "Planned",
-      "contact": "Alonzo Banks",
-      "phone": "301-405-2222",
-      "attachments": []
     },
     "john-s-toll-physics": {
       "section": "outages",
@@ -235,19 +183,6 @@
       "description": "Men's restroom 1215 at the John Toll Physics Building is currently closed due to emergency repair work needed on pipework insulation due to a steam leak that has occurred.",
       "impactType": "Emergency",
       "contact": "Anthony Hartley",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "jimenez-hall": {
-      "section": "outages",
-      "title": "Jimenez Hall",
-      "area": "Basement and First Floor Classroom Areas.",
-      "start": "12-01-2026 6:00 am",
-      "finish": "12-11-2026 3:00 pm",
-      "repairType": "Air Conditioning Outage",
-      "description": "There will be a planned air conditioning outage of the basement and first-floor classroom areas of Jimenez Hall in preparation for the chiller renewal project in the building.",
-      "impactType": "Planned",
-      "contact": "James Trythall",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -294,7 +229,7 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/2026.9.18---P%26C-to-CRC---Laydown-Space-Wind-Tunnel.pdf"
       ]
     },
-    "manufacturing-north-hvac": {
+    "manufacturing-m1101-ac": {
       "section": "outages",
       "title": "Manufacturing Building",
       "area": "M1101 (Cube Farm)",
@@ -307,7 +242,7 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "manufacturing": {
+    "manufacturing-north-hvac": {
       "section": "outages",
       "title": "Manufacturing Building",
       "area": "North side, first floor of the building **See map attached**",
@@ -422,6 +357,49 @@
       "contact": "Chris O'Dea",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "tawes-hall-knight-hall": {
+      "section": "outages",
+      "title": "Tawes Hall, Knight Hall",
+      "area": "Entire Building(s)",
+      "start": "12-22-2026 8:00 am",
+      "finish": "12-22-2026 12:00 pm",
+      "repairType": "Heating Outage",
+      "description": "There will be a planned heating outage that will impact Tawes Hall and Knight Hall to repair and replace HVAC components on equipment that supports heating in both of these buildings.",
+      "impactType": "Planned",
+      "contact": "Horacio Torres",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "cecil-hall": {
+      "section": "outages",
+      "title": "Cecil Hall",
+      "area": "Exterior Northwest Corner of the Building",
+      "start": "12-21-2026 9:00 am",
+      "finish": "12-31-2026 5:00 pm",
+      "repairType": "Excavation Work",
+      "description": "There will be planned excavation work that will result in a sidewalk closure of the area near the exterior northwest corner of Cecil Hall to locate and repair an underground leak occurring in this area.",
+      "impactType": "Planned",
+      "contact": "Horacio Torres",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Cecil-Hall-Excavation-Work-Site%2C-Sidewalk-Closure-%28Map%29.png"
+      ]
+    },
+    "leonardtown-248-leonardtown-249": {
+      "section": "outages",
+      "title": "Leonardtown Building 248, Leonardtown Building 249",
+      "area": "Exterior between Leonardtown Buildings 248 and 249",
+      "start": "12-21-2026 8:00 am",
+      "finish": "12-31-2026 5:00 pm",
+      "repairType": "Excavation Work",
+      "description": "Excavation work will occur in the landscape area between Leonardtown Buildings 248 and 249 to expose and repair an underground leak that has caused a sinkhole to develop in this area.",
+      "impactType": "Planned",
+      "contact": "Horacio Torres",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
+      ]
     }
   }
 }
