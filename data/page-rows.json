@@ -1,6 +1,6 @@
 {
-  "pageHash": "beda5d29504ea870",
-  "changedAt": "2026-12-15T06:46:00-05:00",
+  "pageHash": "e6edf948664c80b3",
+  "changedAt": "2026-12-16T06:46:00-05:00",
   "rows": {
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -25,6 +25,19 @@
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "tawes-hall-knight-hall": {
+      "section": "outages",
+      "title": "Tawes Hall, Knight Hall",
+      "area": "Entire Building(s)",
+      "start": "12-22-2026 8:00 am",
+      "finish": "12-22-2026 12:00 pm",
+      "repairType": "Heating Outage",
+      "description": "There will be a planned heating outage that will impact Tawes Hall and Knight Hall to repair and replace HVAC components on equipment that supports heating in both of these buildings.",
+      "impactType": "Planned",
+      "contact": "Horacio Torres",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -53,6 +66,36 @@
       "contact": "James Andrews",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "cecil-hall": {
+      "section": "outages",
+      "title": "Cecil Hall",
+      "area": "Exterior Northwest Corner of the Building",
+      "start": "12-21-2026 9:00 am",
+      "finish": "12-31-2026 5:00 pm",
+      "repairType": "Excavation Work",
+      "description": "There will be planned excavation work that will result in a sidewalk closure of the area near the exterior northwest corner of Cecil Hall to locate and repair an underground leak occurring in this area.",
+      "impactType": "Planned",
+      "contact": "Horacio Torres",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Cecil-Hall-Excavation-Work-Site%2C-Sidewalk-Closure-%28Map%29.png"
+      ]
+    },
+    "leonardtown-248-leonardtown-249": {
+      "section": "outages",
+      "title": "Leonardtown Building 248, Leonardtown Building 249",
+      "area": "Exterior between Leonardtown Buildings 248 and 249",
+      "start": "12-21-2026 8:00 am",
+      "finish": "12-31-2026 5:00 pm",
+      "repairType": "Excavation Work",
+      "description": "Excavation work will occur in the landscape area between Leonardtown Buildings 248 and 249 to expose and repair an underground leak that has caused a sinkhole to develop in this area.",
+      "impactType": "Planned",
+      "contact": "Horacio Torres",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
+      ]
     },
     "ellicott-area-dining-hall": {
       "section": "outages",
@@ -112,32 +155,6 @@
       "area": "Entire Building",
       "start": "12-15-2026 6:00 am",
       "finish": "12-15-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "institute-physical-science-technology-lab-rooms": {
-      "section": "outages",
-      "title": "Institute for Physical Science and Technology Building - Lab Rooms, Heating Outage",
-      "area": "Lab room areas",
-      "start": "12-14-2026 6:00 am",
-      "finish": "12-14-2026 2:30 pm",
-      "repairType": "Heating Outage",
-      "description": "To repair HVAC equipment.",
-      "impactType": "Planned",
-      "contact": "Alonzo Banks",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "ritchie-coliseum": {
-      "section": "outages",
-      "title": "Ritchie Coliseum",
-      "area": "Entire Building",
-      "start": "12-14-2026 6:00 am",
-      "finish": "12-14-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
@@ -358,48 +375,141 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "tawes-hall-knight-hall": {
+    "glenn-l-martin-hall": {
       "section": "outages",
-      "title": "Tawes Hall, Knight Hall",
-      "area": "Entire Building(s)",
-      "start": "12-22-2026 8:00 am",
-      "finish": "12-22-2026 12:00 pm",
-      "repairType": "Heating Outage",
-      "description": "There will be a planned heating outage that will impact Tawes Hall and Knight Hall to repair and replace HVAC components on equipment that supports heating in both of these buildings.",
+      "title": "Glenn L. Martin Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 7:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage at Glenn L. Martin Hall will impact normal electrical power to outlets and lighting, building HVAC, card swipe and ADA entrances, elevator access, and domestic hot water in order to install new electrical circuit breakers.",
       "impactType": "Planned",
+      "contact": "Monico Flores",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "plant-sciences": {
+      "section": "outages",
+      "title": "Plant Sciences Building",
+      "area": "Entire Building, Loading Dock Area",
+      "start": "12-22-2026 6:00 am",
+      "finish": "12-22-2026 6:00 pm",
+      "repairType": "Lab Exhaust Ventilation Outage, Loading Dock Closure",
+      "description": "A planned lab exhaust ventilation outage will impact fume hoods in lab rooms at the Plant Sciences Building to replace building ventilation equipment; the loading dock will also be closed to set up a crane to facilitate the work related.",
+      "impactType": "Planned",
+      "contact": "Elber Coreas",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Screenshot-Plant-Science-Crane-location.pdf"
+      ]
+    },
+    "umgc-administration-marriott-garage-college-park": {
+      "section": "outages",
+      "title": "UMGC Administration Building, Marriott Garage, College Park Marriott Hotel and Conference Center",
+      "area": "Entire Building",
+      "start": "12-21-2026 6:00 am",
+      "finish": "12-21-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage will occur, impacting normal electrical power for outlets and lighting, heating, air conditioning, and building entrance card readers at the UMGC Buildings.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "service": {
+      "section": "outages",
+      "title": "Service Building",
+      "area": "Northwest Corner of the Service Building along Hotel Drive",
+      "start": "12-21-2026 6:00 am",
+      "finish": "02-19-2027 6:00 pm",
+      "repairType": "Sidewalk Closure",
+      "description": "A section of the sidewalk near the northwest corner landscape area of the Service Building, on the south side of Hotel Drive, will be closed due to construction activities.",
+      "impactType": "Planned",
+      "contact": "Chrysanthe Broikos",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Northwest-Corner-of-the-Service-Building-along-Hotel-Drive%2C-Sidewalk-Closure---December-21%2C-2026---February-19%2C-2027-%28Map%29.pdf"
+      ]
+    },
+    "xfinity-center": {
+      "section": "outages",
+      "title": "Xfinity Center",
+      "area": "Entire Building",
+      "start": "12-20-2026 6:00 am",
+      "finish": "12-20-2026 5:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage at the Xfinity Center that will impact normal electrical power to outlets and lighting.",
+      "impactType": "Planned",
+      "contact": "Chris O'Dea",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "brendan-iribe-center": {
+      "section": "outages",
+      "title": "Brendan Iribe Center",
+      "area": "Entire Building",
+      "start": "12-17-2026 8:00 am",
+      "finish": "12-17-2026 9:00 am",
+      "repairType": "Air Conditioning Outage",
+      "description": "There will be an air conditioning outage at the Brendan Iribe Center due to electrical work and construction activities related to the Stanley R. Zupnik Hall project.",
+      "impactType": "Planned",
+      "contact": "Teon Saunders",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "south-campus-dining-hall-anne-arundel": {
+      "section": "outages",
+      "title": "South Campus Dining Hall, Anne Arundel Hall, Queen Anne's Hall, St. Mary's Hall, Somerset Hall, Dorchester Hall",
+      "area": "Entire Building(s)",
+      "start": "12-15-2026 11:15 am",
+      "finish": "",
+      "repairType": "Domestic Hot Water Outage",
+      "description": "Due to emergency repairs needed on a domestic water heater at the DTP/SCUB 2 Building, there is currently an emergency domestic hot water outage in the buildings noted.",
+      "impactType": "Emergency",
       "contact": "Horacio Torres",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "cecil-hall": {
-      "section": "outages",
-      "title": "Cecil Hall",
-      "area": "Exterior Northwest Corner of the Building",
-      "start": "12-21-2026 9:00 am",
-      "finish": "12-31-2026 5:00 pm",
-      "repairType": "Excavation Work",
-      "description": "There will be planned excavation work that will result in a sidewalk closure of the area near the exterior northwest corner of Cecil Hall to locate and repair an underground leak occurring in this area.",
+    "yale-avenue": {
+      "section": "roads",
+      "title": "Yale Avenue",
+      "area": "From Greek House 10 to Rossborough Lane",
+      "start": "12-22-2026 9:00 am",
+      "finish": "04-30-2027 5:00 pm",
+      "repairType": "Sidewalk Closures, Partial Roadway Closure, Parking Lot Closures",
+      "description": "There will be closures to the sidewalk areas, parking lots, and a partial closure of the roadway along Yale Avenue to accommodate construction activities occurring in this area.",
       "impactType": "Planned",
-      "contact": "Horacio Torres",
+      "contact": "Kendra Howard",
       "phone": "301-405-2222",
       "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Cecil-Hall-Excavation-Work-Site%2C-Sidewalk-Closure-%28Map%29.png"
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Yale-Avenue---Parking-Lot-Closures%2C-Sidewalk-Closures%2C-Partial-Roadway-Closure---December-22%2C-2026---April-30%2C-2027-%28Map%29.pdf"
       ]
     },
-    "leonardtown-248-leonardtown-249": {
-      "section": "outages",
-      "title": "Leonardtown Building 248, Leonardtown Building 249",
-      "area": "Exterior between Leonardtown Buildings 248 and 249",
-      "start": "12-21-2026 8:00 am",
-      "finish": "12-31-2026 5:00 pm",
-      "repairType": "Excavation Work",
-      "description": "Excavation work will occur in the landscape area between Leonardtown Buildings 248 and 249 to expose and repair an underground leak that has caused a sinkhole to develop in this area.",
-      "impactType": "Planned",
-      "contact": "Horacio Torres",
+    "stamp-student-union": {
+      "section": "elevators",
+      "title": "Stamp Student Union",
+      "area": "Elevator Car 2",
+      "start": "12-15-2026 2:00 pm",
+      "finish": "12-15-2026 2:55 pm",
+      "repairType": "Electrical & Elevator Outage",
+      "description": "emergency maintenance repairs",
+      "impactType": "Emergency",
+      "contact": "Kevin Fitzpatrick",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
-      ]
+      "attachments": []
+    },
+    "chemical-nuclear-engineering": {
+      "section": "elevators",
+      "title": "Chemical and Nuclear Engineering Building -",
+      "area": "Elevator Car 1",
+      "start": "12-15-2026 2:00 pm",
+      "finish": "",
+      "repairType": "Electrical & Elevator Outage",
+      "description": "emergency maintenance repairs",
+      "impactType": "Emergency",
+      "contact": "Shane Kogok",
+      "phone": "301-405-2222",
+      "attachments": []
     }
   }
 }
