@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-16T06:46:00-05:00",
+  "fetchedAt": "2026-12-17T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -410,33 +410,6 @@
       ]
     },
     {
-      "id": "turner-hall",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Turner Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-15T06:00:00-05:00",
-      "end": "2026-12-15T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-turner-hall-visitor-center"
-      ]
-    },
-    {
       "id": "jull-hall",
       "title": "Fire alarm and sprinkler testing",
       "sourceTitle": "Jull Hall",
@@ -659,58 +632,6 @@
         "parking-lot-a"
       ],
       "locationNote": "The work is on the sidewalk north of the building along Lot A; shown at both."
-    },
-    {
-      "id": "john-s-toll-physics",
-      "title": "Pipe insulation repair in lab 0207 (lab stays open)",
-      "sourceTitle": "John S. Toll Physics Building",
-      "section": "outages",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-12-09T09:45:00-05:00",
-      "end": null,
-      "area": "Lab Room 0207",
-      "repairType": "Insulation Repair Work",
-      "description": "There is currently emergency repair work occurring on pipework insulation in Lab Room 0207 at the John Toll Physics Building. The lab will remain open while work is occurring.",
-      "contacts": [
-        "Anthony Hartley"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "other",
-      "services": [
-        "Lab access"
-      ],
-      "precision": "building",
-      "places": [
-        "building-john-s-toll-physics"
-      ]
-    },
-    {
-      "id": "john-s-toll-physics-2",
-      "title": "Restroom 1215 closed for steam leak insulation repair",
-      "sourceTitle": "John S. Toll Physics Building",
-      "section": "outages",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-12-09T09:45:00-05:00",
-      "end": null,
-      "area": "Men's Restroom 1215",
-      "repairType": "Interior Building Closure, Insulation Repair Work",
-      "description": "Men's restroom 1215 at the John Toll Physics Building is currently closed due to emergency repair work needed on pipework insulation due to a steam leak that has occurred.",
-      "contacts": [
-        "Anthony Hartley"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "steam",
-      "services": [
-        "Restroom"
-      ],
-      "precision": "building",
-      "places": [
-        "building-john-s-toll-physics"
-      ]
     },
     {
       "id": "atlantic",
@@ -1005,7 +926,7 @@
       "notice": "emergency",
       "resolved": false,
       "start": "2026-12-15T11:15:00-05:00",
-      "end": null,
+      "end": "2026-12-16T08:15:00-05:00",
       "area": "Entire Building(s)",
       "repairType": "Domestic Hot Water Outage",
       "description": "Due to emergency repairs needed on a domestic water heater at the DTP/SCUB 2 Building, there is currently an emergency domestic hot water outage in the buildings noted.",
@@ -1060,32 +981,6 @@
       "locationNote": "Yale Avenue is not in the map data; shown near Rossborough Lane, where the closure ends."
     },
     {
-      "id": "stamp-student-union",
-      "title": "Elevator car 2 out of service",
-      "sourceTitle": "Stamp Student Union",
-      "section": "elevators",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-12-15T14:00:00-05:00",
-      "end": "2026-12-15T14:55:00-05:00",
-      "area": "Elevator Car 2",
-      "repairType": "Electrical & Elevator Outage",
-      "description": "emergency maintenance repairs",
-      "contacts": [
-        "Kevin Fitzpatrick"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "elevator",
-      "services": [
-        "Elevator"
-      ],
-      "precision": "building",
-      "places": [
-        "building-adele-h-stamp-student-union"
-      ]
-    },
-    {
       "id": "chemical-nuclear-engineering",
       "title": "Elevator car 1 out of service",
       "sourceTitle": "Chemical and Nuclear Engineering Building -",
@@ -1093,7 +988,7 @@
       "notice": "emergency",
       "resolved": false,
       "start": "2026-12-15T14:00:00-05:00",
-      "end": null,
+      "end": "2026-12-16T09:45:00-05:00",
       "area": "Elevator Car 1",
       "repairType": "Electrical & Elevator Outage",
       "description": "emergency maintenance repairs",
@@ -1109,6 +1004,167 @@
       "precision": "building",
       "places": [
         "building-chemical-and-nuclear-engineering-building"
+      ]
+    },
+    {
+      "id": "thomas-v-miller-jr-administration-lee",
+      "title": "Gutter cleaning with sidewalk and entrance closures",
+      "sourceTitle": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-28T07:00:00-05:00",
+      "end": "2026-12-31T16:00:00-05:00",
+      "area": "Entire Building(s)",
+      "repairType": "Gutter Cleaning, Lift Work",
+      "description": "There will be annual gutter cleaning that will occur outside of the buildings listed resulting in temporary sidewalk and entrance closures as work progresses.",
+      "contacts": [
+        "Colin Davis"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Thomas-V.-Miller%2C-Jr.-Administration-Building%2C-Lee-Building%2C-Clarence-M.-Mitchell%2C-Jr.-Building-Lift-Work-for-Gutter-Cleaning%2C-December-28---December-31.png"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk",
+        "Entrances"
+      ],
+      "precision": "building",
+      "places": [
+        "building-thomas-v-miller-jr-administration-building",
+        "building-lee-building",
+        "building-mitchell-building"
+      ]
+    },
+    {
+      "id": "physics-j-m-patterson-kirwan-hall",
+      "title": "Planned chilled water outage",
+      "sourceTitle": "Physics Building, J.M. Patterson, Kirwan Hall, Martin Hall, Engineering Lab, Chemical and Nuclear Engineering, Chemistry, Animal Sciences Building, Hornbake Library, Energy Research Facility, Kim Engineering, Microbiology",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-22T16:00:00-05:00",
+      "end": "2026-12-23T04:00:00-05:00",
+      "area": "Entire Building(s)",
+      "repairType": "Chilled Water Outage",
+      "description": "There will be a planned temporary chilled water outage at DTP/SCUB 4 due to renovations. This will impact cooling capacity, cooling for equipment and IT rooms/data centers (computer room air conditioning).",
+      "contacts": [
+        "Randall Phillips"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "hvac",
+      "services": [
+        "Chilled water",
+        "Air conditioning"
+      ],
+      "precision": "building",
+      "places": [
+        "building-john-s-toll-physics",
+        "building-j-m-patterson-building",
+        "building-william-e-kirwan-hall",
+        "building-glenn-l-martin-hall",
+        "building-engineering-laboratory-building",
+        "building-chemical-and-nuclear-engineering-building",
+        "building-chemistry-building",
+        {
+          "label": "Animal Sciences Building (location not given)",
+          "point": [
+            -76.9426,
+            38.9861
+          ]
+        },
+        "building-hornbake-library",
+        "building-energy-research-facility",
+        "building-jeong-h-kim-engineering-building",
+        "building-microbiology-building"
+      ],
+      "locationNote": "The Animal Sciences Building is not in the map data, so it is pinned at the centre of campus."
+    },
+    {
+      "id": "pedestrian-bridge-4-parking-lot-11b",
+      "title": "Pedestrian bridge closure and Lot 11B space closures",
+      "sourceTitle": "Pedestrian Bridge 4, Parking Lot 11B",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-22T07:00:00-05:00",
+      "end": "2027-01-05T16:00:00-05:00",
+      "area": "Pedestrian Bridge across Paint Branch Creek",
+      "repairType": "Pedestrian Bridge Closure, Parking Space Closures",
+      "description": "The pedestrian bridge #4 over Paint Branch Creek between Parking Lot 11B and University View Apartments, will be closed for repairs. Parking spaces in Lot 11B will be impacted.",
+      "contacts": [
+        "Raquel Gayle"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-Repair-and-Replacement---Winter-Break-Logistics-Plan-For-Bridge-4-Closure-%28Map%29.pdf"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Pedestrian bridge",
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "parking-lot-11b"
+      ],
+      "locationNote": "The bridge over Paint Branch Creek is not in the map data; shown at Lot 11B, at one end of the bridge."
+    },
+    {
+      "id": "atlantic-2",
+      "title": "Heating outage in Wing 3",
+      "sourceTitle": "Atlantic Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-21T07:00:00-05:00",
+      "end": "2026-12-22T16:00:00-05:00",
+      "area": "Wing 3 of the Building.",
+      "repairType": "Heating Outage",
+      "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
+      "contacts": [
+        "Elber Coreas"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "hvac",
+      "services": [
+        "Heating"
+      ],
+      "precision": "building",
+      "places": [
+        "building-atlantic"
+      ]
+    },
+    {
+      "id": "campus-wide",
+      "title": "Reduced campus steam pressure",
+      "sourceTitle": "Campus-Wide",
+      "section": "outages",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-16T07:45:00-05:00",
+      "end": null,
+      "area": "Entire Building(s)",
+      "repairType": "Campus Steam Pressure Reduction",
+      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
+      "contacts": [
+        "Aynsley Toews",
+        "William Olen"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "steam",
+      "services": [
+        "Heating",
+        "Hot water",
+        "Steam"
+      ],
+      "precision": "campus-wide",
+      "places": [
+        "building-umcp-chp-plant"
       ]
     }
   ]
