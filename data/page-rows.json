@@ -1,20 +1,7 @@
 {
-  "pageHash": "94b9a0abea01f8df",
-  "changedAt": "2026-12-17T06:46:00-05:00",
+  "pageHash": "ed946310e0b94138",
+  "changedAt": "2026-12-18T06:46:00-05:00",
   "rows": {
-    "glenn-l-martin-hall": {
-      "section": "outages",
-      "title": "Glenn L. Martin Hall",
-      "area": "Entire Building",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-29-2026 7:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage at Glenn L. Martin Hall will impact normal electrical power to outlets and lighting, building HVAC, card swipe and ADA entrances, elevator access, and domestic hot water in order to install new electrical circuit breakers.",
-      "impactType": "Planned",
-      "contact": "Monico Flores",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "clarise-smith-performing-arts-center": {
       "section": "outages",
       "title": "Clarice Smith Performing Arts Center",
@@ -28,6 +15,34 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "glenn-l-martin-hall": {
+      "section": "outages",
+      "title": "Glenn L. Martin Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 7:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage at Glenn L. Martin Hall will impact normal electrical power to outlets and lighting, building HVAC, card swipe and ADA entrances, elevator access, and domestic hot water in order to install new electrical circuit breakers.",
+      "impactType": "Planned",
+      "contact": "Monico Flores",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "thomas-v-miller-jr-administration-lee": {
+      "section": "outages",
+      "title": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
+      "area": "Entire Building(s)",
+      "start": "12-28-2026 7:00 am",
+      "finish": "12-31-2026 4:00 pm",
+      "repairType": "Gutter Cleaning, Lift Work",
+      "description": "There will be annual gutter cleaning that will occur outside of the buildings listed resulting in temporary sidewalk and entrance closures as work progresses.",
+      "impactType": "Planned",
+      "contact": "Colin Davis",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Thomas-V.-Miller%2C-Jr.-Administration-Building%2C-Lee-Building%2C-Clarence-M.-Mitchell%2C-Jr.-Building-Lift-Work-for-Gutter-Cleaning%2C-December-28---December-31.png"
+      ]
+    },
     "yahentamitsi-dining-hall": {
       "section": "outages",
       "title": "Yahentamitsi Dining Hall",
@@ -38,6 +53,19 @@
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "physics-j-m-patterson-kirwan-hall": {
+      "section": "outages",
+      "title": "Physics Building, J.M. Patterson, Kirwan Hall, Martin Hall, Engineering Lab, Chemical and Nuclear Engineering, Chemistry, Animal Sciences Building, Hornbake Library, Energy Research Facility, Kim Engineering, Microbiology",
+      "area": "Entire Building(s)",
+      "start": "12-22-2026 4:00 pm",
+      "finish": "12-23-2026 4:00 am",
+      "repairType": "Chilled Water Outage",
+      "description": "There will be a planned temporary chilled water outage at DTP/SCUB 4 due to renovations. This will impact cooling capacity, cooling for equipment and IT rooms/data centers (computer room air conditioning).",
+      "impactType": "Planned",
+      "contact": "Randall Phillips",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -53,6 +81,21 @@
       "contact": "Horacio Torres",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "pedestrian-bridge-4-parking-lot-11b": {
+      "section": "outages",
+      "title": "Pedestrian Bridge 4, Parking Lot 11B",
+      "area": "Pedestrian Bridge across Paint Branch Creek",
+      "start": "12-22-2026 7:00 am",
+      "finish": "01-05-2027 4:00 pm",
+      "repairType": "Pedestrian Bridge Closure, Parking Space Closures",
+      "description": "The pedestrian bridge #4 over Paint Branch Creek between Parking Lot 11B and University View Apartments, will be closed for repairs. Parking spaces in Lot 11B will be impacted.",
+      "impactType": "Planned",
+      "contact": "Raquel Gayle",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-Repair-and-Replacement---Winter-Break-Logistics-Plan-For-Bridge-4-Closure-%28Map%29.pdf"
+      ]
     },
     "south-campus-dining-hall": {
       "section": "outages",
@@ -125,20 +168,18 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
       ]
     },
-    "service": {
+    "atlantic-2": {
       "section": "outages",
-      "title": "Service Building",
-      "area": "Northwest Corner of the Service Building along Hotel Drive",
-      "start": "12-21-2026 6:00 am",
-      "finish": "02-19-2027 6:00 pm",
-      "repairType": "Sidewalk Closure",
-      "description": "A section of the sidewalk near the northwest corner landscape area of the Service Building, on the south side of Hotel Drive, will be closed due to construction activities.",
+      "title": "Atlantic Building",
+      "area": "Wing 3 of the Building.",
+      "start": "12-21-2026 7:00 am",
+      "finish": "12-22-2026 4:00 pm",
+      "repairType": "Heating Outage",
+      "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
       "impactType": "Planned",
-      "contact": "Chrysanthe Broikos",
+      "contact": "Elber Coreas",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Northwest-Corner-of-the-Service-Building-along-Hotel-Drive%2C-Sidewalk-Closure---December-21%2C-2026---February-19%2C-2027-%28Map%29.pdf"
-      ]
+      "attachments": []
     },
     "umgc-administration-marriott-garage-college-park": {
       "section": "outages",
@@ -165,6 +206,21 @@
       "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
+    },
+    "service": {
+      "section": "outages",
+      "title": "Service Building",
+      "area": "Northwest Corner of the Service Building along Hotel Drive",
+      "start": "12-21-2026 6:00 am",
+      "finish": "02-19-2027 6:00 pm",
+      "repairType": "Sidewalk Closure",
+      "description": "A section of the sidewalk near the northwest corner landscape area of the Service Building, on the south side of Hotel Drive, will be closed due to construction activities.",
+      "impactType": "Planned",
+      "contact": "Chrysanthe Broikos",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Northwest-Corner-of-the-Service-Building-along-Hotel-Drive%2C-Sidewalk-Closure---December-21%2C-2026---February-19%2C-2027-%28Map%29.pdf"
+      ]
     },
     "xfinity-center": {
       "section": "outages",
@@ -218,29 +274,16 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "riggs-alumni-center": {
+    "campus-wide": {
       "section": "outages",
-      "title": "Riggs Alumni Center",
-      "area": "Entire Building",
-      "start": "12-16-2026 6:00 am",
-      "finish": "12-16-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "south-campus-dining-hall-anne-arundel": {
-      "section": "outages",
-      "title": "South Campus Dining Hall, Anne Arundel Hall, Queen Anne's Hall, St. Mary's Hall, Somerset Hall, Dorchester Hall",
+      "title": "Campus-Wide",
       "area": "Entire Building(s)",
-      "start": "12-15-2026 11:15 am",
-      "finish": "12-16-2026 8:15 am",
-      "repairType": "Domestic Hot Water Outage",
-      "description": "Due to emergency repairs needed on a domestic water heater at the DTP/SCUB 2 Building, there is currently an emergency domestic hot water outage in the buildings noted.",
+      "start": "12-16-2026 7:45 am",
+      "finish": "",
+      "repairType": "Campus Steam Pressure Reduction",
+      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
       "impactType": "Emergency",
-      "contact": "Horacio Torres",
+      "contact": "Aynsley Toews, William Olen",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -420,19 +463,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
-    "chemical-nuclear-engineering": {
-      "section": "elevators",
-      "title": "Chemical and Nuclear Engineering Building -",
-      "area": "Elevator Car 1",
-      "start": "12-15-2026 2:00 pm",
-      "finish": "12-16-2026 9:45 am",
-      "repairType": "Electrical & Elevator Outage",
-      "description": "emergency maintenance repairs",
-      "impactType": "Emergency",
-      "contact": "Shane Kogok",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "hagerstown-hall": {
       "section": "elevators",
       "title": "Hagerstown Hall",
@@ -459,74 +489,72 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "thomas-v-miller-jr-administration-lee": {
+    "prince-frederick-hall": {
       "section": "outages",
-      "title": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
-      "area": "Entire Building(s)",
-      "start": "12-28-2026 7:00 am",
-      "finish": "12-31-2026 4:00 pm",
-      "repairType": "Gutter Cleaning, Lift Work",
-      "description": "There will be annual gutter cleaning that will occur outside of the buildings listed resulting in temporary sidewalk and entrance closures as work progresses.",
+      "title": "Prince Frederick Hall",
+      "area": "Entire Building",
+      "start": "12-30-2026 6:00 am",
+      "finish": "12-30-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage impacting normal electricity to outlets, lighting, building HVAC, domestic hot water (sinks, showers), and building entrance card readers. This is to perform preventive maintenance on the building's electrical infrastructure.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "harford-hall": {
+      "section": "outages",
+      "title": "Harford Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "lefrak-hall": {
+      "section": "outages",
+      "title": "LeFrak Hall",
+      "area": "Entire Building",
+      "start": "12-28-2026 6:00 am",
+      "finish": "12-28-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage at LeFrak Hall to perform maintenance on the building's main electrical equipment.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "shoemaker": {
+      "section": "outages",
+      "title": "Shoemaker Building",
+      "area": "Entire Building",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 3:00 pm",
+      "repairType": "Electrical Ouage",
+      "description": "There will be a planned electrical outage at the Shoemaker Building to perform maintenance on the building's main electrical equipment.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "fieldhouse-drive": {
+      "section": "roads",
+      "title": "Fieldhouse Drive",
+      "area": "North of Jones Hill House",
+      "start": "12-23-2026 7:00 am",
+      "finish": "12-23-2026 3:00 pm",
+      "repairType": "Sidewalk Closure, Partial Roadway Closure",
+      "description": "A partial roadway closure of Fieldhouse Drive, north of the Jones Hill House at the Cole Student Activities Building for the replacement of broken glass in a window. This will also impact pedestrian access to the sidewalk and entrance within the closure.",
       "impactType": "Planned",
       "contact": "Colin Davis",
       "phone": "301-405-2222",
       "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Thomas-V.-Miller%2C-Jr.-Administration-Building%2C-Lee-Building%2C-Clarence-M.-Mitchell%2C-Jr.-Building-Lift-Work-for-Gutter-Cleaning%2C-December-28---December-31.png"
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Section-of-Fieldhouse-Drive-North-of-Jones-Hill-House%2C-Roadway-Closure-and-Sidewalk-Closure%2C-December-23-%28Map%29.png"
       ]
-    },
-    "physics-j-m-patterson-kirwan-hall": {
-      "section": "outages",
-      "title": "Physics Building, J.M. Patterson, Kirwan Hall, Martin Hall, Engineering Lab, Chemical and Nuclear Engineering, Chemistry, Animal Sciences Building, Hornbake Library, Energy Research Facility, Kim Engineering, Microbiology",
-      "area": "Entire Building(s)",
-      "start": "12-22-2026 4:00 pm",
-      "finish": "12-23-2026 4:00 am",
-      "repairType": "Chilled Water Outage",
-      "description": "There will be a planned temporary chilled water outage at DTP/SCUB 4 due to renovations. This will impact cooling capacity, cooling for equipment and IT rooms/data centers (computer room air conditioning).",
-      "impactType": "Planned",
-      "contact": "Randall Phillips",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "pedestrian-bridge-4-parking-lot-11b": {
-      "section": "outages",
-      "title": "Pedestrian Bridge 4, Parking Lot 11B",
-      "area": "Pedestrian Bridge across Paint Branch Creek",
-      "start": "12-22-2026 7:00 am",
-      "finish": "01-05-2027 4:00 pm",
-      "repairType": "Pedestrian Bridge Closure, Parking Space Closures",
-      "description": "The pedestrian bridge #4 over Paint Branch Creek between Parking Lot 11B and University View Apartments, will be closed for repairs. Parking spaces in Lot 11B will be impacted.",
-      "impactType": "Planned",
-      "contact": "Raquel Gayle",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-Repair-and-Replacement---Winter-Break-Logistics-Plan-For-Bridge-4-Closure-%28Map%29.pdf"
-      ]
-    },
-    "atlantic-2": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Wing 3 of the Building.",
-      "start": "12-21-2026 7:00 am",
-      "finish": "12-22-2026 4:00 pm",
-      "repairType": "Heating Outage",
-      "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
-      "impactType": "Planned",
-      "contact": "Elber Coreas",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "campus-wide": {
-      "section": "outages",
-      "title": "Campus-Wide",
-      "area": "Entire Building(s)",
-      "start": "12-16-2026 7:45 am",
-      "finish": "",
-      "repairType": "Campus Steam Pressure Reduction",
-      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
-      "impactType": "Emergency",
-      "contact": "Aynsley Toews, William Olen",
-      "phone": "301-405-2222",
-      "attachments": []
     }
   }
 }
