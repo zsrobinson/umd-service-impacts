@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-18T06:46:00-05:00",
+  "fetchedAt": "2026-12-19T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -437,33 +437,6 @@
       ]
     },
     {
-      "id": "wye-oak",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Wye Oak Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-17T06:00:00-05:00",
-      "end": "2026-12-17T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-wye-oak-building"
-      ]
-    },
-    {
       "id": "terrapin-trail-garage-pedestrian-bridge-closure",
       "title": "Pedestrian bridge to Lot SS1 closed for repairs",
       "sourceTitle": "Terrapin Trail Garage Pedestrian Bridge Closure",
@@ -529,13 +502,13 @@
       "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-22T06:00:00-05:00",
-      "end": "2026-12-22T15:00:00-05:00",
+      "start": "2026-12-30T06:00:00-05:00",
+      "end": "2026-12-30T15:00:00-05:00",
       "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
       "contacts": [
-        "Clarence Brown"
+        "Joyce Blom"
       ],
       "phone": "301-405-2222",
       "attachments": [],
@@ -866,32 +839,6 @@
       ]
     },
     {
-      "id": "brendan-iribe-center",
-      "title": "Air conditioning outage",
-      "sourceTitle": "Brendan Iribe Center",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-17T08:00:00-05:00",
-      "end": "2026-12-17T09:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Air Conditioning Outage",
-      "description": "There will be an air conditioning outage at the Brendan Iribe Center due to electrical work and construction activities related to the Stanley R. Zupnik Hall project.",
-      "contacts": [
-        "Teon Saunders"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Air conditioning"
-      ],
-      "precision": "building",
-      "places": [
-        "building-brendan-iribe-center-for-computer-science-and-engineering"
-      ]
-    },
-    {
       "id": "yale-avenue",
       "title": "Sidewalk, parking lot and partial road closures",
       "sourceTitle": "Yale Avenue",
@@ -1166,8 +1113,8 @@
     },
     {
       "id": "shoemaker",
-      "title": "Planned electrical outage",
-      "sourceTitle": "Shoemaker Building",
+      "title": "Canceled: Planned electrical outage",
+      "sourceTitle": "**CANCELED** Shoemaker Building",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
@@ -1175,7 +1122,7 @@
       "end": "2026-12-23T15:00:00-05:00",
       "area": "Entire Building",
       "repairType": "Electrical Ouage",
-      "description": "There will be a planned electrical outage at the Shoemaker Building to perform maintenance on the building's main electrical equipment.",
+      "description": "**CANCELED** There will be a planned electrical outage at the Shoemaker Building to perform maintenance on the building's main electrical equipment.",
       "contacts": [
         "Joyce Blom"
       ],
@@ -1220,6 +1167,62 @@
         "building-jones-hill-house"
       ],
       "locationNote": "The page says only that the closure is north of Jones Hill House, so the whole of Fieldhouse Drive is shown."
+    },
+    {
+      "id": "south-campus-dining-hall-2",
+      "title": "Fire alarm and sprinkler testing",
+      "sourceTitle": "South Campus Dining Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-22T06:00:00-05:00",
+      "end": "2026-12-22T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "contacts": [
+        "Clarence Brown"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Fire alarm",
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-south-campus-dining-hall"
+      ]
+    },
+    {
+      "id": "kehoe-track-ludwig-field",
+      "title": "Planned electrical outage for preventive maintenance",
+      "sourceTitle": "Kehoe Track at Ludwig Field",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-21T06:00:00-05:00",
+      "end": "2026-12-21T15:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage at Kehoe Track at Ludwig Field that will impact normal electricity to outlets, lighting, heating, and air conditioning. This outage is necessary to perform preventive maintenance on the building's electrical infrastructure.",
+      "contacts": [
+        "Joyce Blom"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "electrical",
+      "services": [
+        "Power",
+        "Heating",
+        "Air conditioning"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-track-soccer-ticket-booth"
+      ],
+      "locationNote": "Kehoe Track and Ludwig Field are not in the map data; shown at the track and soccer ticket booth beside them."
     }
   ]
 }

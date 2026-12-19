@@ -1,7 +1,46 @@
 {
-  "pageHash": "ed946310e0b94138",
-  "changedAt": "2026-12-18T06:46:00-05:00",
+  "pageHash": "68dfa9154dc8687b",
+  "changedAt": "2026-12-19T06:46:00-05:00",
   "rows": {
+    "prince-frederick-hall": {
+      "section": "outages",
+      "title": "Prince Frederick Hall",
+      "area": "Entire Building",
+      "start": "12-30-2026 6:00 am",
+      "finish": "12-30-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage impacting normal electricity to outlets, lighting, building HVAC, domestic hot water (sinks, showers), and building entrance card readers. This is to perform preventive maintenance on the building's electrical infrastructure.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "south-campus-dining-hall": {
+      "section": "outages",
+      "title": "South Campus Dining Hall",
+      "area": "Entire Building",
+      "start": "12-30-2026 6:00 am",
+      "finish": "12-30-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "harford-hall": {
+      "section": "outages",
+      "title": "Harford Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "clarise-smith-performing-arts-center": {
       "section": "outages",
       "title": "Clarice Smith Performing Arts Center",
@@ -42,6 +81,32 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Thomas-V.-Miller%2C-Jr.-Administration-Building%2C-Lee-Building%2C-Clarence-M.-Mitchell%2C-Jr.-Building-Lift-Work-for-Gutter-Cleaning%2C-December-28---December-31.png"
       ]
+    },
+    "lefrak-hall": {
+      "section": "outages",
+      "title": "LeFrak Hall",
+      "area": "Entire Building",
+      "start": "12-28-2026 6:00 am",
+      "finish": "12-28-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage at LeFrak Hall to perform maintenance on the building's main electrical equipment.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "shoemaker": {
+      "section": "outages",
+      "title": "**CANCELED** Shoemaker Building",
+      "area": "Entire Building",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 3:00 pm",
+      "repairType": "Electrical Ouage",
+      "description": "**CANCELED** There will be a planned electrical outage at the Shoemaker Building to perform maintenance on the building's main electrical equipment.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
     },
     "yahentamitsi-dining-hall": {
       "section": "outages",
@@ -96,19 +161,6 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-Repair-and-Replacement---Winter-Break-Logistics-Plan-For-Bridge-4-Closure-%28Map%29.pdf"
       ]
-    },
-    "south-campus-dining-hall": {
-      "section": "outages",
-      "title": "South Campus Dining Hall",
-      "area": "Entire Building",
-      "start": "12-22-2026 6:00 am",
-      "finish": "12-22-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
     },
     "plant-sciences": {
       "section": "outages",
@@ -248,32 +300,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "brendan-iribe-center": {
-      "section": "outages",
-      "title": "Brendan Iribe Center",
-      "area": "Entire Building",
-      "start": "12-17-2026 8:00 am",
-      "finish": "12-17-2026 9:00 am",
-      "repairType": "Air Conditioning Outage",
-      "description": "There will be an air conditioning outage at the Brendan Iribe Center due to electrical work and construction activities related to the Stanley R. Zupnik Hall project.",
-      "impactType": "Planned",
-      "contact": "Teon Saunders",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "wye-oak": {
-      "section": "outages",
-      "title": "Wye Oak Building",
-      "area": "Entire Building",
-      "start": "12-17-2026 6:00 am",
-      "finish": "12-17-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "campus-wide": {
       "section": "outages",
       "title": "Campus-Wide",
@@ -371,6 +397,21 @@
       "phone": "301-405-2222",
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ]
+    },
+    "fieldhouse-drive": {
+      "section": "roads",
+      "title": "Fieldhouse Drive",
+      "area": "North of Jones Hill House",
+      "start": "12-23-2026 7:00 am",
+      "finish": "12-23-2026 3:00 pm",
+      "repairType": "Sidewalk Closure, Partial Roadway Closure",
+      "description": "A partial roadway closure of Fieldhouse Drive, north of the Jones Hill House at the Cole Student Activities Building for the replacement of broken glass in a window. This will also impact pedestrian access to the sidewalk and entrance within the closure.",
+      "impactType": "Planned",
+      "contact": "Colin Davis",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Section-of-Fieldhouse-Drive-North-of-Jones-Hill-House%2C-Roadway-Closure-and-Sidewalk-Closure%2C-December-23-%28Map%29.png"
       ]
     },
     "yale-avenue": {
@@ -489,72 +530,31 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "prince-frederick-hall": {
+    "south-campus-dining-hall-2": {
       "section": "outages",
-      "title": "Prince Frederick Hall",
+      "title": "South Campus Dining Hall",
       "area": "Entire Building",
-      "start": "12-30-2026 6:00 am",
-      "finish": "12-30-2026 3:00 pm",
+      "start": "12-22-2026 6:00 am",
+      "finish": "12-22-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "kehoe-track-ludwig-field": {
+      "section": "outages",
+      "title": "Kehoe Track at Ludwig Field",
+      "area": "Entire Building",
+      "start": "12-21-2026 6:00 am",
+      "finish": "12-21-2026 3:00 pm",
       "repairType": "Electrical Outage",
-      "description": "A planned electrical outage impacting normal electricity to outlets, lighting, building HVAC, domestic hot water (sinks, showers), and building entrance card readers. This is to perform preventive maintenance on the building's electrical infrastructure.",
+      "description": "A planned electrical outage at Kehoe Track at Ludwig Field that will impact normal electricity to outlets, lighting, heating, and air conditioning. This outage is necessary to perform preventive maintenance on the building's electrical infrastructure.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "harford-hall": {
-      "section": "outages",
-      "title": "Harford Hall",
-      "area": "Entire Building",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-29-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "lefrak-hall": {
-      "section": "outages",
-      "title": "LeFrak Hall",
-      "area": "Entire Building",
-      "start": "12-28-2026 6:00 am",
-      "finish": "12-28-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage at LeFrak Hall to perform maintenance on the building's main electrical equipment.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "shoemaker": {
-      "section": "outages",
-      "title": "Shoemaker Building",
-      "area": "Entire Building",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 3:00 pm",
-      "repairType": "Electrical Ouage",
-      "description": "There will be a planned electrical outage at the Shoemaker Building to perform maintenance on the building's main electrical equipment.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "fieldhouse-drive": {
-      "section": "roads",
-      "title": "Fieldhouse Drive",
-      "area": "North of Jones Hill House",
-      "start": "12-23-2026 7:00 am",
-      "finish": "12-23-2026 3:00 pm",
-      "repairType": "Sidewalk Closure, Partial Roadway Closure",
-      "description": "A partial roadway closure of Fieldhouse Drive, north of the Jones Hill House at the Cole Student Activities Building for the replacement of broken glass in a window. This will also impact pedestrian access to the sidewalk and entrance within the closure.",
-      "impactType": "Planned",
-      "contact": "Colin Davis",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Section-of-Fieldhouse-Drive-North-of-Jones-Hill-House%2C-Roadway-Closure-and-Sidewalk-Closure%2C-December-23-%28Map%29.png"
-      ]
     }
   }
 }
