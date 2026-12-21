@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-19T06:46:00-05:00",
+  "fetchedAt": "2026-12-21T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -1223,6 +1223,94 @@
         "building-track-soccer-ticket-booth"
       ],
       "locationNote": "Kehoe Track and Ludwig Field are not in the map data; shown at the track and soccer ticket booth beside them."
+    },
+    {
+      "id": "university-house",
+      "title": "Planned hot water outage for water heater replacement",
+      "sourceTitle": "University House",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2027-01-05T08:30:00-05:00",
+      "end": "2027-01-15T17:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Domestic Hot Water Outage",
+      "description": "There will be a planned domestic hot water outage that will impact sinks, showers, and appliances at the University House in order to replace the building's domestic water heater.",
+      "contacts": [
+        "William Schmelyun"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "water",
+      "services": [
+        "Hot water"
+      ],
+      "precision": "approximate",
+      "places": [
+        {
+          "label": "University House (location not given)",
+          "point": [
+            -76.9426,
+            38.9861
+          ]
+        }
+      ],
+      "locationNote": "University House is not in the map data, so it is pinned at the centre of campus."
+    },
+    {
+      "id": "skinner-woods-hall",
+      "title": "Sidewalk closure on west side for tree trimming",
+      "sourceTitle": "Skinner Building, Woods Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2027-01-05T07:00:00-05:00",
+      "end": "2027-01-06T14:00:00-05:00",
+      "area": "Exterior West Side of the Buildings",
+      "repairType": "Sidewalk Closure, Tree Trimming Work",
+      "description": "There will be a temporary sidewalk closure on the exterior west side of the Skinner Building and Woods Hall while tree trimming work occurs in this area of campus.",
+      "contacts": [
+        "Richard Jones"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-West-Side-of-the-Skinner-Building-and-Woods-Hall%2C-Sidewalk-Closure-for-Tree-Trimming-Work---January-5%2C-2027---January-6%2C-2027-%28Map%29.pdf"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk"
+      ],
+      "precision": "building",
+      "places": [
+        "building-skinner-building",
+        "building-woods-hall"
+      ]
+    },
+    {
+      "id": "easton-hall",
+      "title": "Planned sprinkler outage",
+      "sourceTitle": "Easton Hall",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2027-01-04T07:00:00-05:00",
+      "end": "2027-01-15T14:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Sprinkler Outage",
+      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
+      "contacts": [
+        "Ryan Reich"
+      ],
+      "phone": null,
+      "attachments": [],
+      "category": "fire-safety",
+      "services": [
+        "Sprinklers"
+      ],
+      "precision": "building",
+      "places": [
+        "building-easton-hall"
+      ]
     }
   ]
 }
