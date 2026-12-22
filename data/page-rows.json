@@ -1,18 +1,46 @@
 {
-  "pageHash": "4802c70f873b19ab",
-  "changedAt": "2026-12-21T06:46:00-05:00",
+  "pageHash": "b80110f2a7130f12",
+  "changedAt": "2026-12-22T06:46:00-05:00",
   "rows": {
-    "south-campus-dining-hall": {
+    "university-house": {
       "section": "outages",
-      "title": "South Campus Dining Hall",
+      "title": "University House",
       "area": "Entire Building",
-      "start": "12-30-2026 6:00 am",
-      "finish": "12-30-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
+      "start": "01-05-2027 8:30 am",
+      "finish": "01-15-2027 5:00 pm",
+      "repairType": "Domestic Hot Water Outage",
+      "description": "There will be a planned domestic hot water outage that will impact sinks, showers, and appliances at the University House in order to replace the building's domestic water heater.",
       "impactType": "Planned",
-      "contact": "Joyce Blom",
+      "contact": "William Schmelyun",
       "phone": "301-405-2222",
+      "attachments": []
+    },
+    "skinner-woods-hall": {
+      "section": "outages",
+      "title": "Skinner Building, Woods Hall",
+      "area": "Exterior West Side of the Buildings",
+      "start": "01-05-2027 7:00 am",
+      "finish": "01-06-2027 2:00 pm",
+      "repairType": "Sidewalk Closure, Tree Trimming Work",
+      "description": "There will be a temporary sidewalk closure on the exterior west side of the Skinner Building and Woods Hall while tree trimming work occurs in this area of campus.",
+      "impactType": "Planned",
+      "contact": "Richard Jones",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-West-Side-of-the-Skinner-Building-and-Woods-Hall%2C-Sidewalk-Closure-for-Tree-Trimming-Work---January-5%2C-2027---January-6%2C-2027-%28Map%29.pdf"
+      ]
+    },
+    "easton-hall": {
+      "section": "outages",
+      "title": "Easton Hall",
+      "area": "Entire Building",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-15-2027 2:00 pm",
+      "repairType": "Sprinkler Outage",
+      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
+      "impactType": "Planned",
+      "contact": "Ryan Reich",
+      "phone": "",
       "attachments": []
     },
     "prince-frederick-hall": {
@@ -28,14 +56,14 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "harford-hall": {
+    "south-campus-dining-hall": {
       "section": "outages",
-      "title": "Harford Hall",
+      "title": "South Campus Dining Hall",
       "area": "Entire Building",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-29-2026 3:00 pm",
+      "start": "12-30-2026 6:00 am",
+      "finish": "12-30-2026 3:00 pm",
       "repairType": "Electrical Outage",
-      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
+      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
       "phone": "301-405-2222",
@@ -51,6 +79,19 @@
       "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "harford-hall": {
+      "section": "outages",
+      "title": "Harford Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -95,6 +136,21 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "service": {
+      "section": "outages",
+      "title": "Service Building",
+      "area": "Northwest Corner of the Service Building along Hotel Drive",
+      "start": "12-28-2026 6:00 am",
+      "finish": "02-19-2027 6:00 pm",
+      "repairType": "Sidewalk Closure",
+      "description": "A section of the sidewalk near the northwest corner landscape area of the Service Building, on the south side of Hotel Drive, will be closed due to construction activities.",
+      "impactType": "Planned",
+      "contact": "Chrysanthe Broikos",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Northwest-Corner-of-the-Service-Building-along-Hotel-Drive%2C-Sidewalk-Closure---December-21%2C-2026---February-19%2C-2027-%28Map%29.pdf"
+      ]
+    },
     "yahentamitsi-dining-hall": {
       "section": "outages",
       "title": "Yahentamitsi Dining Hall",
@@ -105,19 +161,6 @@
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "shoemaker": {
-      "section": "outages",
-      "title": "**CANCELED** Shoemaker Building",
-      "area": "Entire Building",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 3:00 pm",
-      "repairType": "Electrical Ouage",
-      "description": "**CANCELED** There will be a planned electrical outage at the Shoemaker Building to perform maintenance on the building's main electrical equipment.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -162,19 +205,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-Repair-and-Replacement---Winter-Break-Logistics-Plan-For-Bridge-4-Closure-%28Map%29.pdf"
       ]
     },
-    "south-campus-dining-hall-2": {
-      "section": "outages",
-      "title": "South Campus Dining Hall",
-      "area": "Entire Building",
-      "start": "12-22-2026 6:00 am",
-      "finish": "12-22-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "plant-sciences": {
       "section": "outages",
       "title": "Plant Sciences Building",
@@ -189,6 +219,19 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Screenshot-Plant-Science-Crane-location.pdf"
       ]
+    },
+    "south-campus-dining-hall-2": {
+      "section": "outages",
+      "title": "South Campus Dining Hall",
+      "area": "Entire Building",
+      "start": "12-22-2026 6:00 am",
+      "finish": "12-22-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
     },
     "atlantic": {
       "section": "outages",
@@ -246,19 +289,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "kehoe-track-ludwig-field": {
-      "section": "outages",
-      "title": "Kehoe Track at Ludwig Field",
-      "area": "Entire Building",
-      "start": "12-21-2026 6:00 am",
-      "finish": "12-21-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage at Kehoe Track at Ludwig Field that will impact normal electricity to outlets, lighting, heating, and air conditioning. This outage is necessary to perform preventive maintenance on the building's electrical infrastructure.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "umgc-administration-marriott-garage-college-park": {
       "section": "outages",
       "title": "UMGC Administration Building, Marriott Garage, College Park Marriott Hotel and Conference Center",
@@ -272,53 +302,25 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "kehoe-track-ludwig-field": {
+      "section": "outages",
+      "title": "Kehoe Track at Ludwig Field",
+      "area": "Entire Building",
+      "start": "12-21-2026 6:00 am",
+      "finish": "12-21-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage at Kehoe Track at Ludwig Field that will impact normal electricity to outlets, lighting, heating, and air conditioning. This outage is necessary to perform preventive maintenance on the building's electrical infrastructure.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "ellicott-area-dining-hall": {
       "section": "outages",
       "title": "Ellicott Area Dining Hall",
       "area": "Entire Building",
       "start": "12-21-2026 6:00 am",
       "finish": "12-21-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "service": {
-      "section": "outages",
-      "title": "Service Building",
-      "area": "Northwest Corner of the Service Building along Hotel Drive",
-      "start": "12-21-2026 6:00 am",
-      "finish": "02-19-2027 6:00 pm",
-      "repairType": "Sidewalk Closure",
-      "description": "A section of the sidewalk near the northwest corner landscape area of the Service Building, on the south side of Hotel Drive, will be closed due to construction activities.",
-      "impactType": "Planned",
-      "contact": "Chrysanthe Broikos",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Northwest-Corner-of-the-Service-Building-along-Hotel-Drive%2C-Sidewalk-Closure---December-21%2C-2026---February-19%2C-2027-%28Map%29.pdf"
-      ]
-    },
-    "xfinity-center": {
-      "section": "outages",
-      "title": "Xfinity Center",
-      "area": "Entire Building",
-      "start": "12-20-2026 6:00 am",
-      "finish": "12-20-2026 5:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage at the Xfinity Center that will impact normal electrical power to outlets and lighting.",
-      "impactType": "Planned",
-      "contact": "Chris O'Dea",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "jull-hall": {
-      "section": "outages",
-      "title": "Jull Hall",
-      "area": "Entire Building",
-      "start": "12-18-2026 6:00 am",
-      "finish": "12-18-2026 3:00 pm",
       "repairType": "Fire Alarm/Suppression Testing and Inspection",
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
@@ -556,45 +558,73 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "university-house": {
+    "partial-parking-lot-closure-gg1-east": {
       "section": "outages",
-      "title": "University House",
-      "area": "Entire Building",
-      "start": "01-05-2027 8:30 am",
-      "finish": "01-15-2027 5:00 pm",
-      "repairType": "Domestic Hot Water Outage",
-      "description": "There will be a planned domestic hot water outage that will impact sinks, showers, and appliances at the University House in order to replace the building's domestic water heater.",
+      "title": "Partial Parking Lot closure - GG1 east of A.V. Williams",
+      "area": "parking lot",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-22-2027 4:00 pm",
+      "repairType": "Crane Work",
+      "description": "Crane required to remove damaged pedestrian bridge",
       "impactType": "Planned",
-      "contact": "William Schmelyun",
+      "contact": "Raquel Gayle",
+      "phone": "+1 301 405 1843",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
+      ]
+    },
+    "marie-mount-hall-memorial-chapel-chincoteague": {
+      "section": "outages",
+      "title": "Marie Mount Hall, Memorial Chapel, Chincoteague Hall, Francis Scott Key Hall, Millard and Joseph Tydings Hall, Taliaferro Hall, Skinner Building, Woods Hall",
+      "area": "Entire Building(s)",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 3:00 pm",
+      "repairType": "Electrical Outage, Heating Outage, Chilled Water Outage, Domestic Hot Water Outage",
+      "description": "There will be a planned electrical outage at Memorial Chapel and Marie Mount Hall, which will impact Marie Mount Hall's District Thermal Plant (DTP) and buildings supported by the DTP for domestic hot water, heating, and air conditioning.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/University-of-Maryland%2C-College-Park-Mail---Marie-Mount-Hall%2C-Memorial-Chapel---Electrical-Outage_-Buildings-Supported-by-Marie-Mount-DTP---Heating-and-Chilled-Water-Outage%2C-December-29-_Outage-Notice_.pdf"
+      ]
+    },
+    "anne-arundel-hall-dorchester-hall-queen": {
+      "section": "outages",
+      "title": "Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
+      "area": "Entire Building(s)",
+      "start": "12-28-2026 6:00 am",
+      "finish": "12-28-2026 3:00 pm",
+      "repairType": "Heating Outage, Chilled Water Outage",
+      "description": "There will be a planned electrical outage at District Thermal Plant (DTP) 2, which will impact heating and chilled water (air conditioning), and may also impact domestic hot water (sinks, showers) to buildings supported by the DTP.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "skinner-woods-hall": {
+    "calvert-hall-cecil-hall-garrett-hall": {
       "section": "outages",
-      "title": "Skinner Building, Woods Hall",
-      "area": "Exterior West Side of the Buildings",
-      "start": "01-05-2027 7:00 am",
-      "finish": "01-06-2027 2:00 pm",
-      "repairType": "Sidewalk Closure, Tree Trimming Work",
-      "description": "There will be a temporary sidewalk closure on the exterior west side of the Skinner Building and Woods Hall while tree trimming work occurs in this area of campus.",
-      "impactType": "Planned",
-      "contact": "Richard Jones",
+      "title": "Calvert Hall, Cecil Hall, Garrett Hall, Kent Hall, Talbot Hall",
+      "area": "Entire Building(s)",
+      "start": "12-22-2026 7:00 am",
+      "finish": "",
+      "repairType": "Heating Outage",
+      "description": "Facilities Management crews are responding to an urgent underground leak on an HVAC heating line occurring near the northwest corner of Cecil Hall, which will require a heating outage in the South Hill Resident Halls noted.",
+      "impactType": "Emergency",
+      "contact": "Horacio Torres",
       "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-West-Side-of-the-Skinner-Building-and-Woods-Hall%2C-Sidewalk-Closure-for-Tree-Trimming-Work---January-5%2C-2027---January-6%2C-2027-%28Map%29.pdf"
-      ]
+      "attachments": []
     },
-    "easton-hall": {
+    "leonardtown-community-buildings-244-250": {
       "section": "outages",
-      "title": "Easton Hall",
-      "area": "Entire Building",
-      "start": "01-04-2027 7:00 am",
-      "finish": "01-15-2027 2:00 pm",
-      "repairType": "Sprinkler Outage",
-      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
-      "impactType": "Planned",
-      "contact": "Ryan Reich",
-      "phone": "",
+      "title": "Leonardtown Community Buildings 244 - 250",
+      "area": "Entire Building(s)",
+      "start": "12-21-2026 12:30 pm",
+      "finish": "12-21-2026 3:35 pm",
+      "repairType": "Domestic Hot Water Outage",
+      "description": "Facilities Management crews are responding to an urgent underground domestic hot water leak occurring in front of Leonardtown Building 249, which will require a domestic hot water outage for the Leonardtown Community to facilitate repairs.",
+      "impactType": "Emergency",
+      "contact": "Horacio Torres",
+      "phone": "301-405-2222",
       "attachments": []
     }
   }
