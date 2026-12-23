@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-22T06:46:00-05:00",
+  "fetchedAt": "2026-12-22T22:32:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -441,34 +441,6 @@
       "locationNote": "The bridge crosses Campus Creek between the Terrapin Trail Garage and Lot SS1; shown at the lot and road."
     },
     {
-      "id": "ellicott-area-dining-hall",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "Ellicott Area Dining Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-21T06:00:00-05:00",
-      "end": "2026-12-21T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "approximate",
-      "places": [
-        "building-ellicott-hall"
-      ],
-      "locationNote": "The Ellicott Area Dining Hall is not in the map data; shown at Ellicott Hall."
-    },
-    {
       "id": "south-campus-dining-hall",
       "title": "Fire alarm and sprinkler testing",
       "sourceTitle": "South Campus Dining Hall",
@@ -726,37 +698,6 @@
       ]
     },
     {
-      "id": "umgc-administration-marriott-garage-college-park",
-      "title": "Planned electrical outage",
-      "sourceTitle": "UMGC Administration Building, Marriott Garage, College Park Marriott Hotel and Conference Center",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-21T06:00:00-05:00",
-      "end": "2026-12-21T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage will occur, impacting normal electrical power for outlets and lighting, heating, air conditioning, and building entrance card readers at the UMGC Buildings.",
-      "contacts": [
-        "Joyce Blom"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "electrical",
-      "services": [
-        "Power",
-        "Heating",
-        "Air conditioning"
-      ],
-      "precision": "building",
-      "places": [
-        "building-thomas-v-miller-jr-administration-building",
-        "building-umgc-marriott-hotel",
-        "building-the-hotel",
-        "building-umgc-inn-and-conference-center"
-      ]
-    },
-    {
       "id": "service",
       "title": "Sidewalk closure along Hotel Drive",
       "sourceTitle": "Service Building",
@@ -929,7 +870,7 @@
       "notice": "planned",
       "resolved": false,
       "start": "2026-12-21T07:00:00-05:00",
-      "end": "2026-12-22T16:00:00-05:00",
+      "end": "2026-12-23T16:00:00-05:00",
       "area": "Wing 3 of the Building.",
       "repairType": "Heating Outage",
       "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
@@ -1114,35 +1055,6 @@
       "places": [
         "building-south-campus-dining-hall"
       ]
-    },
-    {
-      "id": "kehoe-track-ludwig-field",
-      "title": "Planned electrical outage for preventive maintenance",
-      "sourceTitle": "Kehoe Track at Ludwig Field",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-21T06:00:00-05:00",
-      "end": "2026-12-21T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage at Kehoe Track at Ludwig Field that will impact normal electricity to outlets, lighting, heating, and air conditioning. This outage is necessary to perform preventive maintenance on the building's electrical infrastructure.",
-      "contacts": [
-        "Joyce Blom"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "electrical",
-      "services": [
-        "Power",
-        "Heating",
-        "Air conditioning"
-      ],
-      "precision": "approximate",
-      "places": [
-        "building-track-soccer-ticket-booth"
-      ],
-      "locationNote": "Kehoe Track and Ludwig Field are not in the map data; shown at the track and soccer ticket booth beside them."
     },
     {
       "id": "university-house",
@@ -1343,7 +1255,7 @@
       "notice": "emergency",
       "resolved": false,
       "start": "2026-12-22T07:00:00-05:00",
-      "end": null,
+      "end": "2026-12-22T12:00:00-05:00",
       "area": "Entire Building(s)",
       "repairType": "Heating Outage",
       "description": "Facilities Management crews are responding to an urgent underground leak on an HVAC heating line occurring near the northwest corner of Cecil Hall, which will require a heating outage in the South Hill Resident Halls noted.",
@@ -1366,36 +1278,158 @@
       ]
     },
     {
-      "id": "leonardtown-community-buildings-244-250",
-      "title": "Urgent hot water outage for underground leak repair",
-      "sourceTitle": "Leonardtown Community Buildings 244 - 250",
+      "id": "engineering-annex-parking-lot-gg1",
+      "title": "Sidewalk and Lot GG1 closures for ground drilling",
+      "sourceTitle": "Engineering Annex, Parking Lot GG1",
       "section": "outages",
-      "notice": "emergency",
+      "notice": "planned",
       "resolved": false,
-      "start": "2026-12-21T12:30:00-05:00",
-      "end": "2026-12-21T15:35:00-05:00",
-      "area": "Entire Building(s)",
-      "repairType": "Domestic Hot Water Outage",
-      "description": "Facilities Management crews are responding to an urgent underground domestic hot water leak occurring in front of Leonardtown Building 249, which will require a domestic hot water outage for the Leonardtown Community to facilitate repairs.",
+      "start": "2027-01-06T07:00:00-05:00",
+      "end": "2027-01-08T17:00:00-05:00",
+      "area": "Southwest Corner of Engineering Annex, Parking Lot GG1 east of A.V. Williams Building",
+      "repairType": "Sidewalk Closure, Parking Lot Closure.",
+      "description": "A planned sidewalk closure near the southwest corner of the Engineering Annex to stage equipment for ground drilling activities. Drilling will also occur near Parking Lot GG1 east of the A.V. Williams Building, which will already be closed.",
       "contacts": [
-        "Horacio Torres"
+        "Lucas Lopez"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-near-the-Southwest-Corner-of-the-Engineering-Annex-January-6%2C-2027---January-8%2C-2027.pdf"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk",
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-engineering-annex",
+        "parking-lot-gg1"
+      ],
+      "locationNote": "Placed at the Engineering Annex and the whole of Lot GG1; the notice gives only the southwest corner of the building."
+    },
+    {
+      "id": "jull-hall-parking-lot-q",
+      "title": "Sidewalk and Lot Q parking space closures for ground drilling",
+      "sourceTitle": "Jull Hall, Parking Lot Q",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2027-01-04T07:00:00-05:00",
+      "end": "2027-01-06T17:00:00-05:00",
+      "area": "South of Jull Hall; Parking Spaces in Parking Lot Q",
+      "repairType": "Sidewalk Closure, Parking Space Closures",
+      "description": "There will be a planned sidewalk closure south of Jull Hall and a closure of several parking spaces in Parking Lot Q, north of the building, to stage equipment for ground drilling activities.",
+      "contacts": [
+        "Lucas Lopez"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-South-of-Jull-Hall_-Parking-Space-Closures-in-Parking-Lot-Q----January-4%2C-2027---January-6%2C-2027-_Map_.pdf"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk",
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "building-jull-hall",
+        "parking-lot-q"
+      ],
+      "locationNote": "Placed at Jull Hall and the whole of Lot Q; the notice says only south of the building and several spaces in the lot."
+    },
+    {
+      "id": "shoemaker",
+      "title": "Fire alarm system testing",
+      "sourceTitle": "Shoemaker Building",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-23T06:00:00-05:00",
+      "end": "2026-12-23T08:00:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Fire Alarm System Testing",
+      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
+      "contacts": [
+        "Enzo Montecinos"
       ],
       "phone": "301-405-2222",
       "attachments": [],
-      "category": "water",
+      "category": "fire-safety",
       "services": [
-        "Hot water"
+        "Fire alarm"
       ],
       "precision": "building",
       "places": [
-        "building-leonardtown-housing12",
-        "building-leonardtown-housing6",
-        "building-leonardtown-housing5",
-        "building-leonardtown-housing4",
-        "building-leonardtown-housing1",
-        "building-leonardtown-housing3",
-        "building-leonardtown-community-center"
+        "building-shoemaker-building"
       ]
+    },
+    {
+      "id": "avrum-gudelsky-veterinary-center",
+      "title": "Heating outage in lab rooms",
+      "sourceTitle": "Avrum Gudelsky Veterinary Center",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-23T06:00:00-05:00",
+      "end": "2026-12-23T14:30:00-05:00",
+      "area": "Lab room areas of the building.",
+      "repairType": "Heating Outage",
+      "description": "There will be a heating outage that will impact lab room areas at Avrum Gudelsky Veterinary Center in order to perform emergency repairs on HVAC equipment that supports these areas of the building.",
+      "contacts": [
+        "Alonzo Banks"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "hvac",
+      "services": [
+        "Heat"
+      ],
+      "precision": "approximate",
+      "places": [
+        {
+          "label": "Avrum Gudelsky Veterinary Center (location not given)",
+          "point": [
+            -76.9426,
+            38.9861
+          ]
+        }
+      ],
+      "locationNote": "The notice doesn't say where the Avrum Gudelsky Veterinary Center is and it isn't in the map data, so it is pinned at the centre of campus."
+    },
+    {
+      "id": "alumni-dr-bicycle-pedestrian-lane-parking",
+      "title": "Alumni Drive bike lane relocation, sidewalk and Lot Z closures",
+      "sourceTitle": "Alumni Dr. Bicycle and Pedestrian Lane, Parking Lot Z, Fieldhouse Drive, Alumni Drive",
+      "section": "roads",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2026-12-29T19:00:00-05:00",
+      "end": "2027-01-03T16:00:00-05:00",
+      "area": "See the attached map",
+      "repairType": "Sidewalk Closures, Partial Parking Lot Closure, Bike/Pedestrian Lane Relocation",
+      "description": "Pedestrian/bicycle path on Alumni Dr. will be relocated to the west side for construction. There will be sidewalk area closures along Fieldhouse Dr. and south of Parking Lot Z along Alumni Dr., and a closure of the north half of Parking Lot Z.",
+      "contacts": [
+        "Randall Phillips"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/2026.12.22---HHSC-Sitework---Phase-1A.pdf"
+      ],
+      "category": "sidewalk",
+      "services": [
+        "Sidewalk",
+        "Bike lane",
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "road-fieldhouse-drive",
+        "parking-lot-z",
+        "road-alumni-drive"
+      ],
+      "locationNote": "The notice only points to its attached map; drawn here along the whole of each road and lot it names."
     }
   ]
 }
