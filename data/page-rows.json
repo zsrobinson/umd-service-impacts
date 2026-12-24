@@ -1,7 +1,22 @@
 {
-  "pageHash": "b3cc062474141556",
-  "changedAt": "2026-12-22T22:32:00-05:00",
+  "pageHash": "a7a3cfb86c40651f",
+  "changedAt": "2026-12-24T06:46:00-05:00",
   "rows": {
+    "engineering-annex-parking-lot-gg1": {
+      "section": "outages",
+      "title": "Engineering Annex, Parking Lot GG1",
+      "area": "Southwest Corner of Engineering Annex, Parking Lot GG1 east of A.V. Williams Building",
+      "start": "01-06-2027 7:00 am",
+      "finish": "01-08-2027 5:00 pm",
+      "repairType": "Sidewalk Closure, Parking Lot Closure.",
+      "description": "A planned sidewalk closure near the southwest corner of the Engineering Annex to stage equipment for ground drilling activities. Drilling will also occur near Parking Lot GG1 east of the A.V. Williams Building, which will already be closed.",
+      "impactType": "Planned",
+      "contact": "Lucas Lopez",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-near-the-Southwest-Corner-of-the-Engineering-Annex-January-6%2C-2027---January-8%2C-2027.pdf"
+      ]
+    },
     "university-house": {
       "section": "outages",
       "title": "University House",
@@ -30,19 +45,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-West-Side-of-the-Skinner-Building-and-Woods-Hall%2C-Sidewalk-Closure-for-Tree-Trimming-Work---January-5%2C-2027---January-6%2C-2027-%28Map%29.pdf"
       ]
     },
-    "partial-parking-lot-closure-gg1-east": {
+    "jull-hall-parking-lot-q": {
       "section": "outages",
-      "title": "Partial Parking Lot closure - GG1 east of A.V. Williams",
-      "area": "parking lot",
+      "title": "Jull Hall, Parking Lot Q",
+      "area": "South of Jull Hall; Parking Spaces in Parking Lot Q",
       "start": "01-04-2027 7:00 am",
-      "finish": "01-22-2027 4:00 pm",
-      "repairType": "Crane Work",
-      "description": "Crane required to remove damaged pedestrian bridge",
+      "finish": "01-06-2027 5:00 pm",
+      "repairType": "Sidewalk Closure, Parking Space Closures",
+      "description": "There will be a planned sidewalk closure south of Jull Hall and a closure of several parking spaces in Parking Lot Q, north of the building, to stage equipment for ground drilling activities.",
       "impactType": "Planned",
-      "contact": "Raquel Gayle",
-      "phone": "+1 301 405 1843",
+      "contact": "Lucas Lopez",
+      "phone": "301-405-2222",
       "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-South-of-Jull-Hall_-Parking-Space-Closures-in-Parking-Lot-Q----January-4%2C-2027---January-6%2C-2027-_Map_.pdf"
       ]
     },
     "easton-hall": {
@@ -58,18 +73,20 @@
       "phone": "",
       "attachments": []
     },
-    "south-campus-dining-hall": {
+    "partial-parking-lot-closure-gg1-east": {
       "section": "outages",
-      "title": "South Campus Dining Hall",
-      "area": "Entire Building",
-      "start": "12-30-2026 6:00 am",
-      "finish": "12-30-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
+      "title": "Partial Parking Lot closure - GG1 east of A.V. Williams",
+      "area": "parking lot",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-22-2027 4:00 pm",
+      "repairType": "Crane Work",
+      "description": "Crane required to remove damaged pedestrian bridge",
       "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
+      "contact": "Raquel Gayle",
+      "phone": "+1 301 405 1843",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
+      ]
     },
     "prince-frederick-hall": {
       "section": "outages",
@@ -84,29 +101,16 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "harford-hall": {
+    "south-campus-dining-hall": {
       "section": "outages",
-      "title": "Harford Hall",
+      "title": "South Campus Dining Hall",
       "area": "Entire Building",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-29-2026 3:00 pm",
+      "start": "12-30-2026 6:00 am",
+      "finish": "12-30-2026 3:00 pm",
       "repairType": "Electrical Outage",
-      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
+      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "glenn-l-martin-hall": {
-      "section": "outages",
-      "title": "Glenn L. Martin Hall",
-      "area": "Entire Building",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-29-2026 7:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage at Glenn L. Martin Hall will impact normal electrical power to outlets and lighting, building HVAC, card swipe and ADA entrances, elevator access, and domestic hot water in order to install new electrical circuit breakers.",
-      "impactType": "Planned",
-      "contact": "Monico Flores",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -138,6 +142,32 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "harford-hall": {
+      "section": "outages",
+      "title": "Harford Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "glenn-l-martin-hall": {
+      "section": "outages",
+      "title": "Glenn L. Martin Hall",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 7:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage at Glenn L. Martin Hall will impact normal electrical power to outlets and lighting, building HVAC, card swipe and ADA entrances, elevator access, and domestic hot water in order to install new electrical circuit breakers.",
+      "impactType": "Planned",
+      "contact": "Monico Flores",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "thomas-v-miller-jr-administration-lee": {
       "section": "outages",
       "title": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
@@ -153,14 +183,14 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Thomas-V.-Miller%2C-Jr.-Administration-Building%2C-Lee-Building%2C-Clarence-M.-Mitchell%2C-Jr.-Building-Lift-Work-for-Gutter-Cleaning%2C-December-28---December-31.png"
       ]
     },
-    "lefrak-hall": {
+    "anne-arundel-hall-dorchester-hall-queen": {
       "section": "outages",
-      "title": "LeFrak Hall",
-      "area": "Entire Building",
+      "title": "Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
+      "area": "Entire Building(s)",
       "start": "12-28-2026 6:00 am",
       "finish": "12-28-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage at LeFrak Hall to perform maintenance on the building's main electrical equipment.",
+      "repairType": "Heating Outage, Chilled Water Outage",
+      "description": "There will be a planned electrical outage at District Thermal Plant (DTP) 2, which will impact heating and chilled water (air conditioning), and may also impact domestic hot water (sinks, showers) to buildings supported by the DTP.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
       "phone": "301-405-2222",
@@ -181,16 +211,29 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Northwest-Corner-of-the-Service-Building-along-Hotel-Drive%2C-Sidewalk-Closure---December-21%2C-2026---February-19%2C-2027-%28Map%29.pdf"
       ]
     },
-    "anne-arundel-hall-dorchester-hall-queen": {
+    "lefrak-hall": {
       "section": "outages",
-      "title": "Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
-      "area": "Entire Building(s)",
+      "title": "LeFrak Hall",
+      "area": "Entire Building",
       "start": "12-28-2026 6:00 am",
       "finish": "12-28-2026 3:00 pm",
-      "repairType": "Heating Outage, Chilled Water Outage",
-      "description": "There will be a planned electrical outage at District Thermal Plant (DTP) 2, which will impact heating and chilled water (air conditioning), and may also impact domestic hot water (sinks, showers) to buildings supported by the DTP.",
+      "repairType": "Electrical Outage",
+      "description": "There will be a planned electrical outage at LeFrak Hall to perform maintenance on the building's main electrical equipment.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "shoemaker": {
+      "section": "outages",
+      "title": "Shoemaker Building",
+      "area": "Entire Building",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 8:00 am",
+      "repairType": "Fire Alarm System Testing",
+      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
+      "impactType": "Planned",
+      "contact": "Enzo Montecinos",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -207,6 +250,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "avrum-gudelsky-veterinary-center": {
+      "section": "outages",
+      "title": "Avrum Gudelsky Veterinary Center",
+      "area": "Lab room areas of the building.",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 2:30 pm",
+      "repairType": "Heating Outage",
+      "description": "There will be a heating outage that will impact lab room areas at Avrum Gudelsky Veterinary Center in order to perform emergency repairs on HVAC equipment that supports these areas of the building.",
+      "impactType": "Planned",
+      "contact": "Alonzo Banks",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "physics-j-m-patterson-kirwan-hall": {
       "section": "outages",
       "title": "Physics Building, J.M. Patterson, Kirwan Hall, Martin Hall, Engineering Lab, Chemical and Nuclear Engineering, Chemistry, Animal Sciences Building, Hornbake Library, Energy Research Facility, Kim Engineering, Microbiology",
@@ -217,19 +273,6 @@
       "description": "There will be a planned temporary chilled water outage at DTP/SCUB 4 due to renovations. This will impact cooling capacity, cooling for equipment and IT rooms/data centers (computer room air conditioning).",
       "impactType": "Planned",
       "contact": "Randall Phillips",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "tawes-hall-knight-hall": {
-      "section": "outages",
-      "title": "Tawes Hall, Knight Hall",
-      "area": "Entire Building(s)",
-      "start": "12-22-2026 8:00 am",
-      "finish": "12-22-2026 12:00 pm",
-      "repairType": "Heating Outage",
-      "description": "There will be a planned heating outage that will impact Tawes Hall and Knight Hall to repair and replace HVAC components on equipment that supports heating in both of these buildings.",
-      "impactType": "Planned",
-      "contact": "Horacio Torres",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -247,60 +290,6 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-Repair-and-Replacement---Winter-Break-Logistics-Plan-For-Bridge-4-Closure-%28Map%29.pdf"
       ]
-    },
-    "calvert-hall-cecil-hall-garrett-hall": {
-      "section": "outages",
-      "title": "Calvert Hall, Cecil Hall, Garrett Hall, Kent Hall, Talbot Hall",
-      "area": "Entire Building(s)",
-      "start": "12-22-2026 7:00 am",
-      "finish": "12-22-2026 12:00 pm",
-      "repairType": "Heating Outage",
-      "description": "Facilities Management crews are responding to an urgent underground leak on an HVAC heating line occurring near the northwest corner of Cecil Hall, which will require a heating outage in the South Hill Resident Halls noted.",
-      "impactType": "Emergency",
-      "contact": "Horacio Torres",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "south-campus-dining-hall-2": {
-      "section": "outages",
-      "title": "South Campus Dining Hall",
-      "area": "Entire Building",
-      "start": "12-22-2026 6:00 am",
-      "finish": "12-22-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "plant-sciences": {
-      "section": "outages",
-      "title": "Plant Sciences Building",
-      "area": "Entire Building, Loading Dock Area",
-      "start": "12-22-2026 6:00 am",
-      "finish": "12-22-2026 6:00 pm",
-      "repairType": "Lab Exhaust Ventilation Outage, Loading Dock Closure",
-      "description": "A planned lab exhaust ventilation outage will impact fume hoods in lab rooms at the Plant Sciences Building to replace building ventilation equipment; the loading dock will also be closed to set up a crane to facilitate the work related.",
-      "impactType": "Planned",
-      "contact": "Elber Coreas",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Screenshot-Plant-Science-Crane-location.pdf"
-      ]
-    },
-    "atlantic": {
-      "section": "outages",
-      "title": "Atlantic Building",
-      "area": "Data Center Room 0312",
-      "start": "12-22-2026 5:00 am",
-      "finish": "12-22-2026 1:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will cause the emergency power to be unavailable in the 0312 data center of the Atlantic Building.",
-      "impactType": "Planned",
-      "contact": "James Andrews",
-      "phone": "301-405-2222",
-      "attachments": []
     },
     "cecil-hall": {
       "section": "outages",
@@ -332,7 +321,7 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
       ]
     },
-    "atlantic-2": {
+    "atlantic": {
       "section": "outages",
       "title": "Atlantic Building",
       "area": "Wing 3 of the Building.",
@@ -442,6 +431,21 @@
       "phone": "301-405-2222",
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ]
+    },
+    "alumni-dr-bicycle-pedestrian-lane-parking": {
+      "section": "roads",
+      "title": "Alumni Dr. Bicycle and Pedestrian Lane, Parking Lot Z, Fieldhouse Drive, Alumni Drive",
+      "area": "**See map attached for work sites and closures**",
+      "start": "12-29-2026 7:00 pm",
+      "finish": "01-03-2027 4:00 pm",
+      "repairType": "Sidewalk Closures, Partial Parking Lot Closure, Bike/Pedestrian Lane Relocation",
+      "description": "Pedestrian/bicycle path on Alumni Dr. will be relocated to the west side for construction. There will be sidewalk area closures along Fieldhouse Dr. and south of Parking Lot Z along Alumni Dr., and a closure of the north half of Parking Lot Z.",
+      "impactType": "Planned",
+      "contact": "Randall Phillips",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/2026.12.22---HHSC-Sitework---Phase-1A.pdf"
       ]
     },
     "fieldhouse-drive": {
@@ -575,75 +579,32 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "engineering-annex-parking-lot-gg1": {
+    "brendan-iribe-center": {
       "section": "outages",
-      "title": "Engineering Annex, Parking Lot GG1",
-      "area": "Southwest Corner of Engineering Annex, Parking Lot GG1 east of A.V. Williams Building",
-      "start": "01-06-2027 7:00 am",
-      "finish": "01-08-2027 5:00 pm",
-      "repairType": "Sidewalk Closure, Parking Lot Closure.",
-      "description": "A planned sidewalk closure near the southwest corner of the Engineering Annex to stage equipment for ground drilling activities. Drilling will also occur near Parking Lot GG1 east of the A.V. Williams Building, which will already be closed.",
-      "impactType": "Planned",
-      "contact": "Lucas Lopez",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-near-the-Southwest-Corner-of-the-Engineering-Annex-January-6%2C-2027---January-8%2C-2027.pdf"
-      ]
-    },
-    "jull-hall-parking-lot-q": {
-      "section": "outages",
-      "title": "Jull Hall, Parking Lot Q",
-      "area": "South of Jull Hall; Parking Spaces in Parking Lot Q",
-      "start": "01-04-2027 7:00 am",
-      "finish": "01-06-2027 5:00 pm",
-      "repairType": "Sidewalk Closure, Parking Space Closures",
-      "description": "There will be a planned sidewalk closure south of Jull Hall and a closure of several parking spaces in Parking Lot Q, north of the building, to stage equipment for ground drilling activities.",
-      "impactType": "Planned",
-      "contact": "Lucas Lopez",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-South-of-Jull-Hall_-Parking-Space-Closures-in-Parking-Lot-Q----January-4%2C-2027---January-6%2C-2027-_Map_.pdf"
-      ]
-    },
-    "shoemaker": {
-      "section": "outages",
-      "title": "Shoemaker Building",
+      "title": "Brendan Iribe Center",
       "area": "Entire Building",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 8:00 am",
-      "repairType": "Fire Alarm System Testing",
-      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
-      "impactType": "Planned",
-      "contact": "Enzo Montecinos",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "avrum-gudelsky-veterinary-center": {
-      "section": "outages",
-      "title": "Avrum Gudelsky Veterinary Center",
-      "area": "Lab room areas of the building.",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 2:30 pm",
-      "repairType": "Heating Outage",
-      "description": "There will be a heating outage that will impact lab room areas at Avrum Gudelsky Veterinary Center in order to perform emergency repairs on HVAC equipment that supports these areas of the building.",
-      "impactType": "Planned",
+      "start": "12-23-2026 9:15 am",
+      "finish": "12-23-2026 9:45 am",
+      "repairType": "Domestic Hot Water Outage, Steam Outage, Heating Outage",
+      "description": "There is currently a steam outage impacting building heating and domestic hot water (sinks, showers) at the Brendan Iribe Center in order to perform emergency repairs on a steam leak in the building.",
+      "impactType": "Emergency",
       "contact": "Alonzo Banks",
       "phone": "301-405-2222",
       "attachments": []
     },
-    "alumni-dr-bicycle-pedestrian-lane-parking": {
+    "parking-lot-z-fieldhouse-drive-alumni": {
       "section": "roads",
-      "title": "Alumni Dr. Bicycle and Pedestrian Lane, Parking Lot Z, Fieldhouse Drive, Alumni Drive",
-      "area": "**See map attached for work sites and closures**",
-      "start": "12-29-2026 7:00 pm",
-      "finish": "01-03-2027 4:00 pm",
-      "repairType": "Sidewalk Closures, Partial Parking Lot Closure, Bike/Pedestrian Lane Relocation",
-      "description": "Pedestrian/bicycle path on Alumni Dr. will be relocated to the west side for construction. There will be sidewalk area closures along Fieldhouse Dr. and south of Parking Lot Z along Alumni Dr., and a closure of the north half of Parking Lot Z.",
+      "title": "Parking Lot Z, Fieldhouse Drive, Alumni Drive",
+      "area": "**See attached map for location of work sites and closures**",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-18-2027 4:00 pm",
+      "repairType": "Partial Roadway Closure, Sidewalk Closures",
+      "description": "North section of Alumni Dr. will be closed for construction. Sidewalk closures will occur along Fieldhouse Dr. northeast of Parking Lot Z and along the south area of Alumni Dr. North portion of Parking Lot Z will be closed through Winter 2027.",
       "impactType": "Planned",
       "contact": "Randall Phillips",
       "phone": "301-405-2222",
       "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/2026.12.22---HHSC-Sitework---Phase-1A.pdf"
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Partial-Roadway-Closure-of-Alumni-Drive%2C-Partial-Closure-of-Parking-Lot-Z%2C-Sidewalk-Closures-along-Fieldhouse-Drive-and-Alumni-Drive%2C-January-4---January-18-_Map_.pdf"
       ]
     }
   }

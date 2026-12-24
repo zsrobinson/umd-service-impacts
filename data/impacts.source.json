@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-22T22:32:00-05:00",
+  "fetchedAt": "2026-12-24T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -526,44 +526,18 @@
     },
     {
       "id": "atlantic",
-      "title": "Emergency power outage in data center room 0312",
+      "title": "Heating outage in Wing 3",
       "sourceTitle": "Atlantic Building",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
-      "start": "2026-12-22T05:00:00-05:00",
-      "end": "2026-12-22T13:00:00-05:00",
-      "area": "Data Center Room 0312",
-      "repairType": "Electrical Outage",
-      "description": "There will be a planned electrical outage that will cause the emergency power to be unavailable in the 0312 data center of the Atlantic Building.",
-      "contacts": [
-        "James Andrews"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "electrical",
-      "services": [
-        "Emergency power"
-      ],
-      "precision": "building",
-      "places": [
-        "building-atlantic"
-      ]
-    },
-    {
-      "id": "tawes-hall-knight-hall",
-      "title": "Planned heating outage",
-      "sourceTitle": "Tawes Hall, Knight Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-22T08:00:00-05:00",
-      "end": "2026-12-22T12:00:00-05:00",
-      "area": "Entire Building(s)",
+      "start": "2026-12-21T07:00:00-05:00",
+      "end": "2026-12-23T16:00:00-05:00",
+      "area": "Wing 3 of the Building.",
       "repairType": "Heating Outage",
-      "description": "There will be a planned heating outage that will impact Tawes Hall and Knight Hall to repair and replace HVAC components on equipment that supports heating in both of these buildings.",
+      "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
       "contacts": [
-        "Horacio Torres"
+        "Elber Coreas"
       ],
       "phone": "301-405-2222",
       "attachments": [],
@@ -573,8 +547,7 @@
       ],
       "precision": "building",
       "places": [
-        "building-tawes-fine-arts-building",
-        "building-knight-hall"
+        "building-atlantic"
       ]
     },
     {
@@ -666,35 +639,6 @@
       "precision": "building",
       "places": [
         "building-glenn-l-martin-hall"
-      ]
-    },
-    {
-      "id": "plant-sciences",
-      "title": "Lab exhaust ventilation outage and loading dock closure",
-      "sourceTitle": "Plant Sciences Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-22T06:00:00-05:00",
-      "end": "2026-12-22T18:00:00-05:00",
-      "area": "Entire Building, Loading Dock Area",
-      "repairType": "Lab Exhaust Ventilation Outage, Loading Dock Closure",
-      "description": "A planned lab exhaust ventilation outage will impact fume hoods in lab rooms at the Plant Sciences Building to replace building ventilation equipment; the loading dock will also be closed to set up a crane to facilitate the work related.",
-      "contacts": [
-        "Elber Coreas"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Screenshot-Plant-Science-Crane-location.pdf"
-      ],
-      "category": "hvac",
-      "services": [
-        "Fume hoods",
-        "Loading dock"
-      ],
-      "precision": "building",
-      "places": [
-        "building-plant-science-building"
       ]
     },
     {
@@ -863,32 +807,6 @@
       "locationNote": "The bridge over Paint Branch Creek is not in the map data; shown at Lot 11B, at one end of the bridge."
     },
     {
-      "id": "atlantic-2",
-      "title": "Heating outage in Wing 3",
-      "sourceTitle": "Atlantic Building",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-21T07:00:00-05:00",
-      "end": "2026-12-23T16:00:00-05:00",
-      "area": "Wing 3 of the Building.",
-      "repairType": "Heating Outage",
-      "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
-      "contacts": [
-        "Elber Coreas"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Heating"
-      ],
-      "precision": "building",
-      "places": [
-        "building-atlantic"
-      ]
-    },
-    {
       "id": "campus-wide",
       "title": "Reduced campus steam pressure",
       "sourceTitle": "Campus-Wide",
@@ -1028,33 +946,6 @@
         "building-jones-hill-house"
       ],
       "locationNote": "The page says only that the closure is north of Jones Hill House, so the whole of Fieldhouse Drive is shown."
-    },
-    {
-      "id": "south-campus-dining-hall-2",
-      "title": "Fire alarm and sprinkler testing",
-      "sourceTitle": "South Campus Dining Hall",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2026-12-22T06:00:00-05:00",
-      "end": "2026-12-22T15:00:00-05:00",
-      "area": "Entire Building",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "contacts": [
-        "Clarence Brown"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "fire-safety",
-      "services": [
-        "Fire alarm",
-        "Sprinklers"
-      ],
-      "precision": "building",
-      "places": [
-        "building-south-campus-dining-hall"
-      ]
     },
     {
       "id": "university-house",
@@ -1248,36 +1139,6 @@
       ]
     },
     {
-      "id": "calvert-hall-cecil-hall-garrett-hall",
-      "title": "Urgent heating outage for underground leak repair",
-      "sourceTitle": "Calvert Hall, Cecil Hall, Garrett Hall, Kent Hall, Talbot Hall",
-      "section": "outages",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-12-22T07:00:00-05:00",
-      "end": "2026-12-22T12:00:00-05:00",
-      "area": "Entire Building(s)",
-      "repairType": "Heating Outage",
-      "description": "Facilities Management crews are responding to an urgent underground leak on an HVAC heating line occurring near the northwest corner of Cecil Hall, which will require a heating outage in the South Hill Resident Halls noted.",
-      "contacts": [
-        "Horacio Torres"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "hvac",
-      "services": [
-        "Heating"
-      ],
-      "precision": "building",
-      "places": [
-        "building-calvert-hall",
-        "building-garrett-hall",
-        "building-talbot-hall",
-        "building-cecil-hall",
-        "building-kent-hall"
-      ]
-    },
-    {
       "id": "engineering-annex-parking-lot-gg1",
       "title": "Sidewalk and Lot GG1 closures for ground drilling",
       "sourceTitle": "Engineering Annex, Parking Lot GG1",
@@ -1430,6 +1291,66 @@
         "road-alumni-drive"
       ],
       "locationNote": "The notice only points to its attached map; drawn here along the whole of each road and lot it names."
+    },
+    {
+      "id": "brendan-iribe-center",
+      "title": "Steam outage affecting heating and hot water",
+      "sourceTitle": "Brendan Iribe Center",
+      "section": "outages",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-23T09:15:00-05:00",
+      "end": "2026-12-23T09:45:00-05:00",
+      "area": "Entire Building",
+      "repairType": "Domestic Hot Water Outage, Steam Outage, Heating Outage",
+      "description": "There is currently a steam outage impacting building heating and domestic hot water (sinks, showers) at the Brendan Iribe Center in order to perform emergency repairs on a steam leak in the building.",
+      "contacts": [
+        "Alonzo Banks"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "steam",
+      "services": [
+        "Heating",
+        "Hot water"
+      ],
+      "precision": "building",
+      "places": [
+        "building-brendan-iribe-center-for-computer-science-and-engineering"
+      ]
+    },
+    {
+      "id": "parking-lot-z-fieldhouse-drive-alumni",
+      "title": "Partial closure of Alumni Drive and Lot Z, sidewalk closures",
+      "sourceTitle": "Parking Lot Z, Fieldhouse Drive, Alumni Drive",
+      "section": "roads",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2027-01-04T07:00:00-05:00",
+      "end": "2027-01-18T16:00:00-05:00",
+      "area": "See the attached map",
+      "repairType": "Partial Roadway Closure, Sidewalk Closures",
+      "description": "North section of Alumni Dr. will be closed for construction. Sidewalk closures will occur along Fieldhouse Dr. northeast of Parking Lot Z and along the south area of Alumni Dr. North portion of Parking Lot Z will be closed through Winter 2027.",
+      "contacts": [
+        "Randall Phillips"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Partial-Roadway-Closure-of-Alumni-Drive%2C-Partial-Closure-of-Parking-Lot-Z%2C-Sidewalk-Closures-along-Fieldhouse-Drive-and-Alumni-Drive%2C-January-4---January-18-_Map_.pdf"
+      ],
+      "category": "road",
+      "services": [
+        "Road",
+        "Sidewalk",
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "road-fieldhouse-drive",
+        "parking-lot-z",
+        "road-alumni-drive"
+      ],
+      "locationNote": "The notice points to an attached PDF map; drawn here along the whole roads and lot."
     }
   ]
 }
