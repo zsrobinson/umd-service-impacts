@@ -1,6 +1,6 @@
 {
-  "pageHash": "a7a3cfb86c40651f",
-  "changedAt": "2026-12-24T06:46:00-05:00",
+  "pageHash": "3c5f7079b77c839a",
+  "changedAt": "2026-12-28T06:46:00-05:00",
   "rows": {
     "engineering-annex-parking-lot-gg1": {
       "section": "outages",
@@ -45,6 +45,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-West-Side-of-the-Skinner-Building-and-Woods-Hall%2C-Sidewalk-Closure-for-Tree-Trimming-Work---January-5%2C-2027---January-6%2C-2027-%28Map%29.pdf"
       ]
     },
+    "easton-hall": {
+      "section": "outages",
+      "title": "Easton Hall",
+      "area": "Entire Building",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-15-2027 2:00 pm",
+      "repairType": "Sprinkler Outage",
+      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
+      "impactType": "Planned",
+      "contact": "Ryan Reich",
+      "phone": "",
+      "attachments": []
+    },
     "jull-hall-parking-lot-q": {
       "section": "outages",
       "title": "Jull Hall, Parking Lot Q",
@@ -60,33 +73,18 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-South-of-Jull-Hall_-Parking-Space-Closures-in-Parking-Lot-Q----January-4%2C-2027---January-6%2C-2027-_Map_.pdf"
       ]
     },
-    "easton-hall": {
+    "campus-wide": {
       "section": "outages",
-      "title": "Easton Hall",
-      "area": "Entire Building",
-      "start": "01-04-2027 7:00 am",
-      "finish": "01-15-2027 2:00 pm",
-      "repairType": "Sprinkler Outage",
-      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
+      "title": "Campus-Wide",
+      "area": "Entire Building(s)",
+      "start": "12-30-2026 8:00 am",
+      "finish": "12-30-2026 4:00 pm",
+      "repairType": "Steam Outage, Domestic Hot Water Outage, Heating Outage",
+      "description": "There will be a planned campus-wide steam outage that will impact building domestic hot water temperatures (sinks, showers) and building heating and will make steam-fired equipment unavailable.",
       "impactType": "Planned",
-      "contact": "Ryan Reich",
-      "phone": "",
+      "contact": "Randolph Bayer",
+      "phone": "301-405-2222",
       "attachments": []
-    },
-    "partial-parking-lot-closure-gg1-east": {
-      "section": "outages",
-      "title": "Partial Parking Lot closure - GG1 east of A.V. Williams",
-      "area": "parking lot",
-      "start": "01-04-2027 7:00 am",
-      "finish": "01-22-2027 4:00 pm",
-      "repairType": "Crane Work",
-      "description": "Crane required to remove damaged pedestrian bridge",
-      "impactType": "Planned",
-      "contact": "Raquel Gayle",
-      "phone": "+1 301 405 1843",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
-      ]
     },
     "prince-frederick-hall": {
       "section": "outages",
@@ -113,21 +111,6 @@
       "contact": "Joyce Blom",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "marie-mount-hall-memorial-chapel-chincoteague": {
-      "section": "outages",
-      "title": "Marie Mount Hall, Memorial Chapel, Chincoteague Hall, Francis Scott Key Hall, Millard and Joseph Tydings Hall, Taliaferro Hall, Skinner Building, Woods Hall",
-      "area": "Entire Building(s)",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-29-2026 3:00 pm",
-      "repairType": "Electrical Outage, Heating Outage, Chilled Water Outage, Domestic Hot Water Outage",
-      "description": "There will be a planned electrical outage at Memorial Chapel and Marie Mount Hall, which will impact Marie Mount Hall's District Thermal Plant (DTP) and buildings supported by the DTP for domestic hot water, heating, and air conditioning.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/University-of-Maryland%2C-College-Park-Mail---Marie-Mount-Hall%2C-Memorial-Chapel---Electrical-Outage_-Buildings-Supported-by-Marie-Mount-DTP---Heating-and-Chilled-Water-Outage%2C-December-29-_Outage-Notice_.pdf"
-      ]
     },
     "clarise-smith-performing-arts-center": {
       "section": "outages",
@@ -168,6 +151,21 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "marie-mount-hall-memorial-chapel-chincoteague": {
+      "section": "outages",
+      "title": "Marie Mount Hall, Memorial Chapel, Chincoteague Hall, Francis Scott Key Hall, Millard and Joseph Tydings Hall, Taliaferro Hall, Skinner Building, Woods Hall",
+      "area": "Entire Building(s)",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-29-2026 3:00 pm",
+      "repairType": "Electrical Outage, Heating Outage, Chilled Water Outage, Domestic Hot Water Outage",
+      "description": "There will be a planned electrical outage at Memorial Chapel and Marie Mount Hall, which will impact Marie Mount Hall's District Thermal Plant (DTP) and buildings supported by the DTP for domestic hot water, heating, and air conditioning.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/University-of-Maryland%2C-College-Park-Mail---Marie-Mount-Hall%2C-Memorial-Chapel---Electrical-Outage_-Buildings-Supported-by-Marie-Mount-DTP---Heating-and-Chilled-Water-Outage%2C-December-29-_Outage-Notice_.pdf"
+      ]
+    },
     "thomas-v-miller-jr-administration-lee": {
       "section": "outages",
       "title": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
@@ -185,7 +183,7 @@
     },
     "anne-arundel-hall-dorchester-hall-queen": {
       "section": "outages",
-      "title": "Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
+      "title": "**Canceled** Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
       "area": "Entire Building(s)",
       "start": "12-28-2026 6:00 am",
       "finish": "12-28-2026 3:00 pm",
@@ -224,16 +222,16 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "shoemaker": {
+    "brendan-iribe-center": {
       "section": "outages",
-      "title": "Shoemaker Building",
+      "title": "Brendan Iribe Center",
       "area": "Entire Building",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 8:00 am",
-      "repairType": "Fire Alarm System Testing",
-      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
-      "impactType": "Planned",
-      "contact": "Enzo Montecinos",
+      "start": "12-23-2026 9:15 am",
+      "finish": "12-23-2026 9:45 am",
+      "repairType": "Domestic Hot Water Outage, Steam Outage, Heating Outage",
+      "description": "There is currently a steam outage impacting building heating and domestic hot water (sinks, showers) at the Brendan Iribe Center in order to perform emergency repairs on a steam leak in the building.",
+      "impactType": "Emergency",
+      "contact": "Alonzo Banks",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -260,6 +258,19 @@
       "description": "There will be a heating outage that will impact lab room areas at Avrum Gudelsky Veterinary Center in order to perform emergency repairs on HVAC equipment that supports these areas of the building.",
       "impactType": "Planned",
       "contact": "Alonzo Banks",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "shoemaker": {
+      "section": "outages",
+      "title": "Shoemaker Building",
+      "area": "Entire Building",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 8:00 am",
+      "repairType": "Fire Alarm System Testing",
+      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
+      "impactType": "Planned",
+      "contact": "Enzo Montecinos",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -331,19 +342,6 @@
       "description": "There will be a heating outage that will impact Wing 3 of the Atlantic Building to repair leaks found on HVAC equipment.",
       "impactType": "Planned",
       "contact": "Elber Coreas",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "campus-wide": {
-      "section": "outages",
-      "title": "Campus-Wide",
-      "area": "Entire Building(s)",
-      "start": "12-16-2026 7:45 am",
-      "finish": "",
-      "repairType": "Campus Steam Pressure Reduction",
-      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
-      "impactType": "Emergency",
-      "contact": "Aynsley Toews, William Olen",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -431,6 +429,21 @@
       "phone": "301-405-2222",
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/148---Urgent-Outage-Notice-HVAC-Cooling.png"
+      ]
+    },
+    "parking-lot-z-fieldhouse-drive-alumni": {
+      "section": "roads",
+      "title": "Parking Lot Z, Fieldhouse Drive, Alumni Drive",
+      "area": "**See attached map for location of work sites and closures**",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-18-2027 4:00 pm",
+      "repairType": "Partial Roadway Closure, Sidewalk Closures",
+      "description": "North section of Alumni Dr. will be closed for construction. Sidewalk closures will occur along Fieldhouse Dr. northeast of Parking Lot Z and along the south area of Alumni Dr. North portion of Parking Lot Z will be closed through Winter 2027.",
+      "impactType": "Planned",
+      "contact": "Randall Phillips",
+      "phone": "301-405-2222",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Partial-Roadway-Closure-of-Alumni-Drive%2C-Partial-Closure-of-Parking-Lot-Z%2C-Sidewalk-Closures-along-Fieldhouse-Drive-and-Alumni-Drive%2C-January-4---January-18-_Map_.pdf"
       ]
     },
     "alumni-dr-bicycle-pedestrian-lane-parking": {
@@ -579,33 +592,33 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "brendan-iribe-center": {
+    "parking-lot-gg1": {
       "section": "outages",
-      "title": "Brendan Iribe Center",
-      "area": "Entire Building",
-      "start": "12-23-2026 9:15 am",
-      "finish": "12-23-2026 9:45 am",
-      "repairType": "Domestic Hot Water Outage, Steam Outage, Heating Outage",
-      "description": "There is currently a steam outage impacting building heating and domestic hot water (sinks, showers) at the Brendan Iribe Center in order to perform emergency repairs on a steam leak in the building.",
+      "title": "Parking Lot GG1",
+      "area": "Parking Lot GG1 east of A.V. Williams",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-22-2027 4:00 pm",
+      "repairType": "Crane Work",
+      "description": "Crane required to remove damaged pedestrian bridge",
+      "impactType": "Planned",
+      "contact": "Raquel Gayle",
+      "phone": "+1 301 405 1843",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
+      ]
+    },
+    "campus-wide-2": {
+      "section": "outages",
+      "title": "Campus-Wide",
+      "area": "Entire Building(s)",
+      "start": "12-16-2026 7:45 am",
+      "finish": "12-24-2026 11:59 pm",
+      "repairType": "Campus Steam Pressure Reduction",
+      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
       "impactType": "Emergency",
-      "contact": "Alonzo Banks",
+      "contact": "Aynsley Toews, William Olen",
       "phone": "301-405-2222",
       "attachments": []
-    },
-    "parking-lot-z-fieldhouse-drive-alumni": {
-      "section": "roads",
-      "title": "Parking Lot Z, Fieldhouse Drive, Alumni Drive",
-      "area": "**See attached map for location of work sites and closures**",
-      "start": "01-04-2027 7:00 am",
-      "finish": "01-18-2027 4:00 pm",
-      "repairType": "Partial Roadway Closure, Sidewalk Closures",
-      "description": "North section of Alumni Dr. will be closed for construction. Sidewalk closures will occur along Fieldhouse Dr. northeast of Parking Lot Z and along the south area of Alumni Dr. North portion of Parking Lot Z will be closed through Winter 2027.",
-      "impactType": "Planned",
-      "contact": "Randall Phillips",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Partial-Roadway-Closure-of-Alumni-Drive%2C-Partial-Closure-of-Parking-Lot-Z%2C-Sidewalk-Closures-along-Fieldhouse-Drive-and-Alumni-Drive%2C-January-4---January-18-_Map_.pdf"
-      ]
     }
   }
 }

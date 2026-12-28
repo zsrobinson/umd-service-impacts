@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-24T06:46:00-05:00",
+  "fetchedAt": "2026-12-28T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -811,16 +811,15 @@
       "title": "Reduced campus steam pressure",
       "sourceTitle": "Campus-Wide",
       "section": "outages",
-      "notice": "emergency",
+      "notice": "planned",
       "resolved": false,
-      "start": "2026-12-16T07:45:00-05:00",
-      "end": null,
+      "start": "2026-12-30T08:00:00-05:00",
+      "end": "2026-12-30T16:00:00-05:00",
       "area": "Entire Building(s)",
-      "repairType": "Campus Steam Pressure Reduction",
-      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
+      "repairType": "Steam Outage, Domestic Hot Water Outage, Heating Outage",
+      "description": "There will be a planned campus-wide steam outage that will impact building domestic hot water temperatures (sinks, showers) and building heating and will make steam-fired equipment unavailable.",
       "contacts": [
-        "Aynsley Toews",
-        "William Olen"
+        "Randolph Bayer"
       ],
       "phone": "301-405-2222",
       "attachments": [],
@@ -1036,34 +1035,6 @@
       ]
     },
     {
-      "id": "partial-parking-lot-closure-gg1-east",
-      "title": "Partial lot closure for crane removing damaged pedestrian bridge",
-      "sourceTitle": "Partial Parking Lot closure - GG1 east of A.V. Williams",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": false,
-      "start": "2027-01-04T07:00:00-05:00",
-      "end": "2027-01-22T16:00:00-05:00",
-      "area": "parking lot",
-      "repairType": "Crane Work",
-      "description": "Crane required to remove damaged pedestrian bridge",
-      "contacts": [
-        "Raquel Gayle"
-      ],
-      "phone": "+1 301 405 1843",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
-      ],
-      "category": "parking",
-      "services": [
-        "Parking"
-      ],
-      "precision": "building",
-      "places": [
-        "parking-lot-gg1"
-      ]
-    },
-    {
       "id": "marie-mount-hall-memorial-chapel-chincoteague",
       "title": "Planned electrical outage at Marie Mount DTP",
       "sourceTitle": "Marie Mount Hall, Memorial Chapel, Chincoteague Hall, Francis Scott Key Hall, Millard and Joseph Tydings Hall, Taliaferro Hall, Skinner Building, Woods Hall",
@@ -1102,8 +1073,8 @@
     },
     {
       "id": "anne-arundel-hall-dorchester-hall-queen",
-      "title": "Heating and chilled water outage from DTP 2 electrical work",
-      "sourceTitle": "Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
+      "title": "Canceled: heating and chilled water outage from DTP 2 electrical work",
+      "sourceTitle": "**Canceled** Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
@@ -1351,6 +1322,65 @@
         "road-alumni-drive"
       ],
       "locationNote": "The notice points to an attached PDF map; drawn here along the whole roads and lot."
+    },
+    {
+      "id": "parking-lot-gg1",
+      "title": "Lot GG1 crane work to remove damaged pedestrian bridge",
+      "sourceTitle": "Parking Lot GG1",
+      "section": "outages",
+      "notice": "planned",
+      "resolved": false,
+      "start": "2027-01-04T07:00:00-05:00",
+      "end": "2027-01-22T16:00:00-05:00",
+      "area": "Parking Lot GG1 east of A.V. Williams",
+      "repairType": "Crane Work",
+      "description": "Crane required to remove damaged pedestrian bridge",
+      "contacts": [
+        "Raquel Gayle"
+      ],
+      "phone": "+1 301 405 1843",
+      "attachments": [
+        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/UMD---Pedestrian-Bridge-_5-Logistics-122126-_1_.pdf"
+      ],
+      "category": "parking",
+      "services": [
+        "Parking"
+      ],
+      "precision": "approximate",
+      "places": [
+        "parking-lot-gg1"
+      ],
+      "locationNote": "The notice says only Lot GG1 east of A.V. Williams; shown as the whole lot."
+    },
+    {
+      "id": "campus-wide-2",
+      "title": "Reduced campus steam pressure",
+      "sourceTitle": "Campus-Wide",
+      "section": "outages",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-16T07:45:00-05:00",
+      "end": "2026-12-24T23:59:00-05:00",
+      "area": "Entire Building(s)",
+      "repairType": "Campus Steam Pressure Reduction",
+      "description": "The campus is currently experiencing reduced steam pressure due to a drop in steam pressure at the Interim Boiler Plant. This plant supplies hot water and heat to campus buildings, and steam for lab and kitchen equipment.",
+      "contacts": [
+        "Aynsley Toews",
+        "William Olen"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "steam",
+      "services": [
+        "Heating",
+        "Hot water",
+        "Steam"
+      ],
+      "precision": "campus-wide",
+      "places": [
+        "building-umcp-chp-plant"
+      ],
+      "locationNote": "Affects all of campus; the Interim Boiler Plant is not in the map data, so it is shown at the campus energy plant."
     }
   ]
 }
