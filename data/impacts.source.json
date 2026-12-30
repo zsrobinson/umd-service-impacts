@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-28T06:46:00-05:00",
+  "fetchedAt": "2026-12-30T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -553,12 +553,12 @@
     {
       "id": "cecil-hall",
       "title": "Sidewalk closure for leak excavation at northwest corner",
-      "sourceTitle": "Cecil Hall",
+      "sourceTitle": "**Extended**Cecil Hall",
       "section": "outages",
       "notice": "planned",
       "resolved": false,
       "start": "2026-12-21T09:00:00-05:00",
-      "end": "2026-12-31T17:00:00-05:00",
+      "end": "2027-01-08T17:00:00-05:00",
       "area": "Exterior Northwest Corner of the Building",
       "repairType": "Excavation Work",
       "description": "There will be planned excavation work that will result in a sidewalk closure of the area near the exterior northwest corner of Cecil Hall to locate and repair an underground leak occurring in this area.",
@@ -581,10 +581,10 @@
     {
       "id": "leonardtown-248-leonardtown-249",
       "title": "Excavation to repair leak and sinkhole",
-      "sourceTitle": "Leonardtown Building 248, Leonardtown Building 249",
+      "sourceTitle": "**Completed**Leonardtown Building 248, Leonardtown Building 249",
       "section": "outages",
       "notice": "planned",
-      "resolved": false,
+      "resolved": true,
       "start": "2026-12-21T08:00:00-05:00",
       "end": "2026-12-31T17:00:00-05:00",
       "area": "Exterior between Leonardtown Buildings 248 and 249",
@@ -1381,6 +1381,32 @@
         "building-umcp-chp-plant"
       ],
       "locationNote": "Affects all of campus; the Interim Boiler Plant is not in the map data, so it is shown at the campus energy plant."
+    },
+    {
+      "id": "ellicott-hall-elevator-cars-1-2",
+      "title": "Elevator cars 1, 2 and 3 out of service",
+      "sourceTitle": "Urgent Outage Notification: Ellicott Hall - Elevator Cars 1, 2, and 3, Elevator Outage",
+      "section": "elevators",
+      "notice": "emergency",
+      "resolved": false,
+      "start": "2026-12-29T07:30:00-05:00",
+      "end": "2026-12-30T18:00:00-05:00",
+      "area": "Cars 1, 2, and 3",
+      "repairType": "Elevator Outage",
+      "description": "Emergency repairs",
+      "contacts": [
+        "Donathan Williams"
+      ],
+      "phone": "301-405-2222",
+      "attachments": [],
+      "category": "elevator",
+      "services": [
+        "Elevator"
+      ],
+      "precision": "building",
+      "places": [
+        "building-ellicott-hall"
+      ]
     }
   ]
 }
