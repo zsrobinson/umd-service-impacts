@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-30T06:46:00-05:00",
+  "fetchedAt": "2026-12-31T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -577,41 +577,6 @@
       "places": [
         "building-cecil-hall"
       ]
-    },
-    {
-      "id": "leonardtown-248-leonardtown-249",
-      "title": "Excavation to repair leak and sinkhole",
-      "sourceTitle": "**Completed**Leonardtown Building 248, Leonardtown Building 249",
-      "section": "outages",
-      "notice": "planned",
-      "resolved": true,
-      "start": "2026-12-21T08:00:00-05:00",
-      "end": "2026-12-31T17:00:00-05:00",
-      "area": "Exterior between Leonardtown Buildings 248 and 249",
-      "repairType": "Excavation Work",
-      "description": "Excavation work will occur in the landscape area between Leonardtown Buildings 248 and 249 to expose and repair an underground leak that has caused a sinkhole to develop in this area.",
-      "contacts": [
-        "Horacio Torres"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
-      ],
-      "category": "construction",
-      "services": [
-        "Landscape area"
-      ],
-      "precision": "approximate",
-      "places": [
-        {
-          "label": "Between Leonardtown Buildings 248 and 249",
-          "point": [
-            -76.93335,
-            38.98381
-          ]
-        }
-      ],
-      "locationNote": "Placed midway between Leonardtown Buildings 248 and 249; the page gives no exact spot."
     },
     {
       "id": "glenn-l-martin-hall",
@@ -1385,7 +1350,7 @@
     {
       "id": "ellicott-hall-elevator-cars-1-2",
       "title": "Elevator cars 1, 2 and 3 out of service",
-      "sourceTitle": "Urgent Outage Notification: Ellicott Hall - Elevator Cars 1, 2, and 3, Elevator Outage",
+      "sourceTitle": "Ellicott Hall",
       "section": "elevators",
       "notice": "emergency",
       "resolved": false,

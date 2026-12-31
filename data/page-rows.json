@@ -1,6 +1,6 @@
 {
-  "pageHash": "dac1b824db4f6777",
-  "changedAt": "2026-12-30T06:46:00-05:00",
+  "pageHash": "9a85913fb6932eca",
+  "changedAt": "2026-12-31T06:46:00-05:00",
   "rows": {
     "engineering-annex-parking-lot-gg1": {
       "section": "outages",
@@ -45,6 +45,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-West-Side-of-the-Skinner-Building-and-Woods-Hall%2C-Sidewalk-Closure-for-Tree-Trimming-Work---January-5%2C-2027---January-6%2C-2027-%28Map%29.pdf"
       ]
     },
+    "easton-hall": {
+      "section": "outages",
+      "title": "Easton Hall",
+      "area": "Entire Building",
+      "start": "01-04-2027 7:00 am",
+      "finish": "01-15-2027 2:00 pm",
+      "repairType": "Sprinkler Outage",
+      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
+      "impactType": "Planned",
+      "contact": "Ryan Reich",
+      "phone": "",
+      "attachments": []
+    },
     "parking-lot-gg1": {
       "section": "outages",
       "title": "Parking Lot GG1",
@@ -75,19 +88,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Sidewalk-Closure-South-of-Jull-Hall_-Parking-Space-Closures-in-Parking-Lot-Q----January-4%2C-2027---January-6%2C-2027-_Map_.pdf"
       ]
     },
-    "easton-hall": {
-      "section": "outages",
-      "title": "Easton Hall",
-      "area": "Entire Building",
-      "start": "01-04-2027 7:00 am",
-      "finish": "01-15-2027 2:00 pm",
-      "repairType": "Sprinkler Outage",
-      "description": "There will be a planned sprinkler/suppression outage at Easton Hall to install and replace components of the building's sprinkler system.",
-      "impactType": "Planned",
-      "contact": "Ryan Reich",
-      "phone": "",
-      "attachments": []
-    },
     "campus-wide": {
       "section": "outages",
       "title": "Campus-Wide",
@@ -98,19 +98,6 @@
       "description": "There will be a planned campus-wide steam outage that will impact building domestic hot water temperatures (sinks, showers) and building heating and will make steam-fired equipment unavailable.",
       "impactType": "Planned",
       "contact": "Randolph Bayer",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "south-campus-dining-hall": {
-      "section": "outages",
-      "title": "South Campus Dining Hall",
-      "area": "Entire Building",
-      "start": "12-30-2026 6:00 am",
-      "finish": "12-30-2026 3:00 pm",
-      "repairType": "Electrical Outage",
-      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -127,6 +114,19 @@
       "phone": "301-405-2222",
       "attachments": []
     },
+    "south-campus-dining-hall": {
+      "section": "outages",
+      "title": "South Campus Dining Hall",
+      "area": "Entire Building",
+      "start": "12-30-2026 6:00 am",
+      "finish": "12-30-2026 3:00 pm",
+      "repairType": "Electrical Outage",
+      "description": "A planned electrical outage will impact normal electricity to outlets, lighting, building HVAC, and building entrance card readers to perform preventive maintenance on the building's electrical infrastructure.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "harford-hall": {
       "section": "outages",
       "title": "Harford Hall",
@@ -137,6 +137,19 @@
       "description": "A planned electrical outage that will impact normal electricity to outlets, lighting, and building heating, and may impact the building entrance card readers.; work will be performed on the electrical feeder supporting the building.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "clarise-smith-performing-arts-center": {
+      "section": "outages",
+      "title": "Clarice Smith Performing Arts Center",
+      "area": "Entire Building",
+      "start": "12-29-2026 6:00 am",
+      "finish": "12-31-2026 3:00 pm",
+      "repairType": "Fire Alarm/Suppression Testing and Inspection",
+      "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
+      "impactType": "Planned",
+      "contact": "Clarence Brown",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -168,19 +181,6 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/University-of-Maryland%2C-College-Park-Mail---Marie-Mount-Hall%2C-Memorial-Chapel---Electrical-Outage_-Buildings-Supported-by-Marie-Mount-DTP---Heating-and-Chilled-Water-Outage%2C-December-29-_Outage-Notice_.pdf"
       ]
     },
-    "clarise-smith-performing-arts-center": {
-      "section": "outages",
-      "title": "Clarice Smith Performing Arts Center",
-      "area": "Entire Building",
-      "start": "12-29-2026 6:00 am",
-      "finish": "12-31-2026 3:00 pm",
-      "repairType": "Fire Alarm/Suppression Testing and Inspection",
-      "description": "To perform testing of the building's fire alarm, sprinkler, and suppression systems.",
-      "impactType": "Planned",
-      "contact": "Clarence Brown",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "thomas-v-miller-jr-administration-lee": {
       "section": "outages",
       "title": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
@@ -195,6 +195,19 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Thomas-V.-Miller%2C-Jr.-Administration-Building%2C-Lee-Building%2C-Clarence-M.-Mitchell%2C-Jr.-Building-Lift-Work-for-Gutter-Cleaning%2C-December-28---December-31.png"
       ]
+    },
+    "anne-arundel-hall-dorchester-hall-queen": {
+      "section": "outages",
+      "title": "**Canceled** Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
+      "area": "Entire Building(s)",
+      "start": "12-28-2026 6:00 am",
+      "finish": "12-28-2026 3:00 pm",
+      "repairType": "Heating Outage, Chilled Water Outage",
+      "description": "There will be a planned electrical outage at District Thermal Plant (DTP) 2, which will impact heating and chilled water (air conditioning), and may also impact domestic hot water (sinks, showers) to buildings supported by the DTP.",
+      "impactType": "Planned",
+      "contact": "Joyce Blom",
+      "phone": "301-405-2222",
+      "attachments": []
     },
     "service": {
       "section": "outages",
@@ -219,19 +232,6 @@
       "finish": "12-28-2026 3:00 pm",
       "repairType": "Electrical Outage",
       "description": "There will be a planned electrical outage at LeFrak Hall to perform maintenance on the building's main electrical equipment.",
-      "impactType": "Planned",
-      "contact": "Joyce Blom",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "anne-arundel-hall-dorchester-hall-queen": {
-      "section": "outages",
-      "title": "**Canceled** Anne Arundel Hall, Dorchester Hall, Queen Anne's Hall, St. Mary's Hall, Shoemaker, Somerset Hall, Architecture Building, LeFrak Hall, Morrill Hall, Van Munching Hall-North Wing, South Campus Dining Hall",
-      "area": "Entire Building(s)",
-      "start": "12-28-2026 6:00 am",
-      "finish": "12-28-2026 3:00 pm",
-      "repairType": "Heating Outage, Chilled Water Outage",
-      "description": "There will be a planned electrical outage at District Thermal Plant (DTP) 2, which will impact heating and chilled water (air conditioning), and may also impact domestic hot water (sinks, showers) to buildings supported by the DTP.",
       "impactType": "Planned",
       "contact": "Joyce Blom",
       "phone": "301-405-2222",
@@ -263,19 +263,6 @@
       "phone": "301-405-2222",
       "attachments": []
     },
-    "shoemaker": {
-      "section": "outages",
-      "title": "Shoemaker Building",
-      "area": "Entire Building",
-      "start": "12-23-2026 6:00 am",
-      "finish": "12-23-2026 8:00 am",
-      "repairType": "Fire Alarm System Testing",
-      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
-      "impactType": "Planned",
-      "contact": "Enzo Montecinos",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
     "yahentamitsi-dining-hall": {
       "section": "outages",
       "title": "Yahentamitsi Dining Hall",
@@ -286,6 +273,19 @@
       "description": "to perform testing of the building's fire alarm, sprinkler, and suppression systems.",
       "impactType": "Planned",
       "contact": "Clarence Brown",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
+    "shoemaker": {
+      "section": "outages",
+      "title": "Shoemaker Building",
+      "area": "Entire Building",
+      "start": "12-23-2026 6:00 am",
+      "finish": "12-23-2026 8:00 am",
+      "repairType": "Fire Alarm System Testing",
+      "description": "Fire alarm system testing is scheduled to occur at the Shoemaker Building.",
+      "impactType": "Planned",
+      "contact": "Enzo Montecinos",
       "phone": "301-405-2222",
       "attachments": []
     },
@@ -330,21 +330,6 @@
       "phone": "301-405-2222",
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Cecil-Hall-Excavation-Work-Site%2C-Sidewalk-Closure-%28Map%29.png"
-      ]
-    },
-    "leonardtown-248-leonardtown-249": {
-      "section": "outages",
-      "title": "**Completed**Leonardtown Building 248, Leonardtown Building 249",
-      "area": "Exterior between Leonardtown Buildings 248 and 249",
-      "start": "12-21-2026 8:00 am",
-      "finish": "12-31-2026 5:00 pm",
-      "repairType": "Excavation Work",
-      "description": "Excavation work will occur in the landscape area between Leonardtown Buildings 248 and 249 to expose and repair an underground leak that has caused a sinkhole to develop in this area.",
-      "impactType": "Planned",
-      "contact": "Horacio Torres",
-      "phone": "301-405-2222",
-      "attachments": [
-        "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/Exterior-between-Leonardtown-Buildings-248-and-249%2C-Excavation-Work%2C-December-21---December-31-%28Map%29.png"
       ]
     },
     "atlantic": {
@@ -594,6 +579,19 @@
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
     },
+    "ellicott-hall-elevator-cars-1-2": {
+      "section": "elevators",
+      "title": "Ellicott Hall",
+      "area": "Cars 1, 2, and 3",
+      "start": "12-29-2026 7:30 am",
+      "finish": "12-30-2026 6:00 pm",
+      "repairType": "Elevator Outage",
+      "description": "Emergency repairs",
+      "impactType": "Emergency",
+      "contact": "Donathan Williams",
+      "phone": "301-405-2222",
+      "attachments": []
+    },
     "hagerstown-hall": {
       "section": "elevators",
       "title": "Hagerstown Hall",
@@ -617,19 +615,6 @@
       "description": "Elevator Car 3 will be taken out of service at McKeldin Library for a planned modernization upgrade of the elevator car.",
       "impactType": "Planned",
       "contact": "Chris O'Dea",
-      "phone": "301-405-2222",
-      "attachments": []
-    },
-    "ellicott-hall-elevator-cars-1-2": {
-      "section": "elevators",
-      "title": "Urgent Outage Notification: Ellicott Hall - Elevator Cars 1, 2, and 3, Elevator Outage",
-      "area": "Cars 1, 2, and 3",
-      "start": "12-29-2026 7:30 am",
-      "finish": "12-30-2026 6:00 pm",
-      "repairType": "Elevator Outage",
-      "description": "Emergency repairs",
-      "impactType": "Emergency",
-      "contact": "Donathan Williams",
       "phone": "301-405-2222",
       "attachments": []
     }
