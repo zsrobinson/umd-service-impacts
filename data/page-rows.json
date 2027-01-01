@@ -1,6 +1,6 @@
 {
-  "pageHash": "9a85913fb6932eca",
-  "changedAt": "2026-12-31T06:46:00-05:00",
+  "pageHash": "606462af8102cb98",
+  "changedAt": "2027-01-01T06:46:00-05:00",
   "rows": {
     "engineering-annex-parking-lot-gg1": {
       "section": "outages",
@@ -578,19 +578,6 @@
       "attachments": [
         "https://facilities.umd.edu/sites/default/files/%5Bdocuments/service-impact/12-22-25-thru-09-01-2028-Lot-Z-Partial-Closure---P%26C.pdf"
       ]
-    },
-    "ellicott-hall-elevator-cars-1-2": {
-      "section": "elevators",
-      "title": "Ellicott Hall",
-      "area": "Cars 1, 2, and 3",
-      "start": "12-29-2026 7:30 am",
-      "finish": "12-30-2026 6:00 pm",
-      "repairType": "Elevator Outage",
-      "description": "Emergency repairs",
-      "impactType": "Emergency",
-      "contact": "Donathan Williams",
-      "phone": "301-405-2222",
-      "attachments": []
     },
     "hagerstown-hall": {
       "section": "elevators",

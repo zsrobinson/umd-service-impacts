@@ -1,6 +1,6 @@
 {
   "source": "https://facilities.umd.edu/info-resources/service-impacts",
-  "fetchedAt": "2026-12-31T06:46:00-05:00",
+  "fetchedAt": "2027-01-01T06:46:00-05:00",
   "impacts": [
     {
       "id": "purple-line-sign-installation",
@@ -1346,32 +1346,6 @@
         "building-umcp-chp-plant"
       ],
       "locationNote": "Affects all of campus; the Interim Boiler Plant is not in the map data, so it is shown at the campus energy plant."
-    },
-    {
-      "id": "ellicott-hall-elevator-cars-1-2",
-      "title": "Elevator cars 1, 2 and 3 out of service",
-      "sourceTitle": "Ellicott Hall",
-      "section": "elevators",
-      "notice": "emergency",
-      "resolved": false,
-      "start": "2026-12-29T07:30:00-05:00",
-      "end": "2026-12-30T18:00:00-05:00",
-      "area": "Cars 1, 2, and 3",
-      "repairType": "Elevator Outage",
-      "description": "Emergency repairs",
-      "contacts": [
-        "Donathan Williams"
-      ],
-      "phone": "301-405-2222",
-      "attachments": [],
-      "category": "elevator",
-      "services": [
-        "Elevator"
-      ],
-      "precision": "building",
-      "places": [
-        "building-ellicott-hall"
-      ]
     }
   ]
 }
